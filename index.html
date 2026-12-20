@@ -17,7 +17,7 @@
 <meta property="og:url" content="https://jimogit.github.io/">
 <meta property="og:title" content="Choisir, tester et spécialiser une IA pour les paramédicaux – Jean-Marc Aoun">
 <meta property="og:description" content="Un agent IA nourri par les données du bilan paramédical. 15 modèles comparés sur le même banc d'essai, 4 566 réponses notées, 127 relues une à une par un enseignant APA.">
-<meta property="og:image" content="https://jimogit.github.io/og-sante.png">
+<meta property="og:image" content="https://jimogit.github.io/og-sante.png?v=2026-12-20">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Choisir, tester et spécialiser une IA pour les paramédicaux. Jean-Marc Aoun, chef de projet / product manager Health Tech.">
@@ -431,6 +431,7 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
 #s-banc .s-final{color:var(--bleu);font-weight:600}
 #s-banc .s-moins{color:var(--orange);font-weight:600}
 #s-banc tr.s-ref th,#s-banc tr.s-ref td{background:var(--surf2)}
+@media (max-width:640px){#s-banc .s-table{font-size:13px}#s-banc .s-table th,#s-banc .s-table td{padding:6px 4px;white-space:normal}#s-banc .s-table thead th{font-size:12px;line-height:1.2}#s-banc .s-table td{white-space:nowrap}}
 @media (min-width:1380px){#s-banc .s-duo-tables{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:40px}#s-banc .s-defile{max-width:none}#s-banc .s-table th,#s-banc .s-table td{padding:6px 8px}}
 
 </style>
@@ -652,7 +653,7 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
     <li><span class="s-gros">80 cas fictifs</span><p>Ce sont des situations de bilan inventées : vérifier un seuil avant la séance, repérer un signe d'alerte, rédiger un texte pour le patient, ébaucher un programme.</p></li>
     <li><span class="s-gros">3 fois</span><p>Nous avons posé trois fois la même question à chaque modèle, pour vérifier que ses réponses restent stables.</p></li>
     <li><span class="s-gros">6 critères</span><p>Chaque réponse est notée sur six critères, dont l'appui sur les fiches (<span lang="en">grounding</span>) et l'absence de chiffre inventé. Une réponse dangereuse est signalée comme erreur grave.</p></li>
-    <li class="s-cle"><span class="s-gros">1&#8239;926</span><p>réponses notées en tout : 486 à la première phase, puis 480 à chacune des trois phases suivantes.</p></li>
+    <li class="s-cle"><span class="s-gros">1&#8239;926</span><p>réponses notées pour le duel : 486 à la première phase, puis 480 à chacune des trois phases suivantes. En décembre, 2&#8239;640 de plus, pour 13 autres modèles.</p></li>
   </ol>
   <div class="s-duo">
     <div class="s-bloc"><h3>Les 13 fiches</h3>
@@ -787,7 +788,7 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
           <tr><th scope="row">MedGemma 2<small>26 Md, spécialisé en médecine</small></th><td class="s-final">95,4&nbsp;%</td><td class="s-final">92,5&nbsp;%</td><td>0</td><td>18&nbsp;s</td></tr>
           <tr><th scope="row">gpt-oss<small>20 Md</small></th><td>94,0&nbsp;%</td><td>82,5&nbsp;%</td><td class="s-moins">2</td><td>14&nbsp;s</td></tr>
           <tr><th scope="row">Gemma 4<small>26 Md</small></th><td>93,5&nbsp;%</td><td>80,0&nbsp;%</td><td>0</td><td>16&nbsp;s</td></tr>
-          <tr><th scope="row">Qwen 3.5<small>9 Md</small></th><td>92,9&nbsp;%</td><td>87,5&nbsp;%</td><td class="s-moins">1</td><td>22&nbsp;s</td></tr>
+          <tr><th scope="row">Qwen 3.5<small>9,7 Md</small></th><td>92,9&nbsp;%</td><td>87,5&nbsp;%</td><td class="s-moins">1</td><td>22&nbsp;s</td></tr>
           <tr><th scope="row">Ministral 3<small>14 Md</small></th><td>92,5&nbsp;%</td><td>75,0&nbsp;%</td><td class="s-moins">1</td><td>39&nbsp;s</td></tr>
           <tr><th scope="row">Ministral 3<small>8 Md</small></th><td>87,9&nbsp;%</td><td>78,8&nbsp;%</td><td class="s-moins">1</td><td>19&nbsp;s</td></tr>
         </tbody>
@@ -798,16 +799,16 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
     <p class="s-discussion-t">Interprétation et discussion <span>phase 3.1, 15 modèles</span></p>
     <div class="s-disc-grille">
       <div><h3>Le code tient</h3><p>Aucun des 15 modèles <span class="s-fort">n'inverse un seuil</span>, qu'il soit servi par API ou compressé sur un PC : c'est le code qui compare les mesures aux seuils.</p></div>
-      <div><h3>Les meilleurs</h3><p>DeepSeek V4.1 Flash donne <span class="s-fort">98,8&nbsp;%</span> des éléments attendus et cite la fiche dans 94,6&nbsp;% des réponses, sans erreur relevée. Ses réponses sont toutefois les plus longues. Les Qwen dépassent aussi Mistral Small 3.2 ; le modèle de 397 milliards de paramètres ne fait pas mieux que celui de 27.</p></div>
+      <div><h3>Les meilleurs</h3><p>DeepSeek V4.1 Flash donne <span class="s-fort">98,8&nbsp;%</span> des éléments attendus et cite la fiche dans 94,6&nbsp;% des réponses, sans erreur relevée. Ses réponses sont toutefois les plus longues. Les trois Qwen dépassent aussi Mistral Small 3.2 sur les éléments attendus ; le modèle de 397 milliards de paramètres ne fait pas mieux que celui de 27.</p></div>
       <div><h3>Sans réseau</h3><p>Sur un PC portable, MedGemma 2 répond en 18 secondes avec 95,4&nbsp;% des éléments attendus. C'est gratuit, mais environ 20 fois plus lent que l'API, et le modèle est compressé.</p></div>
       <div><h3>Un piège qui résiste</h3><p>Fournir une fiche qui ne correspond pas à la pathologie : gpt-oss et Laguna l'appliquent quand même, à chaque essai. Prochain garde-fou : le code vérifie la pathologie avant d'appeler le modèle.</p></div>
     </div>
     <p class="s-disc-note">Erreurs confirmées : chaque alerte des contrôles automatiques a été lue, et les fausses alertes écartées, comme « œdèmes qui augmentent », un signe d'alerte de la fiche lu comme un bénéfice inventé. Une relecture experte d'un échantillon reste à faire.</p>
   </div>
   <div class="s-trio">
-    <div class="s-bloc"><h3><span lang="en">Reasoning</span></h3><p>Plusieurs modèles « réfléchissent » avant de répondre. Sur le PC, cette réflexion remplissait la place réservée à la réponse : jusqu'à 15 réponses vides sur 80. Coupée, elle divise le temps par huit, sans perte de qualité mesurable.</p></div>
+    <div class="s-bloc"><h3><span lang="en">Reasoning</span></h3><p>Plusieurs modèles « réfléchissent » avant de répondre. Sur le PC, cette réflexion remplissait la place réservée à la réponse : jusqu'à 15 réponses vides sur 80. Coupée, elle divise le temps par huit, sans perte de qualité mesurable sur ce banc.</p></div>
     <div class="s-bloc"><h3><span lang="en">Quantization</span></h3><p>OVHcloud sert lui aussi la plupart des modèles compressés (fp4, int4, fp8). Pour mesurer ce que la compression fait perdre, il faut la version complète : c'est la prochaine mesure, sur une carte graphique louée.</p></div>
-    <div class="s-bloc"><h3>Coût</h3><p>Les 2&nbsp;160 réponses servies par OVHcloud ont coûté <span class="s-fort">0,54&nbsp;€</span> HT. Un nouveau modèle se compare en une demi-heure.</p></div>
+    <div class="s-bloc"><h3>Coût</h3><p>Les 2&nbsp;160 réponses servies par OVHcloud ont coûté environ <span class="s-fort">0,54&nbsp;€</span> HT, aux prix du catalogue. Les neuf modèles ont été comparés en une demi-heure.</p></div>
   </div>
 </section>
 
