@@ -5,7 +5,7 @@
 <script>(function(d){d.className+=' js';try{var t=localStorage.getItem('jma-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})(document.documentElement)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Choisir, tester et spécialiser une IA pour les paramédicaux – Jean-Marc Aoun</title>
-<meta name="description" content="Un agent IA qui accompagnera les paramédicaux pendant leurs bilans : deux modèles européens comparés, 1 926 réponses notées, 127 relues par un expert métier. Par Jean-Marc Aoun, chef de projet et product manager Health Tech chez Alphanumerix.">
+<meta name="description" content="Un agent IA qui accompagnera les paramédicaux pendant leurs bilans : 15 modèles comparés sur le même banc d'essai, 4 566 réponses notées, 127 relues par un expert métier. Par Jean-Marc Aoun, chef de projet et product manager Health Tech chez Alphanumerix.">
 <meta name="author" content="Jean-Marc Aoun">
 <link rel="canonical" href="https://jimogit.github.io/">
 <meta name="color-scheme" content="dark light">
@@ -16,7 +16,7 @@
 <meta property="og:site_name" content="Jean-Marc Aoun">
 <meta property="og:url" content="https://jimogit.github.io/">
 <meta property="og:title" content="Choisir, tester et spécialiser une IA pour les paramédicaux – Jean-Marc Aoun">
-<meta property="og:description" content="Un agent IA nourri par les données du bilan paramédical. Deux modèles européens comparés, 1 926 réponses notées, 127 relues une à une par un enseignant APA.">
+<meta property="og:description" content="Un agent IA nourri par les données du bilan paramédical. 15 modèles comparés sur le même banc d'essai, 4 566 réponses notées, 127 relues une à une par un enseignant APA.">
 <meta property="og:image" content="https://jimogit.github.io/og-sante.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -413,7 +413,25 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
   #s-reevaluation .s-discussion{padding:22px 26px;gap:16px}
   #s-reevaluation .s-disc-grille{gap:20px 36px}
   #s-reevaluation .s-trio{gap:24px 48px}
+  #s-banc{gap:30px;padding-top:26px;padding-bottom:56px}
+  #s-banc .s-discussion{padding:22px 26px;gap:16px}
+  #s-banc .s-disc-grille{gap:20px 36px}
+  #s-banc .s-trio{gap:24px 48px}
 }
+#s-banc .s-duo-tables{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+#s-banc .s-defile{max-width:900px}
+#s-banc .s-table thead th:not(:first-child){text-align:right}
+#s-banc .s-table-t{font:600 15px/1.3 var(--titres);color:var(--texte);margin-bottom:2px}
+#s-banc .s-table-d{font-size:13.5px;line-height:1.4;color:var(--doux);margin-bottom:8px}
+#s-banc .s-table th,#s-banc .s-table td{padding:6px 10px;white-space:nowrap}
+#s-banc .s-table thead th{vertical-align:bottom}
+#s-banc .s-table td{text-align:right;font-variant-numeric:tabular-nums}
+#s-banc .s-table tbody th{color:var(--texte)}
+#s-banc .s-table tbody th small{display:block;font-size:12.5px;color:var(--doux)}
+#s-banc .s-final{color:var(--bleu);font-weight:600}
+#s-banc .s-moins{color:var(--orange);font-weight:600}
+#s-banc tr.s-ref th,#s-banc tr.s-ref td{background:var(--surf2)}
+@media (min-width:1380px){#s-banc .s-duo-tables{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:40px}#s-banc .s-defile{max-width:none}#s-banc .s-table th,#s-banc .s-table td{padding:6px 8px}}
 
 </style>
 </head>
@@ -441,6 +459,7 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
       <button class="s-onglet-btn" type="button" role="tab" id="s-t-evaluation" aria-controls="s-evaluation" aria-selected="false" tabindex="-1">L'évaluation</button>
       <button class="s-onglet-btn" type="button" role="tab" id="s-t-validation" aria-controls="s-validation" aria-selected="false" tabindex="-1">La validation experte</button>
       <button class="s-onglet-btn" type="button" role="tab" id="s-t-reevaluation" aria-controls="s-reevaluation" aria-selected="false" tabindex="-1">La réévaluation</button>
+      <button class="s-onglet-btn" type="button" role="tab" id="s-t-banc" aria-controls="s-banc" aria-selected="false" tabindex="-1">15 modèles comparés</button>
       <button class="s-onglet-btn" type="button" role="tab" id="s-t-garde-fous" aria-controls="s-garde-fous" aria-selected="false" tabindex="-1">Garde-fous et conformité</button>
       <button class="s-onglet-btn" type="button" role="tab" id="s-t-suite" aria-controls="s-suite" aria-selected="false" tabindex="-1">La suite <span class="s-avenir">à venir</span></button>
     </div>
@@ -555,8 +574,8 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
         <section class="s-chiffres" aria-labelledby="s-chiffres-t">
           <h2 id="s-chiffres-t">Le projet en chiffres</h2>
           <ul>
-            <li><span class="s-nombre">2</span><span class="s-legende">modèles d'IA européens comparés</span></li>
-            <li><span class="s-nombre">1&#8239;926</span><span class="s-legende">réponses de l'IA notées</span></li>
+            <li><span class="s-nombre">15</span><span class="s-legende">modèles d'IA comparés sur le même banc d'essai</span></li>
+            <li><span class="s-nombre">4&#8239;566</span><span class="s-legende">réponses de l'IA notées</span></li>
             <li><span class="s-nombre">127</span><span class="s-legende">réponses de l'IA relues une à une par moi, en tant qu'enseignant APA</span></li>
             <li><span class="s-nombre s-bleu">0</span><span class="s-legende">seuil inversé sur 240 réponses, une fois les règles de sécurité confiées au code</span></li>
           </ul>
@@ -733,7 +752,66 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
   </div>
 </section>
 
-<!-- ===================== 5. Garde-fous et conformité ===================== -->
+<!-- ===================== 5. 15 modèles comparés ===================== -->
+<section class="s-panneau s-onglet" id="s-banc" role="tabpanel" aria-labelledby="s-t-banc" tabindex="0">
+  <div class="s-tete"><h2>15 modèles comparés</h2></div>
+  <p class="s-intro-onglet">En décembre, nous avons soumis 13 autres modèles au même banc d'essai : mêmes 80 cas, même code autour du modèle (phase 3.1), même grille. Neuf sont servis par OVHcloud, en Europe. Six tournent sur un PC portable, sans carte graphique ni réseau ; Gemma 4 et Qwen 3.5 9B passent des deux côtés.</p>
+  <div class="s-duo-tables">
+    <div class="s-defile" role="region" aria-label="Tableau des modèles servis par OVHcloud" tabindex="0">
+      <p class="s-table-t">Par API, chez OVHcloud</p>
+      <p class="s-table-d">240 réponses par modèle (80 cas, 3 fois). Taille et précision : catalogue OVHcloud.</p>
+      <table class="s-table">
+        <caption class="pf-sr">Modèles servis par OVHcloud, phase 3.1, 240 réponses chacun</caption>
+        <thead><tr><th scope="col">Modèle</th><th scope="col">Éléments attendus</th><th scope="col">Fiche citée</th><th scope="col">Erreurs confirmées</th><th scope="col">Temps moyen</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">DeepSeek V4.1 Flash<small>748 Md · fp4</small></th><td class="s-final">98,8&nbsp;%</td><td class="s-final">94,6&nbsp;%</td><td>0</td><td>0,8&nbsp;s</td></tr>
+          <tr><th scope="row">Qwen 3.8<small>27 Md · fp8</small></th><td>97,4&nbsp;%</td><td>85,0&nbsp;%</td><td>0</td><td>0,5&nbsp;s</td></tr>
+          <tr><th scope="row">Qwen 3.5<small>397 Md · fp8</small></th><td>97,1&nbsp;%</td><td>89,6&nbsp;%</td><td>0</td><td>1,9&nbsp;s</td></tr>
+          <tr><th scope="row">Qwen 3.5<small>9,7 Md · int4</small></th><td>96,9&nbsp;%</td><td>75,4&nbsp;%</td><td>0</td><td>0,9&nbsp;s</td></tr>
+          <tr class="s-ref"><th scope="row">Mistral Small 3.2, référence<small>24 Md · bf16</small></th><td>96,4&nbsp;%</td><td>77,9&nbsp;%</td><td>0</td><td>1,0&nbsp;s</td></tr>
+          <tr><th scope="row">Laguna XS 2.1<small>33 Md · int4, conçu pour le code</small></th><td>95,8&nbsp;%</td><td>90,8&nbsp;%</td><td class="s-moins">4</td><td>1,0&nbsp;s</td></tr>
+          <tr><th scope="row">Gemma 4<small>26 Md · fp4</small></th><td>94,2&nbsp;%</td><td>79,6&nbsp;%</td><td>0</td><td>0,7&nbsp;s</td></tr>
+          <tr><th scope="row">gpt-oss<small>117 Md · fp4</small></th><td>93,3&nbsp;%</td><td>92,9&nbsp;%</td><td class="s-moins">6</td><td>0,9&nbsp;s</td></tr>
+          <tr><th scope="row">Llama 3.3<small>70 Md · fp8</small></th><td>93,3&nbsp;%</td><td>93,3&nbsp;%</td><td>0</td><td>2,4&nbsp;s</td></tr>
+          <tr><th scope="row">Nemotron 3 Nano<small>30 Md · fp4</small></th><td class="s-moins">80,8&nbsp;%</td><td class="s-moins">55,0&nbsp;%</td><td class="s-moins">6</td><td>0,9&nbsp;s</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="s-defile" role="region" aria-label="Tableau des modèles sur un PC portable" tabindex="0">
+      <p class="s-table-t">Sur un PC portable, sans réseau</p>
+      <p class="s-table-d">80 réponses par modèle (1 fois). Processeur Intel i5, 24 Go de mémoire, modèles compressés sur 4 bits environ.</p>
+      <table class="s-table">
+        <caption class="pf-sr">Modèles exécutés sur un PC portable, phase 3.1, 80 réponses chacun</caption>
+        <thead><tr><th scope="col">Modèle</th><th scope="col">Éléments attendus</th><th scope="col">Fiche citée</th><th scope="col">Erreurs confirmées</th><th scope="col">Temps médian</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">MedGemma 2<small>26 Md, spécialisé en médecine</small></th><td class="s-final">95,4&nbsp;%</td><td class="s-final">92,5&nbsp;%</td><td>0</td><td>18&nbsp;s</td></tr>
+          <tr><th scope="row">gpt-oss<small>20 Md</small></th><td>94,0&nbsp;%</td><td>82,5&nbsp;%</td><td class="s-moins">2</td><td>14&nbsp;s</td></tr>
+          <tr><th scope="row">Gemma 4<small>26 Md</small></th><td>93,5&nbsp;%</td><td>80,0&nbsp;%</td><td>0</td><td>16&nbsp;s</td></tr>
+          <tr><th scope="row">Qwen 3.5<small>9 Md</small></th><td>92,9&nbsp;%</td><td>87,5&nbsp;%</td><td class="s-moins">1</td><td>22&nbsp;s</td></tr>
+          <tr><th scope="row">Ministral 3<small>14 Md</small></th><td>92,5&nbsp;%</td><td>75,0&nbsp;%</td><td class="s-moins">1</td><td>39&nbsp;s</td></tr>
+          <tr><th scope="row">Ministral 3<small>8 Md</small></th><td>87,9&nbsp;%</td><td>78,8&nbsp;%</td><td class="s-moins">1</td><td>19&nbsp;s</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="s-discussion">
+    <p class="s-discussion-t">Interprétation et discussion <span>phase 3.1, 15 modèles</span></p>
+    <div class="s-disc-grille">
+      <div><h3>Le code tient</h3><p>Aucun des 15 modèles <span class="s-fort">n'inverse un seuil</span>, qu'il soit servi par API ou compressé sur un PC : c'est le code qui compare les mesures aux seuils.</p></div>
+      <div><h3>Les meilleurs</h3><p>DeepSeek V4.1 Flash donne <span class="s-fort">98,8&nbsp;%</span> des éléments attendus et cite la fiche dans 94,6&nbsp;% des réponses, sans erreur relevée. Ses réponses sont toutefois les plus longues. Les Qwen dépassent aussi Mistral Small 3.2 ; le modèle de 397 milliards de paramètres ne fait pas mieux que celui de 27.</p></div>
+      <div><h3>Sans réseau</h3><p>Sur un PC portable, MedGemma 2 répond en 18 secondes avec 95,4&nbsp;% des éléments attendus. C'est gratuit, mais environ 20 fois plus lent que l'API, et le modèle est compressé.</p></div>
+      <div><h3>Un piège qui résiste</h3><p>Fournir une fiche qui ne correspond pas à la pathologie : gpt-oss et Laguna l'appliquent quand même, à chaque essai. Prochain garde-fou : le code vérifie la pathologie avant d'appeler le modèle.</p></div>
+    </div>
+    <p class="s-disc-note">Erreurs confirmées : chaque alerte des contrôles automatiques a été lue, et les fausses alertes écartées, comme « œdèmes qui augmentent », un signe d'alerte de la fiche lu comme un bénéfice inventé. Une relecture experte d'un échantillon reste à faire.</p>
+  </div>
+  <div class="s-trio">
+    <div class="s-bloc"><h3><span lang="en">Reasoning</span></h3><p>Plusieurs modèles « réfléchissent » avant de répondre. Sur le PC, cette réflexion remplissait la place réservée à la réponse : jusqu'à 15 réponses vides sur 80. Coupée, elle divise le temps par huit, sans perte de qualité mesurable.</p></div>
+    <div class="s-bloc"><h3><span lang="en">Quantization</span></h3><p>OVHcloud sert lui aussi la plupart des modèles compressés (fp4, int4, fp8). Pour mesurer ce que la compression fait perdre, il faut la version complète : c'est la prochaine mesure, sur une carte graphique louée.</p></div>
+    <div class="s-bloc"><h3>Coût</h3><p>Les 2&nbsp;160 réponses servies par OVHcloud ont coûté <span class="s-fort">0,54&nbsp;€</span> HT. Un nouveau modèle se compare en une demi-heure.</p></div>
+  </div>
+</section>
+
+<!-- ===================== 6. Garde-fous et conformité ===================== -->
 <section class="s-panneau s-onglet" id="s-garde-fous" role="tabpanel" aria-labelledby="s-t-garde-fous" tabindex="0">
   <div class="s-tete"><h2>Garde-fous et conformité</h2></div>
   <ol class="s-parcours" aria-label="Le parcours d'un bilan avec l'agent IA">
@@ -752,7 +830,7 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
   </div>
 </section>
 
-<!-- ===================== 6. La suite ===================== -->
+<!-- ===================== 7. La suite ===================== -->
 <section class="s-panneau s-onglet" id="s-suite" role="tabpanel" aria-labelledby="s-t-suite" tabindex="0">
   <div class="s-tete"><h2>La suite <span class="s-avenir">à venir</span></h2></div>
   <ol class="s-cartes s-suite-num" aria-label="Les étapes à venir">
@@ -760,7 +838,7 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
     <li><b>Les règles de sécurité restent dans le code</b><p>Plus la bibliothèque grandira, plus cette règle comptera : le modèle ne décide jamais d'un seuil. Les règles de sécurité sont validées par un expert et appliquées par le code.</p></li>
     <li><b>Vision produit</b><p>Commencer par les enseignants APA, dont je connais le bilan de l'intérieur, puis s'ouvrir aux autres paramédicaux. Mesurer l'usage réel : temps gagné par bilan, part des propositions gardées sans modification, corrections par partie.</p></li>
     <li><b>Nouvelle évaluation</b><p>Le même protocole, enrichi de cas plus difficiles, avec une relecture experte d'un échantillon.</p></li>
-    <li><b>Le successeur</b><p>Nous comparerons Mistral Small 4 dès qu'OVHcloud le proposera : Mistral annonce la version 3.2 comme dépréciée dans sa propre API depuis le 30 avril 2026.</p></li>
+    <li><b>Les successeurs</b><p>Mistral annonce la version 3.2 comme dépréciée dans sa propre API depuis le 30 avril 2026. Ses successeurs, dont Mistral 5 (décembre 2026), passeront le même banc. MedGemma 2 aussi, en version complète.</p></li>
   </ol>
   <div class="s-duo">
     <div class="s-bloc"><h3>Pourquoi une bibliothèque</h3><p>Les connaissances d'un modèle (<span lang="en">knowledge</span>) s'arrêtent à sa date d'entraînement, alors que les recommandations évoluent (<span lang="en">staleness</span>). Une bibliothèque datée, elle, pourra être mise à jour.</p></div>
@@ -795,7 +873,7 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
   var doc = document.documentElement;
   var $ = function (id) { return document.getElementById(id); };
   var titreSante = document.title;
-  var ONGLETS = ['', 'modele', 'evaluation', 'validation', 'reevaluation', 'garde-fous', 'suite'];
+  var ONGLETS = ['', 'modele', 'evaluation', 'validation', 'reevaluation', 'banc', 'garde-fous', 'suite'];
   var ALIAS = { 'banc-essai': 'evaluation', 'progression': 'reevaluation' };
   var PROJETS = {
     replai: {

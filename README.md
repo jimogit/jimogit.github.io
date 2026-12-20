@@ -4,7 +4,7 @@ Portfolio de Jean-Marc Aoun, publié par GitHub Pages : https://jimogit.github.i
 
 Une seule adresse pour trois projets :
 
-- `index.html` : la barre commune et le projet « IA en santé », écrit en dur (accueil et six onglets) ;
+- `index.html` : la barre commune et le projet « IA en santé », écrit en dur (accueil et sept onglets) ;
 - `projets/replai.html`, `projets/fanunit.html` : ReplAI stats et Fanunit, chargés au premier affichage puis gardés en mémoire ;
 - `fanunit.html`, `replai.html` : pages de renvoi, pour les anciens liens et pour garder une carte de partage propre à chaque projet.
 
