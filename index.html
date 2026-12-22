@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <script>(function(d){d.className+=' js';try{var t=localStorage.getItem('jma-theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})(document.documentElement)</script>
+<script>(function(d){var h=location.hash;if(!h||h==='#'||h==='#portfolio')d.className+=' pf-attente'})(document.documentElement)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Choisir, tester et spécialiser une IA pour les paramédicaux – Jean-Marc Aoun</title>
-<meta name="description" content="Un agent IA qui accompagnera les paramédicaux pendant leurs bilans : 15 modèles comparés sur le même banc d'essai, 4 566 réponses notées, 127 relues par un expert métier. Par Jean-Marc Aoun, chef de projet et AI Product Manager Health Tech chez Alphanumerix.">
+<title>Jean-Marc Aoun – AI Product Manager</title>
+<meta name="description" content="Portfolio de Jean-Marc Aoun, AI Product Manager freelance en Île-de-France : quatre projets numériques dans la santé et le sport. IA en santé, TMO Care, ReplAI stats et Fanunit.">
 <meta name="author" content="Jean-Marc Aoun">
 <link rel="canonical" href="https://jimogit.github.io/">
 <meta name="color-scheme" content="dark light">
@@ -15,12 +16,12 @@
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Jean-Marc Aoun">
 <meta property="og:url" content="https://jimogit.github.io/">
-<meta property="og:title" content="Choisir, tester et spécialiser une IA pour les paramédicaux – Jean-Marc Aoun">
-<meta property="og:description" content="Un agent IA nourri par les données du bilan paramédical. 15 modèles comparés sur le même banc d'essai, 4 566 réponses notées, 127 relues une à une par un enseignant APA.">
-<meta property="og:image" content="https://jimogit.github.io/og-sante.png?v=2026-12-20">
+<meta property="og:title" content="Jean-Marc Aoun – AI Product Manager">
+<meta property="og:description" content="Des produits numériques pour la santé et le sport, pensés depuis le terrain. Quatre projets : IA en santé, TMO Care, ReplAI stats, Fanunit.">
+<meta property="og:image" content="https://jimogit.github.io/og-accueil.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Choisir, tester et spécialiser une IA pour les paramédicaux. Jean-Marc Aoun, chef de projet / AI Product Manager Health Tech.">
+<meta property="og:image:alt" content="Jean-Marc Aoun, AI Product Manager. Quatre projets : IA en santé, TMO Care, ReplAI stats, Fanunit.">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
@@ -46,7 +47,7 @@
 .pf-qui-t b{font-weight:600}
 .pf-qui-t span{font-size:13px;color:#b4bccb}
 .pf-projets{margin-left:auto;display:flex;align-items:center;gap:4px;flex-wrap:wrap}
-.pf-projets-t{font-size:13px;color:#b4bccb;margin-right:8px}
+.pf-projets-t{font-size:13px;color:#b4bccb;margin:0 8px 0 14px;padding-left:18px;border-left:1px solid #3a3f4a}
 .pf-barre a.pf-proj{box-sizing:border-box;min-height:44px;padding:0 16px;display:flex;align-items:center;border:1px solid transparent;border-radius:22px;color:#b4bccb;background:none;text-decoration:none;font:400 14.5px/1.2 'Source Sans 3',system-ui,sans-serif;white-space:nowrap}
 .pf-barre a.pf-proj:hover{color:#ffffff;border-color:#646d80}
 .pf-barre a.pf-proj[aria-current="page"]{color:#ffffff;font-weight:600;background:#1d1c1a;border-color:#3d8bff}
@@ -59,6 +60,7 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .pf-theme .pf-sun{display:inline}:root:not([data-theme="light"]) .pf-theme .pf-moon{display:none}}
 .pf-barre a:focus-visible,.pf-barre button:focus-visible,.pf-skip:focus-visible{outline:2px solid #3d8bff;outline-offset:3px}
 .pf-projet[hidden]{display:none}
+.pf-attente #pf-sante{display:none}
 .pf-erreur{max-width:640px;margin:64px auto;padding:0 20px;font:400 17px/1.5 'Source Sans 3',system-ui,sans-serif}
 @media (max-width:760px){
   .pf-barre-in{padding:6px 16px 8px}
@@ -441,8 +443,9 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
 
 <header class="pf-barre">
   <div class="pf-barre-in">
-    <a class="pf-qui" href="#sante"><span class="pf-mono" aria-hidden="true">JMA</span><span class="pf-qui-t"><b>Jean-Marc Aoun</b><span>AI Product Manager</span></span></a>
-    <nav class="pf-projets" aria-label="Mes quatre projets">
+    <a class="pf-qui" href="#portfolio" aria-label="Jean-Marc Aoun, AI Product Manager : accueil du portfolio"><span class="pf-mono" aria-hidden="true">JMA</span><span class="pf-qui-t"><b>Jean-Marc Aoun</b><span>AI Product Manager</span></span></a>
+    <nav class="pf-projets" aria-label="Accueil du portfolio et mes quatre projets">
+        <a class="pf-proj pf-acc" href="#portfolio" data-projet="accueil">Accueil portfolio</a>
         <span class="pf-projets-t" aria-hidden="true">Mes quatre projets</span>
         <a class="pf-proj" href="#sante" data-projet="sante" aria-current="page">IA en santé</a>
         <a class="pf-proj" href="#tmocare" data-projet="tmocare">TMO Care</a>
@@ -867,18 +870,26 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
 <div class="pf-projet" id="pf-replai" data-projet="replai" hidden></div>
 <div class="pf-projet" id="pf-fanunit" data-projet="fanunit" hidden></div>
 <div class="pf-projet" id="pf-tmocare" data-projet="tmocare" hidden></div>
+<div class="pf-projet" id="pf-accueil" data-projet="accueil" hidden></div>
 
 <script>
 /* Une seule adresse : la page santé est écrite ici ; ReplAI stats et Fanunit
    sont chargés au premier affichage depuis projets/, puis gardés en mémoire.
+   Sans ancre (ou #portfolio) : l'accueil du portfolio, chargé lui aussi depuis projets/.
    Ancres : #sante/<onglet>, #replai/<chapitre>, #fanunit/<chapitre>, #tmocare/<chapitre>. */
 (function () {
   var doc = document.documentElement;
   var $ = function (id) { return document.getElementById(id); };
-  var titreSante = document.title;
+  var titreSante = 'Choisir, tester et spécialiser une IA pour les paramédicaux – Jean-Marc Aoun';
   var ONGLETS = ['', 'modele', 'evaluation', 'validation', 'reevaluation', 'banc', 'garde-fous', 'suite'];
   var ALIAS = { 'banc-essai': 'evaluation', 'progression': 'reevaluation' };
   var PROJETS = {
+    accueil: {
+      url: 'projets/accueil.html',
+      titre: 'Jean-Marc Aoun – AI Product Manager',
+      couleurs: ['#0c0c0d', '#0c0c0d'],
+      chapitres: ['accueil']
+    },
     replai: {
       url: 'projets/replai.html',
       titre: 'ReplAI stats – Jean-Marc Aoun, AI Product Manager & Builder',
@@ -898,7 +909,7 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
       chapitres: ['accueil', 'resultats', 'principe', 'fonctions', 'technique', 'contact']
     }
   };
-  var conteneurs = { sante: $('pf-sante'), replai: $('pf-replai'), fanunit: $('pf-fanunit'), tmocare: $('pf-tmocare') };
+  var conteneurs = { sante: $('pf-sante'), replai: $('pf-replai'), fanunit: $('pf-fanunit'), tmocare: $('pf-tmocare'), accueil: $('pf-accueil') };
   var liensProjets = [].slice.call(document.querySelectorAll('.pf-proj'));
   var boutonTheme = $('pfTheme');
   var metaCouleur = document.querySelector('meta[name="theme-color"]');
@@ -910,10 +921,11 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
   function lire(hash) {
     var h = (hash || '').replace(/^#/, '');
     var parts = h.split('/'), p = parts[0], c = parts.slice(1).join('/');
-    if (!h || p === 'sante') { var a = ALIAS[c]; return { projet: 'sante', cle: ONGLETS.indexOf(a || c) > 0 ? (a || c) : '', alias: !!a }; }
-    if (PROJETS[p]) return { projet: p, cle: PROJETS[p].chapitres.indexOf(c) >= 0 ? c : '' };
+    if (!h || h === 'portfolio') return { projet: 'accueil', cle: '' };
+    if (p === 'sante') { var a = ALIAS[c]; return { projet: 'sante', cle: ONGLETS.indexOf(a || c) > 0 ? (a || c) : '', alias: !!a }; }
+    if (p !== 'accueil' && PROJETS[p]) return { projet: p, cle: PROJETS[p].chapitres.indexOf(c) >= 0 ? c : '' };
     if (PROJETS.replai.chapitres.indexOf(p) >= 0) return { projet: 'replai', cle: p, ancien: true };
-    return { projet: 'sante', cle: '' };
+    return { projet: 'accueil', cle: '' };
   }
 
   /* ---------- Thème (ReplAI et Fanunit ; la page santé reste sombre) ---------- */
@@ -967,7 +979,8 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
       while (conteneurs[prec].firstChild) cadre.appendChild(conteneurs[prec].firstChild);
       reserves[prec] = cadre;
     }
-    ['sante', 'replai', 'fanunit', 'tmocare'].forEach(function (k) {
+    doc.className = doc.className.replace(' pf-attente', '');
+    ['sante', 'replai', 'fanunit', 'tmocare', 'accueil'].forEach(function (k) {
       var st = $('css-' + k);
       if (st) st.media = k === p ? 'all' : 'not all';
       conteneurs[k].hidden = k !== p;
@@ -978,7 +991,7 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
       if (a.getAttribute('data-projet') === p) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
     });
-    boutonTheme.hidden = p === 'sante';
+    boutonTheme.hidden = p === 'sante' || p === 'accueil';
     majTheme();
     if (p !== 'sante' && enAttente[p]) {
       initChapitres(p);
@@ -1056,7 +1069,7 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
     });
     document.title = i ? libelles[i] + ' – IA en santé – Jean-Marc Aoun' : titreSante;
     if (o.ancre) {
-      var cible = i ? '#sante/' + ONGLETS[i] : (location.hash ? '#sante' : '');
+      var cible = i ? '#sante/' + ONGLETS[i] : '#sante';
       if (cible !== location.hash && history.replaceState) history.replaceState(null, '', cible || location.pathname + location.search);
     }
     if (o.focusOnglet) onglets[i].focus();
@@ -1149,7 +1162,7 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
     a.addEventListener('focus', go);
   });
   var libre = window.requestIdleCallback || function (f) { return setTimeout(f, 2500); };
-  window.addEventListener('load', function () { libre(function () { precharger('replai'); precharger('fanunit'); precharger('tmocare'); }, { timeout: 5000 }); });
+  window.addEventListener('load', function () { libre(function () { precharger('accueil'); precharger('replai'); precharger('fanunit'); precharger('tmocare'); }, { timeout: 5000 }); });
 
   majTheme();
   aller(lire(location.hash), false);
