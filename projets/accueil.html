@@ -1,0 +1,89 @@
+<meta name="robots" content="noindex">
+<!-- Fragment chargé par index.html (accueil du portfolio). Il ne s'ouvre pas seul : https://jimogit.github.io/ -->
+<style>
+@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/space-grotesk-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
+/* ===================== Accueil du portfolio : sombre, une page, quatre projets ===================== */
+:root{color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:#0c0c0d;color:#f3f4f6;font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.a-page{max-width:1240px;margin:0 auto;padding:44px 20px 40px}
+@media (min-width:760px){.a-page{padding:48px 48px 40px}}
+.a-tete{display:grid;gap:28px;grid-template-columns:minmax(0,1fr);align-items:end;padding-bottom:36px}
+@media (min-width:980px){.a-tete{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:64px;padding-bottom:36px}}
+.a-tete h1{margin:0;font:500 clamp(36px,4.6vw,60px)/1.04 'Space Grotesk',system-ui,sans-serif;letter-spacing:-.035em;text-wrap:balance}
+.a-tete h1 span{color:#8f98a8}
+.a-moi{margin:0;color:#b4bccb;max-width:44ch}
+.a-moi b{color:#f3f4f6;font-weight:600}
+.a-cta{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px}
+.a-btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:23px;border:1px solid #646d80;color:#fff;text-decoration:none;font:500 15.5px/1 'Inter',system-ui,sans-serif}
+.a-btn:hover{border-color:#fff}
+.a-btn.plein{background:#f3f4f6;border-color:#f3f4f6;color:#0c0c0d}
+.a-btn.plein:hover{background:#fff}
+.a-liste{list-style:none;margin:0;padding:0;border-top:1px solid #2b2925}
+.a-liste li{border-bottom:1px solid #2b2925}
+.a-proj{--c:#3d8bff;position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:6px 28px;padding:24px 4px 26px;color:inherit;text-decoration:none}
+@media (min-width:980px){.a-proj{grid-template-columns:minmax(0,280px) minmax(0,1fr) minmax(0,240px) auto;align-items:center;padding:19px 12px}}
+.a-proj:hover{background:#141415}
+.a-proj:focus-visible,.a-btn:focus-visible{outline:2px solid #3d8bff;outline-offset:3px;border-radius:6px}
+.a-nom{display:flex;align-items:center;gap:14px;font:500 clamp(26px,3vw,34px)/1.1 'Space Grotesk',system-ui,sans-serif;letter-spacing:-.02em}
+.a-nom i{flex:none;width:12px;height:12px;border-radius:3px;background:var(--c)}
+.a-quoi{margin:0;color:#d5d9e0;max-width:52ch}
+.a-quoi small{display:block;margin-top:4px;color:#8f98a8;font-size:15px}
+.a-fait{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.a-etat{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;border:1px solid #3a3f4a;font:500 13.5px/1.2 'Inter',system-ui,sans-serif;color:#d5d9e0;white-space:nowrap}
+.a-etat::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c)}
+.a-etat.fini::before{background:none;border:1.5px solid #8f98a8}
+.a-chiffre{font-size:15px;color:#b4bccb}
+.a-chiffre b{color:#f3f4f6;font-weight:600}
+.a-explorer{justify-self:start;margin-top:8px;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 18px;border-radius:22px;border:1px solid #646d80;color:#f3f4f6;font:500 15px/1 'Inter',system-ui,sans-serif;white-space:nowrap}
+@media (min-width:980px){.a-explorer{justify-self:end;margin-top:0}}
+.a-proj:hover .a-explorer{background:var(--c);border-color:var(--c);color:#0c0c0d}
+.a-proj:hover .a-nom{color:#fff}
+.a-pied{margin:28px 0 0;color:#8f98a8;font-size:14.5px}
+@media (prefers-reduced-motion:no-preference){.a-proj,.a-explorer{transition:background-color .15s,color .15s,border-color .15s}}
+</style>
+
+<main id="contenu" tabindex="-1">
+<section class="a-page" id="accueil" data-panel aria-labelledby="a-titre">
+  <div class="a-tete">
+    <h1 id="a-titre">Des produits numériques pour la santé et le sport, <span>pensés depuis le terrain.</span></h1>
+    <div>
+      <p class="a-moi">Je suis <b>Jean-Marc Aoun</b>, AI Product Manager freelance en Île-de-France. Depuis une dizaine d'années, je développe des solutions numériques dans la santé et le sport, mais aussi dans d'autres secteurs.</p>
+      <div class="a-cta">
+        <a class="a-btn plein" href="https://www.linkedin.com/in/jean-marc-aoun-product-manager" target="_blank" rel="noopener">Me contacter sur LinkedIn<span class="pf-sr"> (nouvel onglet)</span></a>
+      </div>
+    </div>
+  </div>
+
+  <ul class="a-liste" aria-label="Mes quatre projets">
+    <li><a class="a-proj" href="#sante" style="--c:#3d8bff">
+      <span class="a-nom"><i aria-hidden="true"></i>IA en santé</span>
+      <p class="a-quoi">Choisir, tester et spécialiser une IA pour les paramédicaux.<small>Chef de projet et AI Product Manager, chez Alphanumerix</small></p>
+      <span class="a-fait"><span class="a-etat">En cours</span><span class="a-chiffre"><b>15 modèles</b> comparés, <b>4&#8239;566</b> réponses notées</span></span>
+      <span class="a-explorer">Explorer<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a></li>
+    <li><a class="a-proj" href="#tmocare" style="--c:#d9f24f">
+      <span class="a-nom"><i aria-hidden="true"></i>TMO Care</span>
+      <p class="a-quoi">Le carnet de suivi des traitements médicamenteux de l'obésité.<small>Conception et produit, version bêta d'un dispositif de santé</small></p>
+      <span class="a-fait"><span class="a-etat">En service</span><span class="a-chiffre">Affichée dans <b>2 CSO</b> d'Île-de-France</span></span>
+      <span class="a-explorer">Explorer<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a></li>
+    <li><a class="a-proj" href="#replai" style="--c:#66b8ea">
+      <span class="a-nom"><i aria-hidden="true"></i>ReplAI stats</span>
+      <p class="a-quoi">Les statistiques du sport amateur, saisies en direct au bord du terrain.<small>Spécifiée, construite et testée en match réel</small></p>
+      <span class="a-fait"><span class="a-etat">En service</span><span class="a-chiffre">Dans plusieurs <b>clubs amateurs</b></span></span>
+      <span class="a-explorer">Explorer<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a></li>
+    <li><a class="a-proj" href="#fanunit" style="--c:#a2c91e">
+      <span class="a-nom"><i aria-hidden="true"></i>Fanunit</span>
+      <p class="a-quoi">L'app mobile où les pas deviennent des points, puis des récompenses.<small>Cofondateur et chef de projet, de 2021 à 2024</small></p>
+      <span class="a-fait"><span class="a-etat fini">Fermée en 2024</span><span class="a-chiffre"><b>4&#8239;000+</b> utilisateurs réguliers, <b>12</b> contrats</span></span>
+      <span class="a-explorer">Explorer<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a></li>
+  </ul>
+  <p class="a-pied">© 2026 Jean-Marc Aoun</p>
+</section>
+</main>
