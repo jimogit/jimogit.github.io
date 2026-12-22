@@ -33,7 +33,7 @@
 {"@context":"https://schema.org","@type":"Person","name":"Jean-Marc Aoun","jobTitle":"Chef de projet / product manager Health Tech","worksFor":{"@type":"Organization","name":"Alphanumerix"},"address":{"@type":"PostalAddress","addressRegion":"Île-de-France","addressCountry":"FR"},"sameAs":["https://www.linkedin.com/in/jean-marc-aoun-product-manager"]}
 </script>
 
-<!-- Barre commune aux trois projets : toujours active, classes en pf-. -->
+<!-- Barre commune aux quatre projets : toujours active, classes en pf-. -->
 <style id="css-commun">
 .pf-sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .pf-skip{position:absolute;left:12px;top:-60px;z-index:100;padding:10px 16px;border-radius:8px;background:#ffffff;color:#0c0c0d;font:600 15px/1.2 'Source Sans 3',system-ui,sans-serif;text-decoration:none}
@@ -442,9 +442,10 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
 <header class="pf-barre">
   <div class="pf-barre-in">
     <a class="pf-qui" href="#sante"><span class="pf-mono" aria-hidden="true">JMA</span><span class="pf-qui-t"><b>Jean-Marc Aoun</b><span>Product manager</span></span></a>
-    <nav class="pf-projets" aria-label="Mes trois projets">
-        <span class="pf-projets-t" aria-hidden="true">Mes trois projets</span>
+    <nav class="pf-projets" aria-label="Mes quatre projets">
+        <span class="pf-projets-t" aria-hidden="true">Mes quatre projets</span>
         <a class="pf-proj" href="#sante" data-projet="sante" aria-current="page">IA en santé</a>
+        <a class="pf-proj" href="#tmocare" data-projet="tmocare">TMO Care</a>
         <a class="pf-proj" href="#replai" data-projet="replai">ReplAI stats</a>
         <a class="pf-proj" href="#fanunit" data-projet="fanunit">Fanunit</a>
     </nav>
@@ -865,11 +866,12 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
 
 <div class="pf-projet" id="pf-replai" data-projet="replai" hidden></div>
 <div class="pf-projet" id="pf-fanunit" data-projet="fanunit" hidden></div>
+<div class="pf-projet" id="pf-tmocare" data-projet="tmocare" hidden></div>
 
 <script>
 /* Une seule adresse : la page santé est écrite ici ; ReplAI stats et Fanunit
    sont chargés au premier affichage depuis projets/, puis gardés en mémoire.
-   Ancres : #sante/<onglet>, #replai/<chapitre>, #fanunit/<chapitre>. */
+   Ancres : #sante/<onglet>, #replai/<chapitre>, #fanunit/<chapitre>, #tmocare/<chapitre>. */
 (function () {
   var doc = document.documentElement;
   var $ = function (id) { return document.getElementById(id); };
@@ -883,6 +885,12 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
       couleurs: ['#eef2f7', '#10141d'],
       chapitres: ['accueil', 'besoin', 'livre', 'gamification', 'terrain', 'parcours', 'roadmap', 'technique', 'contact']
     },
+    tmocare: {
+      url: 'projets/tmocare.html',
+      titre: 'TMO Care – Jean-Marc Aoun, AI Product Manager',
+      couleurs: ['#ffffff', '#0e2a33'],
+      chapitres: ['accueil', 'terrain', 'principe', 'apprendre', 'choix', 'technique', 'contact']
+    },
     fanunit: {
       url: 'projets/fanunit.html',
       titre: 'Fanunit – Jean-Marc Aoun, cofondateur et chef de projet',
@@ -890,7 +898,7 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
       chapitres: ['accueil', 'resultats', 'principe', 'fonctions', 'technique', 'contact']
     }
   };
-  var conteneurs = { sante: $('pf-sante'), replai: $('pf-replai'), fanunit: $('pf-fanunit') };
+  var conteneurs = { sante: $('pf-sante'), replai: $('pf-replai'), fanunit: $('pf-fanunit'), tmocare: $('pf-tmocare') };
   var liensProjets = [].slice.call(document.querySelectorAll('.pf-proj'));
   var boutonTheme = $('pfTheme');
   var metaCouleur = document.querySelector('meta[name="theme-color"]');
@@ -959,7 +967,7 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
       while (conteneurs[prec].firstChild) cadre.appendChild(conteneurs[prec].firstChild);
       reserves[prec] = cadre;
     }
-    ['sante', 'replai', 'fanunit'].forEach(function (k) {
+    ['sante', 'replai', 'fanunit', 'tmocare'].forEach(function (k) {
       var st = $('css-' + k);
       if (st) st.media = k === p ? 'all' : 'not all';
       conteneurs[k].hidden = k !== p;
@@ -1141,7 +1149,7 @@ body{margin:0;background:var(--fond);color:var(--texte);font-family:var(--corps)
     a.addEventListener('focus', go);
   });
   var libre = window.requestIdleCallback || function (f) { return setTimeout(f, 2500); };
-  window.addEventListener('load', function () { libre(function () { precharger('replai'); precharger('fanunit'); }, { timeout: 5000 }); });
+  window.addEventListener('load', function () { libre(function () { precharger('replai'); precharger('fanunit'); precharger('tmocare'); }, { timeout: 5000 }); });
 
   majTheme();
   aller(lire(location.hash), false);
