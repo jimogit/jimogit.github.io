@@ -95,3 +95,4 @@ html[data-lang="fr"] x-e,html:not([data-lang="fr"]) x-f{display:none}
 }
 @media print{.R .tg,.R header nav,.R .pn,.R .back,.R .skip{display:none}}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.R .hero{grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr))}.R .hero>div:last-child{max-width:680px}
