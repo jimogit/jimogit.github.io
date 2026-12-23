@@ -1,5 +1,5 @@
 // Construit le site : node source/build.mjs (aucune dépendance)
-import fs from 'node:fs'; import path from 'node:path'; import {fileURLToPath} from 'node:url';
+import fs from 'node:fs'; import path from 'node:path'; import {createHash} from 'node:crypto'; import {fileURLToPath} from 'node:url';
 const S=path.dirname(fileURLToPath(import.meta.url)), R=path.dirname(S), U='https://jimogit.github.io/';
 const D=JSON.parse(fs.readFileSync(S+'/contenu-accueil-et-ia.json','utf8'));
 const {projets:P}=await import('./projets.mjs');
@@ -13,6 +13,7 @@ return `/* Fichier généré par source/build.mjs */
 ${[['Barlow','barlow',400],['Barlow','barlow',500],['Barlow','barlow',600],['Barlow','barlow',700],['Barlow Condensed','barlow-condensed',500],['Barlow Condensed','barlow-condensed',700]].map(([n,f,w])=>`@font-face{font-family:'${n}';font-weight:${w};font-display:swap;src:url(../fonts/${f}-latin-${w}-normal.woff2) format('woff2')}`).join('\n')}
 ${c}
 ${fs.readFileSync(S+'/site.css','utf8')}`};
+const V=createHash('md5').update(css()+fs.readFileSync(S+'/site.js','utf8')).digest('hex').slice(0,8);
 const home=t=>`<a class="lk back" href="index.html">← ${b(['Back to home','Retour à l’accueil'])}</a>`;
 function page({file,title,desc,og,body,isHome,extraHead=''}){
 const url=U+(file==='index.html'?'':file),h=isHome?'':'index.html';
@@ -42,7 +43,7 @@ fs.writeFileSync(`${R}/${file}`,`<!doctype html>
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preload" href="fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=${V}">
 ${extraHead}</head>
 <body class="R" data-t-en="${esc(title[0])}" data-t-fr="${esc(title[1])}">
 <a class="skip" href="#main">${b(['Skip to content','Aller au contenu'])}</a>
@@ -51,7 +52,7 @@ ${extraHead}</head>
 ${body}
 <footer id="contact"><strong>Jean-Marc Aoun</strong><span><a href="https://www.linkedin.com/in/jean-marc-aoun-product-manager">LinkedIn</a><a href="mailto:jmarc.aoun@gmail.com">jmarc.aoun@gmail.com</a></span></footer>
 </div>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=${V}"></script>
 </body>
 </html>
 `)}
