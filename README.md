@@ -2,15 +2,23 @@
 
 Portfolio de Jean-Marc Aoun, publié par GitHub Pages : https://jimogit.github.io/
 
-Une seule adresse pour quatre projets :
+Site statique, en anglais par défaut et en français, avec un mode clair et un mode sombre.
 
-- `index.html` : la barre commune et le projet « IA en santé », écrit en dur (accueil et sept onglets) ;
-- `projets/accueil.html` : l'accueil du portfolio (quatre projets sur une page), affiché quand l'adresse n'a pas d'ancre ;
-- `projets/tmocare.html`, `projets/replai.html`, `projets/fanunit.html` : TMO Care, ReplAI stats et Fanunit, chargés au premier affichage puis gardés en mémoire ;
-- `sante.html`, `tmocare.html`, `fanunit.html`, `replai.html` : pages de renvoi, pour les anciens liens et pour garder une carte de partage propre à chaque projet.
+- `index.html` : l'accueil (compétences, projets, parcours) ;
+- `allied-health-professional-ai.html`, `tmocare.html`, `replai.html`, `fanunit.html` : une page par projet ;
+- `replai-demo.html` : la démo interactive de ReplAI stats, en français ;
+- `sante.html` : renvoi vers la page du projet d'IA, pour les anciens liens.
 
-Ancres : aucune ou `#portfolio` pour l'accueil, `#sante/<onglet>`, `#tmocare/<chapitre>`, `#replai/<chapitre>`, `#fanunit/<chapitre>`. Les anciens liens (`/#besoin`, `fanunit.html#resultats`…) restent valides.
+Pour partager directement la version française : ajouter `?lang=fr` à l'adresse.
 
-Site statique, sans outil de construction. Polices auto-hébergées dans `fonts/` (licences OFL jointes), images dans `img/`.
+## Modifier le site
 
-Pour tester en local, servir le dossier (`python3 -m http.server`, puis http://localhost:8000/) : ouvert directement depuis le disque, le navigateur refuse de charger les fragments de `projets/`.
+Les pages sont générées. Ne pas les modifier à la main :
+
+- `source/contenu-accueil-et-ia.json` : textes de l'accueil et du projet d'IA, en anglais (`en`) et en français (`fr`) ;
+- `source/projets.mjs` : textes de TMO Care, ReplAI stats et Fanunit, sous la forme `[anglais, français]` ;
+- `source/base.css`, `source/site.css`, `source/site.js`, `source/terrain.svg` : style, interactions et terrain.
+
+Puis lancer `node source/build.mjs` (Node 18 ou plus, aucune dépendance).
+
+Polices auto-hébergées dans `fonts/`, images dans `img/`, images de partage dans `og/`.

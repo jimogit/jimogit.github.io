@@ -1,5 +1,12 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Démo ReplAI stats – Jean-Marc Aoun</title>
+<meta name="description" content="Démo interactive de la saisie en match de ReplAI stats, reconstituée à partir de l'interface de l'app.">
 <meta name="robots" content="noindex">
-<!-- Fragment chargé par index.html (projet replai). Il ne s'ouvre pas seul : https://jimogit.github.io/#replai -->
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <style>
 @font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/anton-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Lalezar';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/lalezar-latin-400-normal.woff2) format('woff2')}
@@ -432,12 +439,9 @@ h2.t{
 
 /* ===================== Polices (SIL Open Font License) : Source Serif 4 et Source Sans 3, dans /fonts ===================== */
 @font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/source-sans-3-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Source Sans 3';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/source-sans-3-latin-400-italic.woff2) format('woff2')}
 @font-face{font-family:'Source Sans 3';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/source-sans-3-latin-600-normal.woff2) format('woff2')}
 @font-face{font-family:'Source Sans 3';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/source-sans-3-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/source-serif-4-latin-700-normal.woff2) format('woff2')}
-:root{--serif:'Source Serif 4',Georgia,'Times New Roman',serif;--sans:'Source Sans 3',system-ui,-apple-system,'Segoe UI',sans-serif}
+:root{--serif:'Source Sans 3',system-ui,sans-serif;--sans:'Source Sans 3',system-ui,-apple-system,'Segoe UI',sans-serif}
 
 /* ===================== Bascule entre les deux projets ===================== */
 .projects{background:#0b1020;color:#fff;border-bottom:1px solid rgba(255,255,255,.16)}
@@ -531,56 +535,16 @@ h3{font-family:var(--serif);font-weight:600}
 .viseur{display:none}
 .who b{font-family:var(--serif);font-weight:700;font-size:18px}
 .who span span{font-size:15px}
+
+.retour{display:flex;flex-wrap:wrap;gap:6px 24px;padding:14px 24px;font:600 16px/1.3 'Source Sans 3',system-ui,sans-serif}.retour a{color:#e9edf5;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+@media(min-width:900px){.hero-grid{grid-template-columns:auto minmax(0,460px)!important;grid-template-areas:"demo note"!important;justify-content:center;align-items:center!important}}
+@media(max-width:899px){.hero-grid{grid-template-areas:"note" "demo"!important}}
 </style>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <defs>
-    <symbol id="mk-fanunit" viewBox="-1 3 46.3 56">
-      <path style="fill:var(--sh)" transform="translate(-29 -26.301)" d="M73.28,61.461c0,12.216-22.14,22.14-22.14,22.14h0S29,73.677,29,61.461V30.924a55.322,55.322,0,0,1,44.28,0h0Z"/>
-      <path style="fill:var(--ft)" transform="translate(-62.331 9.628)" d="M81.642,26.635c-1.915.656-3.606,1.074-6.036,1.82C76.54,40.25,87.693,35.566,81.642,26.635ZM71.685,15.8c.126-3.541.75-8.187,5.718-7.459,2.329.608,4.05,3.166,4.859,7.579a21.193,21.193,0,0,1-.338,7.874c-.479,1.439-.316,1.35-.831,1.624-1.992.449-3.963.945-5.971,1.452C73.082,25.43,71.407,17.783,71.685,15.8Zm15.333-.272a21.207,21.207,0,0,1-.338-7.874c.809-4.413,2.53-6.972,4.859-7.579,4.968-.728,5.592,3.917,5.718,7.459.278,1.981-1.4,9.629-3.438,11.069-2.008-.506-3.979-1-5.971-1.452C87.334,16.88,87.5,16.968,87.018,15.529Zm6.318,4.661C92.4,31.984,81.249,27.3,87.3,18.37,89.215,19.026,90.906,19.443,93.335,20.19Z"/>
-    </symbol>
-  </defs>
-</svg>
-
-<nav class="chapters" aria-label="Chapitres">
-  <div class="wrap">
-    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="chapList"><span class="m-closed">Menu</span><span class="m-open">Fermer le menu</span><span class="m-r" id="menuCur">Accueil</span></button>
-    <ul class="chap-list" id="chapList">
-      <li><a href="#replai/accueil">Accueil</a></li>
-      <li><a href="#replai/besoin">Le besoin</a></li>
-      <li><a href="#replai/livre">Livré</a></li>
-      <li><a href="#replai/gamification">Gamification</a></li>
-      <li><a href="#replai/terrain">Terrain</a></li>
-      <li><a href="#replai/parcours">Parcours</a></li>
-      <li><a href="#replai/roadmap">Roadmap</a></li>
-      <li><a href="#replai/technique">Technique</a></li>
-      <li><a href="#replai/contact">Contact</a></li>
-    </ul>
-  </div>
-</nav>
-
-<main id="contenu" tabindex="-1">
-
-<!-- ===================== HERO ===================== -->
-<section class="hero" id="accueil" data-panel aria-labelledby="titre">
-    <div class="wrap hero-grid">
-    <div class="intro">
-      <p class="pilot">En test en club amateur depuis septembre 2026, au basket</p>
-      <h1 id="titre">ReplAI <span class="st">stats</span></h1>
-      <p class="lead">Les stats du sport amateur, saisies en direct depuis le bord du terrain, avec la vidéo de chaque action.</p>
-      <p class="lead-2">J'ai mené ce produit de l'idée au terrain&#8239;: le besoin, les spécifications, le backlog, la construction avec Claude Code, l'identité visuelle et les tests en club. L'app couvre aujourd'hui le basket, le football et le Taekwondo, avec une progression qui récompense l'assiduité.</p>
-      <div class="ctas">
-        <a class="btn btn-primary" href="https://www.linkedin.com/in/jean-marc-aoun-product-manager" target="_blank" rel="noopener">
-          <span>Me contacter sur LinkedIn</span>
-        </a>
-        <a class="btn btn-line" href="https://replai-stats.netlify.app/" target="_blank" rel="noopener">
-          <span>Essayer l'app</span>
-          <span class="sr">(nouvel onglet)</span>
-        </a>
-      </div>
-      <p class="cta-note">L'app se prend en main sur téléphone, dans Chrome, Edge ou Samsung Internet.</p>
-    </div>
-
-    <div class="demo" id="demo">
+</head>
+<body>
+<nav class="retour"><a href="replai.html">← ReplAI stats</a><a href="index.html">Accueil du portfolio · Home</a></nav>
+<main class="hero"><div class="wrap hero-grid">
+<div class="demo" id="demo">
       
       <div class="phone" id="phone">
         <div class="screen-box" role="region" aria-label="Démo interactive de la saisie en match, reconstituée à partir de l'interface de ReplAI stats">
@@ -660,226 +624,7 @@ h3{font-family:var(--serif);font-weight:600}
       </div>
       <noscript><p class="note-small">La démo a besoin de JavaScript pour réagir.</p></noscript>
     </aside>
-  </div>
-</section>
-
-<!-- ===================== LE BESOIN ===================== -->
-<section class="sec" id="besoin" data-panel aria-labelledby="t-besoin">
-  <div class="wrap need-grid">
-    <div>
-      <h2 class="t" id="t-besoin">Le besoin, vu du bord du terrain</h2>
-      <p class="sec-intro">Dans un club amateur, les stats reposent sur un parent bénévole, une feuille et un stylo. Pendant qu'il écrit, l'action suivante lui échappe, la feuille devient illisible et finit au fond d'un sac. Le logiciel fédéral, lui, ne se manie pas debout au bord du terrain.</p>
-      <p class="sec-intro">Côté vidéo, c'est pire&#8239;: une heure d'images que personne ne regarde, et aucune trace des actions de chaque joueur. Les outils des pros, comme Hudl ou Genius Sports, ne sont pas faits pour le budget d'un club de département.</p>
-      <p class="sec-intro muted">L'utilisateur principal est le parent-statisticien&#8239;: il vient voir jouer son enfant, il a son téléphone en main et il n'est pas technicien. Viennent ensuite le coach, qui veut la feuille et des extraits pour débriefer, et le joueur, qui veut ses actions pour Instagram.</p>
-    </div>
-    <table class="obs">
-      <caption>Chaque choix d'interface part d'une observation de match. La première testeuse, mère d'un joueur, en a dicté plusieurs.</caption>
-      <thead><tr><th scope="col">Ce que j'ai observé</th><th scope="col">Ce que j'ai décidé</th></tr></thead>
-      <tbody>
-        <tr><td>Debout, le téléphone qui filme dans une main, on ne quitte pas le jeu des yeux.</td><td>Un seul bouton géant, NOUVELLE ACTION, à taper au pouce sans viser.</td></tr>
-        <tr><td>Le temps de trouver le bon joueur, l'action est passée.</td><td>L'appui fige l'instant&#8239;: la vidéo de 6&nbsp;s avant à 3&nbsp;s après est déjà capturée. On qualifie ensuite à son rythme.</td></tr>
-        <tr><td>Une heure de vidéo brute, personne ne la regarde.</td><td>Chaque action devient un clip, rangé par joueur et par type, puis assemblé en compilation.</td></tr>
-        <tr><td>Dans le feu de l'action, on se trompe de joueur.</td><td>Corriger le joueur après coup, sans ressaisir l'action.</td></tr>
-        <tr><td>Des parents l'ont dit&#8239;: en plein écran, le bloc de saisie cachait l'image.</td><td>L'image n'est jamais recouverte&#8239;: les commandes passent dans une bande en bas, ou un rail à droite en paysage.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<!-- ===================== LIVRÉ ===================== -->
-<section class="sec" id="livre" data-panel aria-labelledby="t-livre">
-  <div class="wrap">
-    <h2 class="t" id="t-livre">Ce qui est livré aujourd'hui</h2>
-    <p class="sec-intro">Le basket est le sport de départ, celui du terrain : tout ce qui suit y est utilisé en match par les testeurs, sur leur propre téléphone. Le football et le Taekwondo sont arrivés début novembre.</p>
-    <ul class="feat">
-      <li>
-        <div><h3>Saisie en direct, au toucher</h3><p>NOUVELLE ACTION, le joueur, l'action. Points, rebonds offensifs et défensifs, passes décisives, contres, interceptions, fautes provoquées, pertes de balle. La feuille de stats se remplit en direct.</p></div>
-      </li>
-      <li>
-        <div><h3>Un clip vidéo par action</h3><p>La caméra filme en continu, sans le son. Chaque appui découpe un clip autour de l'instant. Les clips se rangent par joueur et par type, et s'assemblent en compilation avec une capsule d'intro, prête à partager.</p></div>
-      </li>
-      <li>
-        <div><h3>Des erreurs qui se rattrapent</h3><p>Annuler la dernière action, réattribuer n'importe quelle saisie au bon joueur, ajouter une action oubliée. La feuille se recalcule toute seule.</p></div>
-      </li>
-      <li>
-        <div><h3>Feuille de match en PDF et en image</h3><p>Au format A4, avec le logo, depuis un match archivé. Elle s'enregistre ou s'envoie en un geste.</p></div>
-      </li>
-      <li>
-        <div><h3>Stories Instagram</h3><p>Une story par joueur avec ses stats du match, en 9:16 ou en carré, sur sa photo quand l'équipe en a une.</p></div>
-      </li>
-      <li>
-        <div><h3>Équipes et archives</h3><p>Des effectifs réutilisables avec photos, des matchs archivés à rouvrir. L'app s'installe sur l'écran d'accueil et toutes les données restent sur le téléphone.</p></div>
-      </li>
-    </ul>
-    <h3 class="sub-t">Trois sports, un même socle</h3>
-    <ul class="feat">
-      <li>
-        <div><h3>Basket</h3><p>Le sport d'origine&#8239;: la saisie au toucher, les clips par joueur, la feuille de stats, les stories et les archives décrites plus haut.</p></div>
-      </li>
-      <li>
-        <div><h3>Football</h3><p>Il reprend le moteur du basket (caméra, clips, temps forts, corrections, compilations) avec son propre vocabulaire&#8239;: buts, passes décisives, tirs cadrés ou non, récupérations, duels, tacles, fautes, cartons et but encaissé. Le score s'affiche en direct et la feuille donne les tirs cadrés sur le total des tirs.</p></div>
-      </li>
-      <li>
-        <div><h3>Taekwondo</h3><p>Un autre rythme&#8239;: on filme une compétition, combat après combat et round après round. L'app saisit les points de chaque camp, bleu et rouge, garde les temps forts, propose le résultat du combat et range tout par athlète. On peut revoir un round à l'instant d'une action, puis partager une story ou une feuille de stats. Un round filmé est sauvegardé au fil de l'eau&#8239;: si l'app plante, il se récupère.</p></div>
-      </li>
-    </ul>
-    <p class="limits"><b>Limites assumées.</b> La vidéo demande Chrome, Edge ou Samsung Internet&#8239;; sur les autres navigateurs, l'app prévient dès l'ouverture et les stats restent disponibles. Elle ne fonctionne pas encore sans réseau&#8239;: c'est au programme.</p>
-  </div>
-</section>
-
-<!-- ===================== GAMIFICATION ===================== -->
-<section class="sec" id="gamification" data-panel aria-labelledby="t-gamif">
-  <div class="wrap">
-    <h2 class="t" id="t-gamif">Récompenser l'assiduité, jamais le résultat</h2>
-    <p class="sec-intro">Début novembre, l'app a gagné une progression&#8239;: Replo, une mascotte que chaque joueur habille à ses couleurs, des grades qui montent avec l'usage, et un Vestiaire où tout se retrouve. Une règle l'organise&#8239;: on récompense la régularité dans l'app, jamais un score, une victoire ou une médaille. Une partie du public est mineure, et personne ne doit se sentir moins bon à cause de l'app.</p>
-    <ul class="feat">
-      <li>
-        <div><h3>Replo, la mascotte</h3><p>Il porte la tenue du sport actif&#8239;: maillot de basket ou de football, dobok de Taekwondo dont la ceinture suit le grade. Le joueur choisit le numéro et les deux couleurs de son maillot, la couleur du pelage parmi douze, et le nom de son Replo. Il joue une animation propre au sport quand un grade est franchi.</p></div>
-      </li>
-      <li>
-        <div><h3>De l'XP et des grades</h3><p>Un match filmé et terminé rapporte 100&nbsp;XP, un combat filmé 60, un temps fort filmé 5, un partage abouti 20, une compétition de Taekwondo terminée 150. Au basket et au football, huit grades, de Départemental (District au football) à Légende&#8239;; au Taekwondo, les ceintures, de la blanche à la noire.</p></div>
-      </li>
-      <li>
-        <div><h3>Un défi par mois</h3><p>Un défi fixe par mois et par sport, le même pour tout le monde, par exemple filmer trois matchs&#8239;: 150&nbsp;XP à la clé. Les semaines actives s'additionnent sans jamais retomber&#8239;: une semaine sans match ne fait rien perdre.</p></div>
-      </li>
-      <li>
-        <div><h3>Des objets à gagner</h3><p>Brassard de capitaine, bandeau, maillot extérieur, maillot Élite, plastron et protections au Taekwondo&#8239;: ils se gagnent à l'usage, jamais à l'achat, et se portent sur Replo. Les premiers utilisateurs, avant le 31&nbsp;mars 2027, gagnent un maillot Fondateur.</p></div>
-      </li>
-    </ul>
-    <p class="limits"><b>Garde-fous.</b> Ni monnaie, ni boutique, ni hasard, ni série quotidienne qui casse. Une séance trop courte ou trop pauvre en saisies ne rapporte rien, sans message, pour que personne ne gonfle sa progression&#8239;; le journal en garde la trace pour régler les seuils. Rien n'est rétroactif et tout reste sur le téléphone. Les barèmes sont des réglages de départ, que j'ajusterai avec l'usage.</p>
-  </div>
-</section>
-
-<!-- ===================== TERRAIN ===================== -->
-<section class="sec" id="terrain" data-panel aria-labelledby="t-terrain">
-  <div class="wrap field-grid">
-    <div>
-      <h2 class="t" id="t-terrain">Testé en vrai match</h2>
-      <p class="sec-intro">Depuis septembre 2026, ReplAI stats est testé en match au basket par plusieurs testeurs, dans plusieurs clubs amateurs&#8239;: matchs de jeunes et matchs seniors complets.</p>
-      <p class="sec-intro">Le football, le Taekwondo et la progression sont plus récents, livrés début novembre&#8239;: ils n'ont pas encore le même recul. Le basket reste de loin le sport le plus testé, et les mesures ci-dessous ne distinguent pas les sports.</p>
-      <p class="sec-intro">Chaque retour du bord du terrain repart dans le backlog. L'écran de match, le plein écran caméra et les fenêtres de saisie viennent d'être refaits à partir de ces retours&#8239;; comme chaque version, ils passent par un match réel avant d'être mis en ligne.</p>
-    </div>
-    <figure class="sheet-fig">
-    <div class="sheet-box">
-    <table class="sheet" aria-describedby="sheet-cap">
-      <thead><tr><th scope="col">Pendant les tests</th><th scope="col">Total</th></tr></thead>
-      <tbody>
-        <tr><td>Actions saisies en match</td><td>≈ 1 270</td></tr>
-        <tr><td>Matchs archivés</td><td>65</td></tr>
-        <tr><td>Compilations vidéo générées</td><td>158</td></tr>
-        <tr><td>Stories générées</td><td>99</td></tr>
-        <tr><td>Feuilles de stats exportées</td><td>60</td></tr>
-      </tbody>
-    </table>
-    </div>
-    <figcaption id="sheet-cap">Mesures d'usage de l'app, relevées le 15 décembre 2026, tous sports confondus.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<!-- ===================== PARCOURS ===================== -->
-<section class="sec" id="parcours" data-panel aria-labelledby="t-parcours">
-  <div class="wrap">
-    <h2 class="t" id="t-parcours">De l'idée au terrain, étape par étape</h2>
-    <p class="sec-intro">Je ne suis pas développeur. J'ai tenu le rôle de Product Manager du début à la fin, et j'ai construit avec Claude Code, un agent d'IA qui écrit le code à partir de mes consignes.</p>
-    <ol class="steps">
-      <li><h3>Cadrer le besoin</h3><p>Problème, utilisateurs, périmètre et limites écrits avant la première ligne de code. Chaque arbitrage tranché est consigné, pour ne pas être rejoué.</p></li>
-      <li><h3>Prioriser en MoSCoW</h3><p>Un backlog trié en Must, Should, Could et Won't, puis une roadmap de 29 tâches chiffrées, avec dépendances et chemin critique. Leçon retenue&#8239;: le découpage du code en fichiers, estimé à 8&nbsp;jours, a pris une soirée. Les estimations ont été revues.</p></li>
-      <li><h3>Construire avec Claude Code</h3><p>Une règle avant tout&#8239;: diagnostiquer avant de corriger, en lecture seule, sur le code réel. Un chantier par branche, relu sur GitHub avant fusion, testé sur téléphone. Le fichier unique de 10&nbsp;195 lignes est devenu 11 scripts, protégés par un outil de vérification. Chaque sport s'ajoute ensuite comme une brique à part, que le même outil empêche d'empiéter sur les autres.</p></li>
-      <li><h3>Donner une identité</h3><p>Une charte sombre et nette, un azur d'accent, trois polices, des icônes au trait et un contraste d'au moins 4,5:1 pour tout texte. Chaque écran a été maquetté, validé, puis livré chantier par chantier.</p></li>
-      <li><h3>Tester sur le terrain</h3><p>Tests dans plusieurs clubs amateurs depuis septembre 2026. Le bouton géant, la correction du joueur et le plein écran caméra sont nés des retours de la première testeuse.</p></li>
-      <li><h3>Faire revenir les utilisateurs</h3><p>Avant de dessiner la mascotte, j'ai écrit les règles&#8239;: ce qu'on récompense (l'assiduité), ce qu'on refuse (les résultats, les séries qui culpabilisent, la monnaie) et comment on évite les abus. La progression est arrivée en trois temps&#8239;: d'abord un journal invisible, puis la mascotte et le Vestiaire, puis les défis et les objets.</p></li>
-      <li><h3>Protéger le projet</h3><p>Dépôt e-Soleau à l'INPI pour dater le concept et le code. Le dépôt de marque attendra la validation terrain.</p></li>
-    </ol>
-  </div>
-</section>
-
-<!-- ===================== ROADMAP ===================== -->
-<section class="sec" id="roadmap" data-panel aria-labelledby="t-roadmap">
-  <div class="wrap">
-    <h2 class="t" id="t-roadmap">La suite</h2>
-    <p class="sec-intro">Aujourd'hui, ni serveur ni compte&#8239;: un choix de départ pour aller vite et garder les données sur le téléphone. La suite ouvre le produit aux clubs.</p>
-    <div class="rail" aria-hidden="true"><span class="done"></span><span class="knob"></span><i style="left:0"></i><i style="left:33.3%"></i><i style="left:66.6%"></i><i style="right:0"></i></div>
-    <div class="road">
-      <section class="now" aria-labelledby="r-now">
-        <h3 id="r-now">Maintenant</h3>
-        <p class="when">En cours de développement</p>
-        <ul>
-          <li>Refonte des Highlights&#8239;: liste des joueurs, une seule page de compilation, lecteur clip par clip.</li>
-          <li>Nettoyage du code, environ 500 lignes devenues inutiles, suivi d'un test vidéo complet.</li>
-          <li>Réglage de la progression avec l'usage réel&#8239;: barèmes, défis du mois et seuils anti-abus.</li>
-          <li>Mesure sur le terrain des fenêtres de capture du football, posées à titre de départ.</li>
-          <li>Validation en match réel avant chaque mise en ligne.</li>
-        </ul>
-      </section>
-      <section aria-labelledby="r-next">
-        <h3 id="r-next">Ensuite</h3>
-        <p class="when">Ouvrir le produit aux clubs</p>
-        <ul>
-          <li>Fonctionnement sans réseau, pour les gymnases mal couverts.</li>
-          <li>Comptes et sauvegarde dans le cloud, Supabase envisagé, avec stockage des vidéos.</li>
-          <li>Offre club et offre premium, paiement par Stripe.</li>
-          <li>Invitation entre coéquipiers et objet Ambassadeur, une fois les comptes en place.</li>
-          <li>Audit de sécurité, tests automatisés et suivi des erreurs avant l'ouverture.</li>
-        </ul>
-      </section>
-      <section aria-labelledby="r-later">
-        <h3 id="r-later">Plus tard</h3>
-        <p class="when">Quand le socle sera là</p>
-        <ul>
-          <li>Reconnaissance automatique des actions dans la vidéo, par l'IA, en offre premium.</li>
-          <li>Photo de l'athlète en fond des stories de Taekwondo.</li>
-          <li>Applications sur les stores.</li>
-          <li>Dépôt de la marque.</li>
-        </ul>
-      </section>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== TECHNIQUE ===================== -->
-<section class="sec" id="technique" data-panel aria-labelledby="t-tech">
-  <div class="wrap"><div class="prose">
-    <h2 class="t" id="t-tech">Sous le capot</h2>
-    <p>ReplAI stats est une application web installable, en HTML, CSS et JavaScript, sans framework ni étape de build&#8239;: le navigateur charge les fichiers tels quels. Ce choix garde le produit maintenable par une seule personne. Les données ne quittent pas le téléphone&#8239;: les matchs dans le stockage local du navigateur, les équipes, les photos et les clips dans IndexedDB.</p>
-    <p>La vidéo est la partie la plus exigeante. La caméra enregistre en continu dans une mémoire tampon glissante&#8239;; à chaque appui, l'app découpe et réencode le clip directement dans le navigateur, avec WebCodecs et la bibliothèque mediabunny, figée sur une version testée. Les statistiques ne sont jamais stockées&#8239;: elles sont recalculées à partir du journal des actions, ce qui rend l'annulation et la correction sûres. Les feuilles PDF passent par jsPDF, les images et les stories par html2canvas. L'usage est mesuré sans cookie avec Umami, et l'app est hébergée sur Netlify.</p>
-    <p>Chaque sport est une brique branchée sur un socle commun. Le socle ne connaît aucun sport&#8239;: chacun lui déclare son catalogue d'actions, ses clips, son barème et la tenue de Replo. Le football réutilise le moteur du basket&#8239;; le Taekwondo, qui filme des combats en rounds, a ses propres données et sa base locale. Un outil de vérification contrôle que les briques ne se mélangent pas, et des tests ouvrent la vraie app dans Chrome. Comme les statistiques, l'XP et le grade ne sont jamais stockés&#8239;: ils sont recalculés depuis un journal où l'on ne peut qu'ajouter.</p>
-  </div></div>
-</section>
-
-<!-- ===================== À PROPOS ===================== -->
-<section class="sec" id="contact" data-panel aria-labelledby="t-about">
-  <div class="wrap about-grid">
-    <div class="prose">
-      <h2 class="t" id="t-about">À propos</h2>
-      <p>Je suis Jean-Marc Aoun, AI Product Manager freelance en Île-de-France. Depuis une dizaine d'années, je développe des solutions numériques dans la santé et le sport, mais aussi dans d'autres secteurs.</p>
-      <div class="ctas">
-        <a class="btn btn-primary" href="https://www.linkedin.com/in/jean-marc-aoun-product-manager" target="_blank" rel="noopener">
-          <span>Me contacter sur LinkedIn</span>
-        </a>
-      </div>
-    </div>
-    <aside class="club" aria-labelledby="t-club">
-      <h3 id="t-club">Vous êtes un club&#8239;?</h3>
-      <p>L'app est gratuite pendant le lancement. Si vous voulez l'essayer sur vos matchs, écrivez-moi&#8239;: je vous aide à la prendre en main.</p>
-      <div class="ctas">
-        <a class="btn btn-line" href="https://replai-stats.netlify.app/" target="_blank" rel="noopener">
-          <span>Essayer l'app</span>
-          <span class="sr">(nouvel onglet)</span>
-        </a>
-        <a class="btn btn-line" href="https://www.linkedin.com/in/jean-marc-aoun-product-manager" target="_blank" rel="noopener">
-          <span>M'écrire</span><span class="sr">sur LinkedIn (nouvel onglet)</span>
-        </a>
-      </div>
-    </aside>
-  </div>
-</section>
-
-</main>
-
-<footer class="wrap foot">
-  <p>© 2026 Jean-Marc Aoun. ReplAI stats est un projet personnel&#8239;; son code source est privé.</p>
-</footer>
+</div></main>
 <script>
 /* ===================== Démo de la saisie =====================
    Reproduit le flux réel de js/05-nouvelle-action.js : NOUVELLE ACTION →
@@ -973,7 +718,7 @@ h3{font-family:var(--serif);font-weight:600}
   /* ---- annotations à côté du téléphone ---- */
   var NOTES = {
     start: ['Vous êtes au bord du terrain', 'Le téléphone filme le match. Une action vient d\'avoir lieu : appuyez sur NOUVELLE ACTION, puis répondez aux questions, comme un parent en tribune.'],
-    qui: ['La vidéo est déjà en capture', 'L\'appui a figé l\'instant : 5 s avant, 2 s après. Le parent peut choisir la joueuse à son rythme, la vidéo ne se décale pas. Annuler jette le clip.'],
+    qui: ['La vidéo est déjà en capture', 'L\'appui a figé l\'instant : 6 s avant, 3 s après. Le parent peut choisir la joueuse à son rythme, la vidéo ne se décale pas. Annuler jette le clip.'],
     quelle: ['Les actions rangées par familles', 'Les paniers en gros pavés, la défense ensuite, le reste à part. Une fois l\'action connue, le clip est recadré à sa durée propre.'],
     rebond: ['Offensif ou défensif ?', 'La distinction ne vit que dans la feuille de stats. Côté vidéo, c\'est un seul clip « Rebond ».'],
     passe: ['La passe décisive, en sous-question', '« Non » est en tête, c\'est la réponse la plus fréquente. La tireuse n\'est pas proposée. Le même clip est rangé chez les deux joueuses, sans copie.'],
@@ -1297,3 +1042,5 @@ h3{font-family:var(--serif);font-weight:600}
   seed(); render();
 })();
 </script>
+</body>
+</html>

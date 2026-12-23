@@ -1,0 +1,37 @@
+/* Ajouts propres au site */
+:root{color-scheme:light}:root[data-theme="dark"]{color-scheme:dark}
+html{scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+html[data-lang="fr"] x-e,html:not([data-lang="fr"]) x-f{display:none}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.R .skip{position:absolute;left:12px;top:-80px;z-index:9;background:var(--ink);color:var(--bg);padding:12px 18px;font-weight:700}.R .skip:focus{top:8px}
+.R a.nm{text-decoration:none;display:flex;align-items:center}
+.R .tg button{text-align:center}
+.R .bio{font-size:20px;margin-top:22px;max-width:560px}
+.R .bnc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:8px 16px;padding:12px 0}.R .bn em{font-style:normal}
+.R .sx{overflow-x:auto}.R .ev{border-top:0}.R .mu{color:var(--mute)}.R .ex{font-size:19px}
+.R .top{padding-top:60px}.R .in{padding:18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}.R .ln{font-size:20px;font-weight:700;line-height:1.3}
+.R .bd h3 a{text-decoration:none}.R .bd h3 a:hover{color:var(--led);text-decoration:underline}
+.nw{white-space:nowrap}:root[data-theme="dark"] .R .lg thead .on{color:#9A2A0B}.R .cs-steps .fig{flex-wrap:wrap;gap:0 12px}.R .c4 strong{font-size:44px}.R .c4{grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
+.R a.lk{display:inline-block;padding:10px 0;font-size:20px}.R .go{margin-top:auto;align-self:flex-start}
+.R .qh span{font-weight:600}.R .bar small{display:block;color:var(--mute)}.R .big{font-size:19px;line-height:1.45}.R .n2{padding-top:8px}
+.R .pn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;margin-top:56px;padding-top:14px;border-top:3px solid var(--ink)}
+.R .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.R .btn{display:inline-block;padding:11px 20px;background:var(--ink);color:var(--bg);border:3px solid var(--ink);font:700 21px/1.1 'Barlow Condensed','Arial Narrow',sans-serif;text-decoration:none}.R .btn.o{background:none;color:var(--ink)}.R .btn:hover{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.R .cd h3{font-size:26px;line-height:1.08;margin-bottom:6px}
+.R .ob td{text-align:left;font-weight:400;width:56%}.R .ob th:first-child{width:44%}.R .ob thead th{text-align:left}.R .vt.ob th,.R .vt.ob td{padding:13px 16px;vertical-align:top}
+.R .fg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:24px;align-items:start}.R figure{margin:0;border:3px solid var(--ink);background:var(--card)}.R figure img[height="1200"]{aspect-ratio:3/5;object-fit:cover;object-position:top}.R figure img{display:block;width:100%;height:auto;border-bottom:3px solid var(--ink)}.R figcaption{padding:12px 16px 16px;font-size:16px}
+.R .vid{aspect-ratio:16/9;max-width:860px;border:3px solid var(--ink);background:var(--bd)}.R .vid button,.R .vid iframe{width:100%;height:100%;border:0;display:grid;place-content:center;justify-items:center;gap:12px;color:#F3F4EC;text-align:center;font-weight:600}.R .vid button b{font-size:58px;line-height:1;color:var(--led)}
+.R footer a:focus-visible,.R .bd a:focus-visible{outline-color:var(--led)}
+@media (max-width:600px){
+.R header nav{order:3;width:100%}
+.R .pl{width:92px;font-size:12.5px!important;transform:translate(-50%,-20px)}.R .pl i{width:40px;height:40px;font-size:23px;margin-bottom:4px}.R .pl em{padding:2px 5px}
+.R .bd{grid-template-columns:minmax(0,1fr)}.R .bd .sc,.R .bd small{text-align:left;margin-left:0;max-width:none}.R .bd .sc{font-size:64px}
+.R .bar{grid-template-columns:minmax(0,1fr) 56px;gap:4px 14px}.R .bar span:first-child{grid-column:1/-1}
+.R .nb{grid-template-columns:1fr 1fr}.R .nb strong{font-size:clamp(34px,12vw,56px)}.R .nb>div{padding:14px}
+.R .ob,.R .ob tbody,.R .ob tr,.R .ob th,.R .ob td{display:block;width:auto!important}.R .ob thead{display:none}.R .vt.ob th{border-bottom:0;padding:12px 14px 2px}.R .vt.ob td{padding:0 14px 12px}
+.R .fn{min-width:0}.R .fn td{font-size:17px}
+.R header{padding:6px 12px;gap:4px 10px}.R .nm{font-size:22px}.R .tg{gap:6px}.R .tg button{padding:0 10px;min-width:44px}
+.R .clk{font-size:64px}.R footer strong{font-size:34px}.R footer{font-size:20px}
+}
+@media print{.R .tg,.R header nav,.R .pn,.R .back,.R .skip{display:none}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}

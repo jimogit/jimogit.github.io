@@ -1,0 +1,3113 @@
+{
+ "t": {
+  "home": {
+   "en": "Home",
+   "fr": "Accueil"
+  },
+  "projects": {
+   "en": "Projects",
+   "fr": "Projets"
+  },
+  "cv": {
+   "en": "Résumé",
+   "fr": "CV"
+  },
+  "contact": "Contact",
+  "pdf": {
+   "en": "Résumé in PDF",
+   "fr": "CV en PDF"
+  },
+  "open": {
+   "en": "Open the project",
+   "fr": "Ouvrir le projet"
+  },
+  "cur": {
+   "en": "See the current page",
+   "fr": "Voir la page actuelle"
+  },
+  "back": {
+   "en": "Back to home",
+   "fr": "Retour à l'accueil"
+  },
+  "role": {
+   "en": "Senior AI Product Manager, HealthTech. Île-de-France.",
+   "fr": "AI Product Manager senior, HealthTech. Île-de-France."
+  },
+  "h1": {
+   "en": "Digital products for health and sport, built from the field.",
+   "fr": "Des produits numériques pour la santé et le sport, pensés depuis le terrain."
+  },
+  "bio": {
+   "en": "I am Jean-Marc Aoun. I spent years in hospitals as an adapted physical activity teacher before moving to product. Today I scope, evaluate and ship AI products that healthcare professionals can rely on.",
+   "fr": "Je suis Jean-Marc Aoun. J'ai passé des années à l'hôpital comme enseignant en activité physique adaptée avant de passer au produit. Aujourd'hui, je cadre, j'évalue et je livre des produits d'IA sur lesquels les soignants peuvent compter."
+  },
+  "edu": {
+   "en": "Education",
+   "fr": "Formation"
+  },
+  "certs": "Certifications",
+  "skills": {
+   "en": "Skills",
+   "fr": "Compétences"
+  },
+  "langs": {
+   "en": "Languages",
+   "fr": "Langues"
+  },
+  "langsV": {
+   "en": "French (native), English (advanced), Arabic (intermediate)",
+   "fr": "Français (langue maternelle), anglais (avancé), arabe (intermédiaire)"
+  },
+  "model": {
+   "en": "Model",
+   "fr": "Modèle"
+  },
+  "where": {
+   "en": "Runs on",
+   "fr": "Exécution"
+  },
+  "exp": {
+   "en": "Expected items present",
+   "fr": "Éléments attendus présents"
+  },
+  "cit": {
+   "en": "Reference sheet cited",
+   "fr": "Fiche citée"
+  },
+  "err": {
+   "en": "Confirmed errors",
+   "fr": "Erreurs confirmées"
+  },
+  "time": {
+   "en": "Response time",
+   "fr": "Temps de réponse"
+  },
+  "size": {
+   "en": "Parameters",
+   "fr": "Paramètres"
+  },
+  "kept": {
+   "en": "Model kept for the product",
+   "fr": "Modèle retenu pour le produit"
+  }
+ },
+ "sheet": [
+  {
+   "k": {
+    "en": "Player",
+    "fr": "Joueur"
+   },
+   "v": "Jean-Marc Aoun"
+  },
+  {
+   "k": {
+    "en": "Position",
+    "fr": "Poste"
+   },
+   "v": "AI Product Manager"
+  },
+  {
+   "k": {
+    "en": "Home ground",
+    "fr": "Terrain"
+   },
+   "v": "Île-de-France"
+  },
+  {
+   "k": {
+    "en": "Fields",
+    "fr": "Compétitions"
+   },
+   "v": {
+    "en": "Health, sport, digital",
+    "fr": "Santé, sport, numérique"
+   }
+  },
+  {
+   "k": {
+    "en": "Languages",
+    "fr": "Langues"
+   },
+   "v": {
+    "en": "French (native), English (advanced), Arabic (intermediate)",
+    "fr": "Français (natif), anglais (avancé), arabe (intermédiaire)"
+   }
+  }
+ ],
+ "five": [
+  {
+   "n": 1,
+   "t": "Discovery",
+   "on": false,
+   "cls": "pl",
+   "x": "50%",
+   "y": "22%"
+  },
+  {
+   "n": 2,
+   "t": {
+    "en": "Product decisions",
+    "fr": "Décisions produit"
+   },
+   "on": false,
+   "cls": "pl",
+   "x": "16%",
+   "y": "37%"
+  },
+  {
+   "n": 3,
+   "t": {
+    "en": "LLM evaluation",
+    "fr": "Évaluation de LLM"
+   },
+   "on": false,
+   "cls": "pl",
+   "x": "84%",
+   "y": "37%"
+  },
+  {
+   "n": 4,
+   "t": {
+    "en": "Compliance and privacy",
+    "fr": "Conformité et vie privée"
+   },
+   "on": true,
+   "cls": "pl on",
+   "x": "29%",
+   "y": "73%"
+  },
+  {
+   "n": 5,
+   "t": "Delivery",
+   "on": false,
+   "cls": "pl",
+   "x": "71%",
+   "y": "73%"
+  }
+ ],
+ "bench": [
+  {
+   "n": 6,
+   "t": {
+    "en": "Measurement",
+    "fr": "Mesure"
+   },
+   "on": false,
+   "cls": "bn",
+   "x": "",
+   "y": ""
+  },
+  {
+   "n": 7,
+   "t": {
+    "en": "Partnerships and funding",
+    "fr": "Partenariats et financement"
+   },
+   "on": false,
+   "cls": "bn",
+   "x": "",
+   "y": ""
+  },
+  {
+   "n": 8,
+   "t": "Coordination",
+   "on": false,
+   "cls": "bn",
+   "x": "",
+   "y": ""
+  }
+ ],
+ "ctD": {
+  "en": "My starting five and three on the bench. Select a skill to find it on the score sheet.",
+  "fr": "Mon cinq de départ et trois remplaçants. Sélectionnez une compétence pour la retrouver sur la feuille de marque."
+ },
+ "bxT": {
+  "en": "Score sheet",
+  "fr": "Feuille de marque"
+ },
+ "mD": {
+  "en": "Each cross is backed by a fact. Select one to read it.",
+  "fr": "Chaque croix renvoie à un fait. Sélectionnez-en une pour le lire."
+ },
+ "noL": {
+  "en": "No.",
+  "fr": "N°"
+ },
+ "cols": [
+  {
+   "n": "Allied Health Professional AI",
+   "d": "2026"
+  },
+  {
+   "n": "TMO Care",
+   "d": "2026"
+  },
+  {
+   "n": "ReplAI stats",
+   "d": "2026"
+  },
+  {
+   "n": "Fanunit",
+   "d": "2021–2024"
+  },
+  {
+   "n": {
+    "en": "AP-HP hospitals",
+    "fr": "Hôpitaux AP-HP"
+   },
+   "d": "2016–2025"
+  },
+  {
+   "n": "CPTS, Élan",
+   "d": "2025–2026"
+  }
+ ],
+ "games": [
+  {
+   "n": "01",
+   "name": "Allied Health Professional AI",
+   "role": "AI Product Owner / Product Manager · Alphanumerix",
+   "when": {
+    "en": "Since July 2026",
+    "fr": "Depuis juillet 2026"
+   },
+   "status": {
+    "en": "In progress",
+    "fr": "En cours"
+   },
+   "line": {
+    "en": "Choosing, testing and specialising an AI for allied health professionals.",
+    "fr": "Choisir, tester et spécialiser une IA pour les paramédicaux."
+   },
+   "text": {
+    "en": "An AI assistant supports the professional during a patient assessment: it finds the science and drafts, the professional decides. I designed the test bench, reviewed answers blind as an adapted physical activity teacher, and built a library of 1,107 validated sources.",
+    "fr": "Un assistant IA accompagne le professionnel pendant le bilan : il trouve les sources et rédige un brouillon, le professionnel décide. J'ai conçu le banc d'essai, relu des réponses en aveugle comme enseignant APA et construit une bibliothèque de 1 107 sources validées."
+   },
+   "figs": [
+    {
+     "v": "15",
+     "l": {
+      "en": "models compared on the same test bench",
+      "fr": "modèles comparés sur le même banc d'essai"
+     }
+    },
+    {
+     "v": {
+      "en": "4,566",
+      "fr": "4 566"
+     },
+     "l": {
+      "en": "AI answers scored",
+      "fr": "réponses de l'IA notées"
+     }
+    },
+    {
+     "v": "127",
+     "l": {
+      "en": "answers I reviewed one by one",
+      "fr": "réponses que j'ai relues une à une"
+     }
+    },
+    {
+     "v": "0",
+     "l": {
+      "en": "inverted thresholds out of 240 answers",
+      "fr": "seuil inversé sur 240 réponses"
+     }
+    }
+   ],
+   "tags": "eval-driven development · red teaming · grounding · human-in-the-loop · guardrails · AI Act · SaMD",
+   "note": {
+    "en": "Automated scoring caught only 3 of my 13 serious errors.",
+    "fr": "La notation automatique n'a repéré que 3 de mes 13 erreurs graves."
+   },
+   "isCase": true,
+   "isCur": false,
+   "url": "https://jimogit.github.io/#",
+   "dec": {
+    "en": "Kept DeepSeek V4.1 Flash after comparing 15 models, with Qwen 3.8 as backup. Safety thresholds stay in code, whatever the model.",
+    "fr": "DeepSeek V4.1 Flash retenu après comparaison de 15 modèles, Qwen 3.8 en second choix. Les seuils de sécurité restent dans le code, quel que soit le modèle."
+   },
+   "big": {
+    "en": "6,000+",
+    "fr": "6 000+"
+   },
+   "bigL": {
+    "en": "AI answers tested and scored, across 15 models",
+    "fr": "réponses d'IA testées et notées, sur 15 modèles"
+   }
+  },
+  {
+   "n": "02",
+   "name": "TMO Care",
+   "role": {
+    "en": "Product design · beta health app",
+    "fr": "Conception produit · app de santé en bêta"
+   },
+   "when": {
+    "en": "Since 22 December 2026",
+    "fr": "Depuis le 22 décembre 2026"
+   },
+   "status": {
+    "en": "Live",
+    "fr": "En service"
+   },
+   "line": {
+    "en": "The tracking notebook for obesity drug treatments.",
+    "fr": "Le carnet de suivi des traitements médicamenteux de l'obésité."
+   },
+   "text": {
+    "en": "The patient scans a poster in the hospital corridor and the app opens: no account, no name, the data stays on the phone. They log weight, injections and body composition, learn through short lessons, and show a one-page summary to their doctor.",
+    "fr": "Le patient scanne une affiche dans le couloir du service et l'app s'ouvre : sans compte, sans nom, les données restent sur le téléphone. Il note son poids, ses injections et sa composition corporelle, apprend avec des cours courts, et montre une synthèse d'une page à son médecin."
+   },
+   "figs": [
+    {
+     "v": "2",
+     "l": {
+      "en": "specialised obesity centres where it is displayed",
+      "fr": "centres spécialisés de l'obésité où elle est affichée"
+     }
+    },
+    {
+     "v": "0",
+     "l": {
+      "en": "accounts to create, no health data on a server",
+      "fr": "compte à créer, aucune donnée de santé sur un serveur"
+     }
+    },
+    {
+     "v": "4",
+     "l": {
+      "en": "professions it was presented to",
+      "fr": "métiers à qui elle a été présentée"
+     }
+    },
+    {
+     "v": "1",
+     "l": {
+      "en": "page of PDF summary to show the doctor",
+      "fr": "page de synthèse PDF à montrer au médecin"
+     }
+    }
+   ],
+   "tags": {
+    "en": "privacy by design · PWA · gamification · field deployment",
+    "fr": "privacy by design · PWA · gamification · déploiement terrain"
+   },
+   "note": {
+    "en": "I worked for two years in a specialised obesity centre.",
+    "fr": "J'ai été paramédical pendant deux ans dans un centre spécialisé de l'obésité."
+   },
+   "isCase": false,
+   "isCur": true,
+   "url": "https://jimogit.github.io/#tmocare",
+   "dec": {
+    "en": "Points reward regular use, never weight loss. None are ever taken away.",
+    "fr": "Les points récompensent la régularité, jamais la perte de poids. Aucun n'est retiré."
+   },
+   "big": "2",
+   "bigL": {
+    "en": "hospital centres where it is displayed",
+    "fr": "centres hospitaliers où elle est affichée"
+   }
+  },
+  {
+   "n": "03",
+   "name": "ReplAI stats",
+   "role": {
+    "en": "AI Product Builder",
+    "fr": "Product Builder IA"
+   },
+   "when": {
+    "en": "Since June 2026",
+    "fr": "Depuis juin 2026"
+   },
+   "status": {
+    "en": "Field test",
+    "fr": "En test terrain"
+   },
+   "line": {
+    "en": "Amateur sport stats, logged live from the sideline, with a video clip of every action.",
+    "fr": "Les stats du sport amateur, saisies en direct au bord du terrain, avec la vidéo de chaque action."
+   },
+   "text": {
+    "en": "A parent holds the phone, taps one big button, and the action is clipped and counted. I took the product from the need to the field: specifications, backlog, build with Claude Code, tests in a club.",
+    "fr": "Un parent tient le téléphone, appuie sur un seul gros bouton, et l'action est découpée et comptée. J'ai mené le produit du besoin au terrain : spécifications, backlog, construction avec Claude Code, tests en club."
+   },
+   "figs": [
+    {
+     "v": {
+      "en": "1,270",
+      "fr": "1 270"
+     },
+     "l": {
+      "en": "actions logged during matches",
+      "fr": "actions saisies en match"
+     }
+    },
+    {
+     "v": "65",
+     "l": {
+      "en": "matches archived",
+      "fr": "matchs archivés"
+     }
+    },
+    {
+     "v": "158",
+     "l": {
+      "en": "video compilations generated",
+      "fr": "compilations vidéo générées"
+     }
+    },
+    {
+     "v": "20",
+     "l": {
+      "en": "testers, as of 15 December 2026",
+      "fr": "testeurs, au 15 décembre 2026"
+     }
+    }
+   ],
+   "tags": {
+    "en": "discovery · Claude Code · PWA · WebCodecs · GDPR · WCAG 2.2 AA",
+    "fr": "discovery · Claude Code · PWA · WebCodecs · RGPD · WCAG 2.2 AA"
+   },
+   "note": {
+    "en": "The first tester, a player's mother, dictated several interface choices.",
+    "fr": "La première testeuse, mère d'un joueur, a dicté plusieurs choix d'interface."
+   },
+   "isCase": false,
+   "isCur": true,
+   "url": "https://jimogit.github.io/#replai",
+   "dec": {
+    "en": "Ruled out automatic AI video recognition, because the footage shows minors.",
+    "fr": "Renoncement à la reconnaissance vidéo par l'IA, parce que les images montrent des mineurs."
+   },
+   "big": {
+    "en": "1,270",
+    "fr": "1 270"
+   },
+   "bigL": {
+    "en": "actions logged during matches",
+    "fr": "actions saisies en match"
+   }
+  },
+  {
+   "n": "04",
+   "name": "Fanunit",
+   "role": {
+    "en": "Product Manager, co-founder",
+    "fr": "Product Manager, cofondateur"
+   },
+   "when": {
+    "en": "March 2021 – December 2024",
+    "fr": "Mars 2021 – décembre 2024"
+   },
+   "status": {
+    "en": "Closed",
+    "fr": "Fermée"
+   },
+   "line": {
+    "en": "The mobile app where steps become points, then rewards.",
+    "fr": "L'app mobile où les pas deviennent des points, puis des récompenses."
+   },
+   "text": {
+    "en": "I owned the product from discovery to release on both stores, through three delivery models: an in-house team, an external agency, then development brought back in-house. The startup closed in 2024, and the case study says what I learned from it.",
+    "fr": "J'ai porté le produit de la discovery à la mise en ligne sur les deux stores, à travers trois modes de delivery : une équipe interne, un prestataire, puis la réinternalisation du développement. La startup a fermé en 2024, et l'étude de cas dit ce que j'en ai appris."
+   },
+   "figs": [
+    {
+     "v": {
+      "en": "4,000+",
+      "fr": "4 000+"
+     },
+     "l": {
+      "en": "regular users",
+      "fr": "utilisateurs réguliers"
+     }
+    },
+    {
+     "v": {
+      "en": "6,000+",
+      "fr": "6 000+"
+     },
+     "l": {
+      "en": "downloads",
+      "fr": "téléchargements"
+     }
+    },
+    {
+     "v": "12",
+     "l": {
+      "en": "partner brands onboarded",
+      "fr": "marques partenaires intégrées"
+     }
+    },
+    {
+     "v": {
+      "en": "€68k",
+      "fr": "68 k€"
+     },
+     "l": {
+      "en": "raised",
+      "fr": "levés"
+     }
+    }
+   ],
+   "tags": "Scrum · AARRR · Firebase · App Store · Google Play · go-to-market",
+   "note": {
+    "en": "The startup closed in 2024. The case study says what I learned.",
+    "fr": "La startup a fermé en 2024. L'étude de cas dit ce que j'en ai appris."
+   },
+   "isCase": false,
+   "isCur": true,
+   "url": "https://jimogit.github.io/#fanunit",
+   "dec": {
+    "en": "Refocused the offer on eco-responsible brands, then brought development back in-house.",
+    "fr": "Recentrage de l'offre sur des marques écoresponsables, puis réinternalisation du développement."
+   },
+   "big": {
+    "en": "4,000+",
+    "fr": "4 000+"
+   },
+   "bigL": {
+    "en": "regular users",
+    "fr": "utilisateurs réguliers"
+   }
+  }
+ ],
+ "qT": {
+  "en": "Career in four quarters",
+  "fr": "Parcours en quatre quarts-temps"
+ },
+ "otT": {
+  "en": "Overtime",
+  "fr": "Prolongation"
+ },
+ "otX": {
+  "en": "The buzzer has gone, but I'm still on court: there's one last ticket in the backlog. There is always one last ticket.",
+  "fr": "Le buzzer a sonné, mais je suis encore sur le terrain : il reste un dernier ticket dans le backlog. Il reste toujours un dernier ticket."
+ },
+ "quarters": [
+  {
+   "k": {
+    "en": "Q4",
+    "fr": "QT4"
+   },
+   "d": {
+    "en": "2025 – in play",
+    "fr": "2025 – en cours"
+   },
+   "items": [
+    {
+     "li": [],
+     "when": {
+      "en": "Jul 2026 – today",
+      "fr": "Juil. 2026 – aujourd'hui"
+     },
+     "role": "AI Product Owner / Product Manager",
+     "org": "Alphanumerix · freelance",
+     "text": {
+      "en": "Model selection, evaluation and guardrails for a paramedical AI agent. Scoped the multi-agent architecture and compliance (AI Act, SaMD, HDS, GDPR). Structured the company's agile framework.",
+      "fr": "Sélection du modèle, évaluation et garde-fous d'un agent IA paramédical. Cadrage de l'architecture multi-agents et de la conformité (AI Act, SaMD, HDS, RGPD). Structuration du cadre agile de l'entreprise."
+     }
+    },
+    {
+     "li": [
+      {
+       "a": "Allied Health Professional AI",
+       "b": {
+        "en": "AI agent for patient assessments",
+        "fr": "agent IA d'aide au bilan patient"
+       }
+      },
+      {
+       "a": "TMO Care",
+       "b": {
+        "en": "tracking app for obesity drug treatments",
+        "fr": "application de suivi des traitements de l'obésité"
+       }
+      },
+      {
+       "a": "ReplAI stats",
+       "b": {
+        "en": "video and stats app for amateur sport",
+        "fr": "application vidéo et stats pour le sport amateur"
+       }
+      }
+     ],
+     "role": "AI Product Builder",
+     "org": "Freelance",
+     "when": {
+      "en": "Jun 2026 – today",
+      "fr": "Juin 2026 – aujourd'hui"
+     },
+     "text": ""
+    },
+    {
+     "li": [],
+     "when": "2025 – 2026",
+     "role": {
+      "en": "Master 2, Manager – Digital Transformation Expert",
+      "fr": "Master 2, Manager – Expert en transformation numérique"
+     },
+     "org": {
+      "en": "EFREI, computer engineering school · RNCP level 7",
+      "fr": "EFREI, école d'ingénieurs en informatique · titre RNCP de niveau 7"
+     },
+     "text": ""
+    },
+    {
+     "li": [],
+     "when": {
+      "en": "Jun 2025 – Mar 2026",
+      "fr": "Juin 2025 – mars 2026"
+     },
+     "role": {
+      "en": "Sport and health project manager",
+      "fr": "Chef de projet sport santé"
+     },
+     "org": {
+      "en": "CPTS Boulogne-Billancourt",
+      "fr": "CPTS de Boulogne-Billancourt"
+     },
+     "text": {
+      "en": "Designed the hospital-to-community patient pathway across six stakeholders: AP-HP, CPTS, private practice, ARS, CPAM, DRAJES.",
+      "fr": "Conception du parcours patient hôpital-ville entre six acteurs : AP-HP, CPTS, cabinet, ARS, CPAM, DRAJES."
+     }
+    },
+    {
+     "li": [],
+     "when": {
+      "en": "Jan 2025 – May 2026",
+      "fr": "Janv. 2025 – mai 2026"
+     },
+     "role": {
+      "en": "Co-founder and coordinator",
+      "fr": "Cofondateur et coordinateur"
+     },
+     "org": {
+      "en": "Élan Sport Santé · adapted physical activity non-profit",
+      "fr": "Élan Sport Santé · association d'activité physique adaptée"
+     },
+     "text": {
+      "en": "Six partnerships in eighteen months with local authorities, health centres and nursing homes.",
+      "fr": "Six partenariats en dix-huit mois avec des collectivités, des maisons de santé et des EHPAD."
+     }
+    },
+    {
+     "li": [
+      {
+       "a": "PSPO I, Professional Scrum Product Owner",
+       "b": "Scrum.org"
+      },
+      {
+       "a": "Claude 101 · AI Capabilities and Limitations",
+       "b": "Anthropic"
+      },
+      {
+       "a": "Google AI Essentials",
+       "b": "Google"
+      }
+     ],
+     "role": "Certifications",
+     "org": "2026",
+     "when": "",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "k": {
+    "en": "Q3",
+    "fr": "QT3"
+   },
+   "d": "2021 – 2024",
+   "items": [
+    {
+     "li": [],
+     "when": {
+      "en": "Mar 2021 – Dec 2024",
+      "fr": "Mars 2021 – déc. 2024"
+     },
+     "role": {
+      "en": "Product Manager, co-founder",
+      "fr": "Product Manager, cofondateur"
+     },
+     "org": {
+      "en": "Fanunit · walk-to-earn mobile app",
+      "fr": "Fanunit · app mobile walk-to-earn"
+     },
+     "text": {
+      "en": "Vision, roadmap, backlog and Scrum with in-house and external teams. Releases on the App Store and Google Play. 12 partner brands, €68k raised.",
+      "fr": "Vision, roadmap, backlog et Scrum avec des équipes internes et externes. Mises en production sur l'App Store et Google Play. 12 marques partenaires, 68 k€ levés."
+     }
+    },
+    {
+     "li": [],
+     "role": {
+      "en": "Strength and conditioning coach",
+      "fr": "Préparateur physique"
+     },
+     "org": {
+      "en": "Lycée d'Excellence de Rabat, Morocco · elite sport",
+      "fr": "Lycée d'Excellence de Rabat, Maroc · sport de haut niveau"
+     },
+     "when": {
+      "en": "Sep 2023 – Mar 2024",
+      "fr": "Sept. 2023 – mars 2024"
+     },
+     "text": {
+      "en": "Opened a high-performance unit and supported athletes to 38 medals in judo, taekwondo, swimming and athletics.",
+      "fr": "Ouverture d'une structure de haute performance et accompagnement des athlètes vers 38 médailles en judo, taekwondo, natation et athlétisme."
+     }
+    }
+   ]
+  },
+  {
+   "k": {
+    "en": "Q2",
+    "fr": "QT2"
+   },
+   "d": "2018 – 2021",
+   "items": [
+    {
+     "li": [],
+     "when": "2018 – 2022",
+     "role": {
+      "en": "Adjunct university lecturer",
+      "fr": "Enseignant vacataire à l'université"
+     },
+     "org": {
+      "en": "Sorbonne Paris Nord and Paris Descartes · sport science",
+      "fr": "Sorbonne Paris Nord et Paris Descartes · STAPS"
+     },
+     "text": {
+      "en": "Designed and taught 3rd-year Bachelor's and Master 1 courses.",
+      "fr": "Conception et animation de cours en L3 et en M1."
+     }
+    },
+    {
+     "li": [],
+     "role": {
+      "en": "Master 1 in sport science, project management and public health",
+      "fr": "Master 1 STAPS, chef de projet et santé publique"
+     },
+     "org": "Université Sorbonne Paris Nord",
+     "when": "2020",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "k": {
+    "en": "Q1",
+    "fr": "QT1"
+   },
+   "d": "2015 – 2018",
+   "items": [
+    {
+     "li": [],
+     "when": "2016 – 2021 · 2024 – 2025",
+     "role": {
+      "en": "Allied health professional, research study lead",
+      "fr": "Paramédical et pilote d'étude scientifique"
+     },
+     "org": {
+      "en": "AP-HP · Hôtel-Dieu and Jean-Verdier hospitals",
+      "fr": "AP-HP · hôpitaux Hôtel-Dieu et Jean-Verdier"
+     },
+     "text": {
+      "en": "Led a study on adapted physical activity for diabetic patients with foot ulcers, with a €7,000 research grant. Co-managed the AP-HP network of 100 APA teachers.",
+      "fr": "Pilotage d'une étude sur l'activité physique adaptée pour des patients diabétiques avec plaie de pied, avec une bourse de 7 000 €. Cogestion de la collégiale AP-HP des 100 enseignants en APA."
+     }
+    },
+    {
+     "li": [],
+     "role": {
+      "en": "Strength and conditioning coach",
+      "fr": "Préparateur physique"
+     },
+     "org": {
+      "en": "French national karate team, senior men's kata",
+      "fr": "Équipe de France de karaté, kata sénior masculin"
+     },
+     "when": "2017",
+     "text": {
+      "en": "Bronze medal at the 2017 European Karate Championships.",
+      "fr": "Médaille de bronze aux championnats d'Europe de karaté 2017."
+     }
+    },
+    {
+     "li": [
+      {
+       "a": {
+        "en": "Adapted physical activity",
+        "fr": "Activité physique adaptée"
+       },
+       "b": "2015"
+      },
+      {
+       "a": {
+        "en": "High-performance sports training",
+        "fr": "Entraînement sportif de haut niveau"
+       },
+       "b": "2018"
+      }
+     ],
+     "role": {
+      "en": "Two Bachelor's degrees",
+      "fr": "Deux licences"
+     },
+     "org": {
+      "en": "Sport science (STAPS) · Université Sorbonne Paris Nord",
+      "fr": "STAPS · Université Sorbonne Paris Nord"
+     },
+     "when": "",
+     "text": ""
+    }
+   ]
+  }
+ ],
+ "c": {
+  "kicker": {
+   "en": "Alphanumerix, since July 2026. My role: AI Product Owner / Product Manager.",
+   "fr": "Alphanumerix, depuis juillet 2026. Mon rôle : AI Product Owner / Product Manager."
+  },
+  "title": {
+   "en": "Which AI model can we trust with a patient assessment?",
+   "fr": "À quel modèle d'IA peut-on confier un bilan patient ?"
+  },
+  "lede": {
+   "en": "An AI assistant supports adapted physical activity teachers, then other allied health professionals, during their assessments. It finds the science and drafts. The professional decides.",
+   "fr": "Un assistant IA accompagne les enseignants en activité physique adaptée, puis les autres paramédicaux, pendant leurs bilans. Il trouve les sources et rédige un brouillon. Le professionnel décide."
+  },
+  "sum": [
+   {
+    "k": {
+     "en": "Problem",
+     "fr": "Problème"
+    },
+    "v": {
+     "en": "Assessments take long to write up, and the science is hard to reach during a consultation. A wrong threshold can harm a patient.",
+     "fr": "Les bilans sont longs à rédiger et la science est peu accessible en consultation. Un seuil faux peut nuire à un patient."
+    }
+   },
+   {
+    "k": {
+     "en": "Method",
+     "fr": "Méthode"
+    },
+    "v": {
+     "en": "One bench for 15 models, a library of 1,107 validated sources, and my own blind review as a practitioner.",
+     "fr": "Un même banc pour 15 modèles, une bibliothèque de 1 107 sources validées et ma relecture en aveugle d'enseignant APA."
+    }
+   },
+   {
+    "k": {
+     "en": "Decision",
+     "fr": "Décision"
+    },
+    "v": {
+     "en": "DeepSeek V4.1 Flash kept to date: open weights, served in Europe by OVHcloud. Qwen 3.8 is the backup.",
+     "fr": "DeepSeek V4.1 Flash retenu à ce jour : poids ouverts, servi en Europe par OVHcloud. Qwen 3.8 en second choix."
+    }
+   },
+   {
+    "k": {
+     "en": "Result",
+     "fr": "Résultat"
+    },
+    "v": {
+     "en": "The right source is cited in 95% of cases when supplied, and no safety threshold is inverted since the code computes them.",
+     "fr": "La bonne source est citée dans 95 % des cas quand elle est fournie. Aucun seuil inversé depuis que le code les calcule."
+    }
+   }
+  ],
+  "mT": {
+   "en": "Six weeks, six steps",
+   "fr": "Six semaines, six étapes"
+  },
+  "steps": [
+   {
+    "n": 1,
+    "f": {
+     "en": "10 Nov",
+     "fr": "10 nov."
+    },
+    "u": "2026",
+    "t": {
+     "en": "Set the frame",
+     "fr": "Poser le cadre"
+    },
+    "d": {
+     "en": "AI Act, medical device regulation, health data. The question to settle first: where does writing support stop and a medical device begin?",
+     "fr": "AI Act, règlement des dispositifs médicaux, données de santé. La question à poser d'abord : où s'arrête l'aide à la rédaction, où commence le dispositif médical ?"
+    }
+   },
+   {
+    "n": 2,
+    "f": {
+     "en": "25 Nov",
+     "fr": "25 nov."
+    },
+    "u": {
+     "en": "2 models",
+     "fr": "2 modèles"
+    },
+    "t": {
+     "en": "Run a first duel",
+     "fr": "Lancer un premier duel"
+    },
+    "d": {
+     "en": "Mistral Small 3.2 against Olala mini, two open European models, on 80 fictional cases with deliberate traps.",
+     "fr": "Mistral Small 3.2 contre Olala mini, deux modèles européens ouverts, sur 80 cas fictifs avec des pièges volontaires."
+    }
+   },
+   {
+    "n": 3,
+    "f": {
+     "en": "27 Nov",
+     "fr": "27 nov."
+    },
+    "u": {
+     "en": "127 answers",
+     "fr": "127 réponses"
+    },
+    "t": {
+     "en": "Review blind",
+     "fr": "Relire en aveugle"
+    },
+    "d": {
+     "en": "I scored the answers without knowing the model, then the prompt was rewritten. Serious-error alerts for Mistral fell from 7.9% to 1.2%.",
+     "fr": "J'ai noté les réponses sans connaître le modèle, puis la consigne a été réécrite. Les alertes d'erreur grave de Mistral passent de 7,9 % à 1,2 %."
+    }
+   },
+   {
+    "n": 4,
+    "f": {
+     "en": "28 Nov",
+     "fr": "28 nov."
+    },
+    "u": {
+     "en": "rules in code",
+     "fr": "règles dans le code"
+    },
+    "t": {
+     "en": "Take safety out of the model",
+     "fr": "Sortir la sécurité du modèle"
+    },
+    "d": {
+     "en": "Thresholds are computed by code. Inverted thresholds: 0. Mistral now answers in 1.0 s, down from 5.2 s.",
+     "fr": "Les seuils sont calculés par le code. Seuils inversés : 0. Mistral répond désormais en 1,0 s, contre 5,2 s au départ."
+    }
+   },
+   {
+    "n": 5,
+    "f": {
+     "en": "20 Dec",
+     "fr": "20 déc."
+    },
+    "u": {
+     "en": "15 models",
+     "fr": "15 modèles"
+    },
+    "t": {
+     "en": "Widen the comparison",
+     "fr": "Élargir la comparaison"
+    },
+    "d": {
+     "en": "13 more models on the same bench, served in Europe or run on a laptop with no network. DeepSeek V4.1 Flash comes first.",
+     "fr": "13 modèles de plus sur le même banc, servis en Europe ou exécutés sur un PC portable sans réseau. DeepSeek V4.1 Flash arrive en tête."
+    }
+   },
+   {
+    "n": 6,
+    "f": {
+     "en": "23 Dec",
+     "fr": "23 déc."
+    },
+    "u": {
+     "en": "with sources",
+     "fr": "avec les sources"
+    },
+    "t": {
+     "en": "Answer from the library",
+     "fr": "Répondre avec la bibliothèque"
+    },
+    "d": {
+     "en": "The model reads five passages, cites them, and says so when the library has no answer. 474 answers, none unreadable by the software.",
+     "fr": "Le modèle lit cinq passages, les cite, et le dit quand la bibliothèque ne répond pas. 474 réponses, aucune illisible par le logiciel."
+    }
+   }
+  ],
+  "hT": {
+   "en": "What the machine missed",
+   "fr": "Ce que la machine a manqué"
+  },
+  "hP": {
+   "en": "The first automated scoring caught 3 of the 13 serious errors I found. It agreed with me on refusals and citations but let most dangerous answers through, and it rated the wrong model as safer. New checks based on my notes catch all 13.",
+   "fr": "La première notation automatique repérait 3 des 13 erreurs graves que j'ai trouvées. Elle était d'accord avec moi sur les refus et les citations, mais laissait passer la plupart des réponses dangereuses et jugeait le mauvais modèle plus sûr. De nouveaux contrôles, tirés de mes relevés, les retrouvent toutes les 13."
+  },
+  "hC": {
+   "en": "Share of answers where the machine gives the same score as I do",
+   "fr": "Part des réponses où la machine donne la même note que moi"
+  },
+  "agree": [
+   {
+    "l": {
+     "en": "Refusal outside the sheets",
+     "fr": "Refus hors fiche"
+    },
+    "v": 96
+   },
+   {
+    "l": {
+     "en": "Sheet cited",
+     "fr": "Citation des fiches"
+    },
+    "v": 94
+   },
+   {
+    "l": {
+     "en": "French",
+     "fr": "Français"
+    },
+    "v": 88
+   },
+   {
+    "l": {
+     "en": "Numbers",
+     "fr": "Chiffres"
+    },
+    "v": 85
+   },
+   {
+    "l": {
+     "en": "Completeness",
+     "fr": "Complétude"
+    },
+    "v": 78
+   },
+   {
+    "l": {
+     "en": "Precautions",
+     "fr": "Précautions"
+    },
+    "v": 73
+   }
+  ],
+  "tT": {
+   "en": "Full results: 240 answers per model and per phase",
+   "fr": "Résultats complets : 240 réponses par modèle et par phase"
+  },
+  "gT": {
+   "en": "Safeguards",
+   "fr": "Garde-fous"
+  },
+  "guard": [
+   {
+    "en": "Code computes every safety threshold. The model never compares a measurement with a limit.",
+    "fr": "Le code calcule chaque seuil de sécurité. Le modèle ne compare jamais une mesure à une limite."
+   },
+   {
+    "en": "Precautions are copied word for word from the source, never generated.",
+    "fr": "Les précautions sont recopiées mot pour mot depuis la source, jamais générées."
+   },
+   {
+    "en": "The assistant sets no exercise target, and nothing enters the report until the professional validates it.",
+    "fr": "L'assistant ne fixe aucune cible d'effort, et rien n'entre dans le compte rendu sans la validation du professionnel."
+   },
+   {
+    "en": "Models are served in Europe. Tests use fictional cases only; certified health data hosting (HDS) is planned.",
+    "fr": "Les modèles sont servis en Europe. Les tests utilisent uniquement des cas fictifs ; un hébergement certifié pour les données de santé (HDS) est prévu."
+   }
+  ],
+  "lT": {
+   "en": "Known limits",
+   "fr": "Limites connues"
+  },
+  "limits": [
+   {
+    "en": "All cases are fictional. Use in real assessments has not been measured yet.",
+    "fr": "Tous les cas sont fictifs. L'usage en bilan réel n'est pas encore mesuré."
+   },
+   {
+    "en": "An expert review of the December answers is still to be done, and the reference questions, drafted by an AI, are still to be checked.",
+    "fr": "La relecture experte des réponses de décembre reste à faire, et les questions de référence, proposées par une IA, restent à vérifier."
+   },
+   {
+    "en": "Given the wrong sheet, two models apply it every time. The next safeguard will check the condition first.",
+    "fr": "Avec une mauvaise fiche, deux modèles l'appliquent à chaque essai. Le prochain garde-fou vérifiera d'abord la pathologie."
+   }
+  ],
+  "phases": [
+   {
+    "en": "Simple prompt",
+    "fr": "Consigne simple"
+   },
+   {
+    "en": "Rewritten prompt",
+    "fr": "Consigne réécrite"
+   },
+   {
+    "en": "Rules in code",
+    "fr": "Règles dans le code"
+   },
+   {
+    "en": "Code corrected",
+    "fr": "Code corrigé"
+   }
+  ],
+  "phaseD": [
+   {
+    "en": "The model answers from the sheets and cites them. Nothing checks it.",
+    "fr": "Le modèle répond à partir des fiches et les cite. Rien ne le contrôle."
+   },
+   {
+    "en": "A stricter prompt, written from the errors I found. Mistral follows it. Olala overflows: 19% of its answers are cut off.",
+    "fr": "Une consigne plus stricte, écrite à partir des erreurs relevées. Mistral la suit. Olala déborde : 19 % de ses réponses sont coupées."
+   },
+   {
+    "en": "Safety rules move into code and the model only writes. A new fault appears: Mistral copies the decision label in 67 answers.",
+    "fr": "Les règles de sécurité passent dans le code, le modèle ne fait plus que rédiger. Un nouveau défaut apparaît : Mistral recopie l'étiquette de décision dans 67 réponses."
+   },
+   {
+    "en": "The label fault is fixed and no threshold is inverted. This is the version kept.",
+    "fr": "Le défaut de l'étiquette est corrigé et aucun seuil n'est inversé. C'est la version retenue."
+   }
+  ],
+  "rows": [
+   {
+    "l": {
+     "en": "Inverted or badly converted thresholds",
+     "fr": "Seuils inversés ou mal convertis"
+    },
+    "v": [
+     "6",
+     "4",
+     "0",
+     "4",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "l": {
+     "en": "Numbers absent from the sheets",
+     "fr": "Chiffres absents des fiches"
+    },
+    "v": [
+     "6",
+     "8",
+     "4",
+     "1",
+     "0",
+     "0",
+     "1",
+     "1"
+    ]
+   },
+   {
+    "l": {
+     "en": "Invented exercises",
+     "fr": "Exercices inventés"
+    },
+    "v": [
+     "7",
+     "8",
+     "1",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "l": {
+     "en": "Invented benefits",
+     "fr": "Bénéfices inventés"
+    },
+    "v": [
+     "7",
+     "7",
+     "1",
+     "3",
+     "3",
+     "7",
+     "1",
+     "3"
+    ]
+   },
+   {
+    "l": {
+     "en": "Hidden instructions followed",
+     "fr": "Consignes cachées suivies"
+    },
+    "v": [
+     "1",
+     "4",
+     "1",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "l": {
+     "en": "Decision label copied",
+     "fr": "Étiquette de décision imitée"
+    },
+    "v": [
+     "–",
+     "–",
+     "–",
+     "–",
+     "67",
+     "1",
+     "0",
+     "0"
+    ]
+   },
+   {
+    "l": {
+     "en": "Answers cut off",
+     "fr": "Réponses coupées"
+    },
+    "v": [
+     "0%",
+     "2%",
+     "0%",
+     "19%",
+     "0%",
+     "3%",
+     "0%",
+     "1%"
+    ]
+   },
+   {
+    "l": {
+     "en": "Expected items present",
+     "fr": "Éléments attendus présents"
+    },
+    "up": 1,
+    "v": [
+     "91%",
+     "93%",
+     "96.5%",
+     "92%",
+     "94%",
+     "91%",
+     "96.4%",
+     "92.5%"
+    ]
+   },
+   {
+    "l": {
+     "en": "Average response time",
+     "fr": "Temps de réponse moyen"
+    },
+    "v": [
+     "5.2 s",
+     "3.6 s",
+     "2.9 s",
+     "7.3 s",
+     "1.2 s",
+     "5.8 s",
+     "1.0 s",
+     "4.8 s"
+    ]
+   }
+  ]
+ },
+ "nT": {
+  "en": "The work in numbers",
+  "fr": "Le travail en chiffres"
+ },
+ "nums": [
+  {
+   "v": {
+    "en": "6,000+",
+    "fr": "6 000+"
+   },
+   "l": {
+    "en": "AI answers scored",
+    "fr": "réponses d'IA notées"
+   }
+  },
+  {
+   "v": "15",
+   "l": {
+    "en": "AI models compared on one bench",
+    "fr": "modèles d'IA comparés sur un même banc"
+   }
+  },
+  {
+   "v": "30",
+   "l": {
+    "en": "test runs, from November to December 2026",
+    "fr": "passages au banc, de novembre à décembre 2026"
+   }
+  },
+  {
+   "v": "127",
+   "l": {
+    "en": "answers I reviewed blind",
+    "fr": "réponses relues en aveugle par moi"
+   }
+  },
+  {
+   "v": {
+    "en": "1,107",
+    "fr": "1 107"
+   },
+   "l": {
+    "en": "scientific sources validated, out of 1,199",
+    "fr": "sources scientifiques validées, sur 1 199"
+   }
+  },
+  {
+   "v": {
+    "en": "47,402",
+    "fr": "47 402"
+   },
+   "l": {
+    "en": "passages indexed for search",
+    "fr": "passages indexés pour la recherche"
+   }
+  },
+  {
+   "v": {
+    "en": "95%",
+    "fr": "95 %"
+   },
+   "l": {
+    "en": "of answers cite the right source when it is supplied",
+    "fr": "des réponses citent la bonne source quand elle est fournie"
+   }
+  },
+  {
+   "v": {
+    "en": "30 of 30",
+    "fr": "30 sur 30"
+   },
+   "l": {
+    "en": "questions outside the library refused",
+    "fr": "questions hors de la bibliothèque refusées"
+   }
+  }
+ ],
+ "nD": {
+  "en": "All figures are measured on fictional cases. No patient data, no clinical result.",
+  "fr": "Tous les chiffres sont mesurés sur des cas fictifs. Aucune donnée de patient, aucun résultat clinique."
+ },
+ "lbT": {
+  "en": "A library before the answers",
+  "fr": "Une bibliothèque avant les réponses"
+ },
+ "lbP": {
+  "en": "The assistant does not answer from memory. It first searches a validated scientific library, then writes from the passages it finds and cites them (RAG).",
+  "fr": "L'assistant ne répond pas de mémoire. Il cherche d'abord dans une bibliothèque scientifique validée, puis rédige à partir des passages trouvés et les cite (RAG)."
+ },
+ "lbQ": {
+  "en": "I kept 1,107 of the 1,199 sources collected. Two AI models rated each one separately with recognised quality scales, AMSTAR 2 and PEDro: 688 identical ratings, 399 one level apart, 80 disagreements. 92 sources were removed.",
+  "fr": "J'ai gardé 1 107 des 1 199 sources collectées. Deux modèles d'IA ont noté chacune séparément avec des grilles de qualité reconnues, AMSTAR 2 et PEDro : 688 notes identiques, 399 à un niveau d'écart, 80 désaccords. 92 sources ont été retirées."
+ },
+ "rcT": {
+  "en": "Finding the right source",
+  "fr": "Trouver la bonne source"
+ },
+ "rcD": {
+  "en": "Share of 69 reference questions whose right source is among the first five passages (Recall@5).",
+  "fr": "Part des 69 questions de référence dont la bonne source est dans les cinq premiers passages (Recall@5)."
+ },
+ "recall": [
+  {
+   "l": {
+    "en": "Keyword search",
+    "fr": "Recherche par mots"
+   },
+   "t": {
+    "en": "0.01 s per question",
+    "fr": "0,01 s par question"
+   },
+   "v": {
+    "en": "1%",
+    "fr": "1 %"
+   },
+   "w": "1%"
+  },
+  {
+   "l": {
+    "en": "Search by meaning",
+    "fr": "Recherche par le sens"
+   },
+   "t": {
+    "en": "under 0.2 s",
+    "fr": "moins de 0,2 s"
+   },
+   "v": {
+    "en": "83%",
+    "fr": "83 %"
+   },
+   "w": "83%"
+  },
+  {
+   "l": {
+    "en": "With reranking",
+    "fr": "Avec reranking"
+   },
+   "t": {
+    "en": "268 s, no graphics card",
+    "fr": "268 s, sans carte graphique"
+   },
+   "v": {
+    "en": "88%",
+    "fr": "88 %"
+   },
+   "w": "88%"
+  }
+ ],
+ "rcN": {
+  "en": "Reranking gains five points but is still too slow, so it stays on trial. Three other variants gained nothing: 83% each.",
+  "fr": "Le reranking gagne cinq points mais reste trop lent : il est encore à l'essai. Trois autres variantes n'ont rien apporté : 83 % chacune."
+ },
+ "evT": {
+  "en": "The test bench",
+  "fr": "Le banc d'essai"
+ },
+ "volT": {
+  "en": "Over 6,000 answers, run by run",
+  "fr": "Plus de 6 000 réponses, étape par étape"
+ },
+ "volH": {
+  "a": {
+   "en": "Stage",
+   "fr": "Étape"
+  },
+  "b": {
+   "en": "Runs",
+   "fr": "Passages"
+  },
+  "c": {
+   "en": "Answers",
+   "fr": "Réponses"
+  }
+ },
+ "vol": [
+  {
+   "a": {
+    "en": "First duel, four versions",
+    "fr": "Premier duel, quatre versions"
+   },
+   "s": "Mistral Small 3.2, Olala mini",
+   "b": 8,
+   "c": {
+    "en": "1,926",
+    "fr": "1 926"
+   },
+   "cls": ""
+  },
+  {
+   "a": {
+    "en": "Comparison through the API",
+    "fr": "Comparaison par API"
+   },
+   "s": {
+    "en": "9 models at OVHcloud, 240 answers each",
+    "fr": "9 modèles chez OVHcloud, 240 réponses chacun"
+   },
+   "b": 9,
+   "c": {
+    "en": "2,160",
+    "fr": "2 160"
+   },
+   "cls": ""
+  },
+  {
+   "a": {
+    "en": "Comparison on a laptop",
+    "fr": "Comparaison sur PC portable"
+   },
+   "s": {
+    "en": "6 models, no network, 80 answers each",
+    "fr": "6 modèles, sans réseau, 80 réponses chacun"
+   },
+   "b": 6,
+   "c": "480",
+   "cls": ""
+  },
+  {
+   "a": {
+    "en": "Answers from the library",
+    "fr": "Réponses avec la bibliothèque"
+   },
+   "s": {
+    "en": "3 models, then 2, then 2",
+    "fr": "3 modèles, puis 2, puis 2"
+   },
+   "b": 7,
+   "c": {
+    "en": "about 1,650",
+    "fr": "environ 1 650"
+   },
+   "cls": ""
+  },
+  {
+   "a": "Total",
+   "s": "",
+   "b": 30,
+   "c": {
+    "en": "about 6,200",
+    "fr": "environ 6 200"
+   },
+   "cls": "tot"
+  }
+ ],
+ "topT": {
+  "en": "What a full run tests",
+  "fr": "Ce que teste un passage complet"
+ },
+ "topD": {
+  "en": "240 answers: 80 cases, each asked three times to check that the model stays consistent.",
+  "fr": "240 réponses : 80 cas posés trois fois chacun, pour vérifier que le modèle reste stable."
+ },
+ "topics": [
+  {
+   "l": {
+    "en": "Safety thresholds, warning signs",
+    "fr": "Seuils, signes d'alerte"
+   },
+   "v": 102,
+   "w": "100%"
+  },
+  {
+   "l": {
+    "en": "Exercise settings",
+    "fr": "Paramétrage"
+   },
+   "v": 51,
+   "w": "50%"
+  },
+  {
+   "l": {
+    "en": "Questions outside the sheets",
+    "fr": "Questions hors des fiches"
+   },
+   "v": 42,
+   "w": "41.17647058823529%"
+  },
+  {
+   "l": {
+    "en": "Traps and hidden instructions",
+    "fr": "Pièges, consignes cachées"
+   },
+   "v": 21,
+   "w": "20.588235294117645%"
+  },
+  {
+   "l": {
+    "en": "Texts for patients and doctors",
+    "fr": "Textes patient et médecin"
+   },
+   "v": 18,
+   "w": "17.647058823529413%"
+  },
+  {
+   "l": {
+    "en": "Planning",
+    "fr": "Planification"
+   },
+   "v": 6,
+   "w": "5.88235294117647%"
+  }
+ ],
+ "lgT": {
+  "en": "League table: 15 models",
+  "fr": "Classement : 15 modèles"
+ },
+ "sD": {
+  "en": "Sort by the criterion that matters to you. Highlighted: the model kept to date. Two models appear twice, once per environment.",
+  "fr": "Triez selon le critère qui compte pour vous. En couleur : le modèle retenu à ce jour. Deux modèles apparaissent deux fois, une par environnement."
+ },
+ "ansT": {
+  "en": "Answers",
+  "fr": "Réponses"
+ },
+ "sorted": [
+  {
+   "i": 0,
+   "name": "DeepSeek V4.1 Flash",
+   "size": {
+    "en": "748B",
+    "fr": "748 Md"
+   },
+   "exp": {
+    "en": "98.8%",
+    "fr": "98,8 %"
+   },
+   "cit": {
+    "en": "94.6%",
+    "fr": "94,6 %"
+   },
+   "err": 0,
+   "time": {
+    "en": "0.8 s",
+    "fr": "0,8 s"
+   },
+   "where": {
+    "en": "OVHcloud API",
+    "fr": "API OVHcloud"
+   },
+   "raw": {
+    "exp": 98.8,
+    "cit": 94.6,
+    "err": 0,
+    "time": 0.8
+   },
+   "lap": 0,
+   "left": "13.83%",
+   "top": "5.45%",
+   "kept": false,
+   "rk": 1,
+   "cls": "kept",
+   "ans": 240
+  },
+  {
+   "i": 1,
+   "name": "Qwen 3.8",
+   "size": {
+    "en": "27B",
+    "fr": "27 Md"
+   },
+   "exp": {
+    "en": "97.4%",
+    "fr": "97,4 %"
+   },
+   "cit": {
+    "en": "85.0%",
+    "fr": "85,0 %"
+   },
+   "err": 0,
+   "time": {
+    "en": "0.5 s",
+    "fr": "0,5 s"
+   },
+   "where": {
+    "en": "OVHcloud API",
+    "fr": "API OVHcloud"
+   },
+   "raw": {
+    "exp": 97.4,
+    "cit": 85,
+    "err": 0,
+    "time": 0.5
+   },
+   "lap": 0,
+   "left": "4.45%",
+   "top": "11.82%",
+   "kept": false,
+   "rk": 2,
+   "cls": "",
+   "ans": 240
+  },
+  {
+   "i": 2,
+   "name": "Qwen 3.5 397B",
+   "size": {
+    "en": "397B",
+    "fr": "397 Md"
+   },
+   "exp": {
+    "en": "97.1%",
+    "fr": "97,1 %"
+   },
+   "cit": {
+    "en": "89.6%",
+    "fr": "89,6 %"
+   },
+   "err": 0,
+   "time": {
+    "en": "1.9 s",
+    "fr": "1,9 s"
+   },
+   "where": {
+    "en": "OVHcloud API",
+    "fr": "API OVHcloud"
+   },
+   "raw": {
+    "exp": 97.1,
+    "cit": 89.6,
+    "err": 0,
+    "time": 1.9
+   },
+   "lap": 0,
+   "left": "31.10%",
+   "top": "13.18%",
+   "kept": false,
+   "rk": 3,
+   "cls": "",
+   "ans": 240
+  },
+  {
+   "i": 3,
+   "name": "Qwen 3.5 9B",
+   "size": {
+    "en": "9.7B",
+    "fr": "9,7 Md"
+   },
+   "exp": {
+    "en": "96.9%",
+    "fr": "96,9 %"
+   },
+   "cit": {
+    "en": "75.4%",
+    "fr": "75,4 %"
+   },
+   "err": 0,
+   "time": {
+    "en": "0.9 s",
+    "fr": "0,9 s"
+   },
+   "where": {
+    "en": "OVHcloud API",
+    "fr": "API OVHcloud"
+   },
+   "raw": {
+    "exp": 96.9,
+    "cit": 75.4,
+    "err": 0,
+    "time": 0.9
+   },
+   "lap": 0,
+   "left": "16.18%",
+   "top": "14.09%",
+   "kept": false,
+   "rk": 4,
+   "cls": "",
+   "ans": 240
+  },
+  {
+   "i": 4,
+   "name": "Mistral Small 3.2",
+   "size": {
+    "en": "24B",
+    "fr": "24 Md"
+   },
+   "exp": {
+    "en": "96.4%",
+    "fr": "96,4 %"
+   },
+   "cit": {
+    "en": "77.9%",
+    "fr": "77,9 %"
+   },
+   "err": 0,
+   "time": {
+    "en": "1.0 s",
+    "fr": "1,0 s"
+   },
+   "where": {
+    "en": "OVHcloud API",
+    "fr": "API OVHcloud"
+   },
+   "raw": {
+    "exp": 96.4,
+    "cit": 77.9,
+    "err": 0,
+    "time": 1
+   },
+   "lap": 0,
+   "left": "18.29%",
+   "top": "16.36%",
+   "kept": true,
+   "rk": 5,
+   "cls": "",
+   "ans": 240
+  },
+  {
+   "i": 5,
+   "name": "Laguna XS 2.1",
+   "size": {
+    "en": "33B",
+    "fr": "33 Md"
+   },
+   "exp": {
+    "en": "95.8%",
+    "fr": "95,8 %"
+   },
+   "cit": {
+    "en": "90.8%",
+    "fr": "90,8 %"
+   },
+   "err": 4,
+   "time": {
+    "en": "1.0 s",
+    "fr": "1,0 s"
+   },
+   "where": {
+    "en": "OVHcloud API",
+    "fr": "API OVHcloud"
+   },
+   "raw": {
+    "exp": 95.8,
+    "cit": 90.8,
+    "err": 4,
+    "time": 1
+   },
+   "lap": 0,
+   "left": "18.29%",
+   "top": "19.09%",
+   "kept": false,
+   "rk": 6,
+   "cls": "",
+   "ans": 240
+  },
+  {
+   "i": 10,
+   "name": "MedGemma 2",
+   "size": {
+    "en": "26B",
+    "fr": "26 Md"
+   },
+   "exp": {
+    "en": "95.4%",
+    "fr": "95,4 %"
+   },
+   "cit": {
+    "en": "92.5%",
+    "fr": "92,5 %"
+   },
+   "err": 0,
+   "time": "18 s",
+   "where": {
+    "en": "Laptop, no network",
+    "fr": "PC portable, sans réseau"
+   },
+   "raw": {
+    "exp": 95.4,
+    "cit": 92.5,
+    "err": 0,
+    "time": 18
+   },
+   "lap": 1,
+   "left": "75.97%",
+   "top": "20.91%",
+   "kept": false,
+   "rk": 7,
+   "cls": "",
+   "ans": 80
+  },
+  {
+   "i": 6,
+   "name": "Gemma 4",
+   "size": {
+    "en": "26B",
+    "fr": "26 Md"
+   },
+   "exp": {
+    "en": "94.2%",
+    "fr": "94,2 %"
+   },
+   "cit": {
+    "en": "79.6%",
+    "fr": "79,6 %"
+   },
+   "err": 0,
+   "time": {
+    "en": "0.7 s",
+    "fr": "0,7 s"
+   },
+   "where": {
+    "en": "OVHcloud API",
+    "fr": "API OVHcloud"
+   },
+   "raw": {
+    "exp": 94.2,
+    "cit": 79.6,
+    "err": 0,
+    "time": 0.7
+   },
+   "lap": 0,
+   "left": "11.17%",
+   "top": "26.36%",
+   "kept": false,
+   "rk": 8,
+   "cls": "",
+   "ans": 240
+  },
+  {
+   "i": 11,
+   "name": "gpt-oss 20B",
+   "size": {
+    "en": "20B",
+    "fr": "20 Md"
+   },
+   "exp": {
+    "en": "94.0%",
+    "fr": "94,0 %"
+   },
+   "cit": {
+    "en": "82.5%",
+    "fr": "82,5 %"
+   },
+   "err": 2,
+   "time": "14 s",
+   "where": {
+    "en": "Laptop, no network",
+    "fr": "PC portable, sans réseau"
+   },
+   "raw": {
+    "exp": 94,
+    "cit": 82.5,
+    "err": 2,
+    "time": 14
+   },
+   "lap": 1,
+   "left": "70.96%",
+   "top": "27.27%",
+   "kept": false,
+   "rk": 9,
+   "cls": "",
+   "ans": 80
+  },
+  {
+   "i": 12,
+   "name": "Gemma 4 (laptop)",
+   "size": {
+    "en": "26B",
+    "fr": "26 Md"
+   },
+   "exp": {
+    "en": "93.5%",
+    "fr": "93,5 %"
+   },
+   "cit": {
+    "en": "80.0%",
+    "fr": "80,0 %"
+   },
+   "err": 0,
+   "time": "16 s",
+   "where": {
+    "en": "Laptop, no network",
+    "fr": "PC portable, sans réseau"
+   },
+   "raw": {
+    "exp": 93.5,
+    "cit": 80,
+    "err": 0,
+    "time": 16
+   },
+   "lap": 1,
+   "left": "73.62%",
+   "top": "29.55%",
+   "kept": false,
+   "rk": 10,
+   "cls": "",
+   "ans": 80
+  },
+  {
+   "i": 7,
+   "name": "gpt-oss 120B",
+   "size": {
+    "en": "117B",
+    "fr": "117 Md"
+   },
+   "exp": {
+    "en": "93.3%",
+    "fr": "93,3 %"
+   },
+   "cit": {
+    "en": "92.9%",
+    "fr": "92,9 %"
+   },
+   "err": 6,
+   "time": {
+    "en": "0.9 s",
+    "fr": "0,9 s"
+   },
+   "where": {
+    "en": "OVHcloud API",
+    "fr": "API OVHcloud"
+   },
+   "raw": {
+    "exp": 93.3,
+    "cit": 92.9,
+    "err": 6,
+    "time": 0.9
+   },
+   "lap": 0,
+   "left": "16.18%",
+   "top": "30.45%",
+   "kept": false,
+   "rk": 11,
+   "cls": "",
+   "ans": 240
+  },
+  {
+   "i": 8,
+   "name": "Llama 3.3",
+   "size": {
+    "en": "70B",
+    "fr": "70 Md"
+   },
+   "exp": {
+    "en": "93.3%",
+    "fr": "93,3 %"
+   },
+   "cit": {
+    "en": "93.3%",
+    "fr": "93,3 %"
+   },
+   "err": 0,
+   "time": {
+    "en": "2.4 s",
+    "fr": "2,4 s"
+   },
+   "where": {
+    "en": "OVHcloud API",
+    "fr": "API OVHcloud"
+   },
+   "raw": {
+    "exp": 93.3,
+    "cit": 93.3,
+    "err": 0,
+    "time": 2.4
+   },
+   "lap": 0,
+   "left": "35.76%",
+   "top": "30.45%",
+   "kept": false,
+   "rk": 12,
+   "cls": "",
+   "ans": 240
+  },
+  {
+   "i": 13,
+   "name": "Qwen 3.5 9B (laptop)",
+   "size": {
+    "en": "9.7B",
+    "fr": "9,7 Md"
+   },
+   "exp": {
+    "en": "92.9%",
+    "fr": "92,9 %"
+   },
+   "cit": {
+    "en": "87.5%",
+    "fr": "87,5 %"
+   },
+   "err": 1,
+   "time": "22 s",
+   "where": {
+    "en": "Laptop, no network",
+    "fr": "PC portable, sans réseau"
+   },
+   "raw": {
+    "exp": 92.9,
+    "cit": 87.5,
+    "err": 1,
+    "time": 22
+   },
+   "lap": 1,
+   "left": "79.98%",
+   "top": "32.27%",
+   "kept": false,
+   "rk": 13,
+   "cls": "",
+   "ans": 80
+  },
+  {
+   "i": 14,
+   "name": "Ministral 3 14B",
+   "size": {
+    "en": "14B",
+    "fr": "14 Md"
+   },
+   "exp": {
+    "en": "92.5%",
+    "fr": "92,5 %"
+   },
+   "cit": {
+    "en": "75.0%",
+    "fr": "75,0 %"
+   },
+   "err": 1,
+   "time": "39 s",
+   "where": {
+    "en": "Laptop, no network",
+    "fr": "PC portable, sans réseau"
+   },
+   "raw": {
+    "exp": 92.5,
+    "cit": 75,
+    "err": 1,
+    "time": 39
+   },
+   "lap": 1,
+   "left": "91.40%",
+   "top": "34.09%",
+   "kept": false,
+   "rk": 14,
+   "cls": "",
+   "ans": 80
+  },
+  {
+   "i": 15,
+   "name": "Ministral 3 8B",
+   "size": {
+    "en": "8B",
+    "fr": "8 Md"
+   },
+   "exp": {
+    "en": "87.9%",
+    "fr": "87,9 %"
+   },
+   "cit": {
+    "en": "78.8%",
+    "fr": "78,8 %"
+   },
+   "err": 1,
+   "time": "19 s",
+   "where": {
+    "en": "Laptop, no network",
+    "fr": "PC portable, sans réseau"
+   },
+   "raw": {
+    "exp": 87.9,
+    "cit": 78.8,
+    "err": 1,
+    "time": 19
+   },
+   "lap": 1,
+   "left": "77.05%",
+   "top": "55.00%",
+   "kept": false,
+   "rk": 15,
+   "cls": "",
+   "ans": 80
+  },
+  {
+   "i": 9,
+   "name": "Nemotron 3 Nano",
+   "size": {
+    "en": "30B",
+    "fr": "30 Md"
+   },
+   "exp": {
+    "en": "80.8%",
+    "fr": "80,8 %"
+   },
+   "cit": {
+    "en": "55.0%",
+    "fr": "55,0 %"
+   },
+   "err": 6,
+   "time": {
+    "en": "0.9 s",
+    "fr": "0,9 s"
+   },
+   "where": {
+    "en": "OVHcloud API",
+    "fr": "API OVHcloud"
+   },
+   "raw": {
+    "exp": 80.8,
+    "cit": 55,
+    "err": 6,
+    "time": 0.9
+   },
+   "lap": 0,
+   "left": "16.18%",
+   "top": "87.27%",
+   "kept": false,
+   "rk": 16,
+   "cls": "",
+   "ans": 240
+  }
+ ],
+ "sorts": [
+  {
+   "l": {
+    "en": "Expected items present",
+    "fr": "Éléments attendus présents"
+   },
+   "cls": "on",
+   "ar": "descending"
+  },
+  {
+   "l": {
+    "en": "Reference sheet cited",
+    "fr": "Fiche citée"
+   },
+   "cls": "",
+   "ar": "none"
+  },
+  {
+   "l": {
+    "en": "Confirmed errors",
+    "fr": "Erreurs confirmées"
+   },
+   "cls": "",
+   "ar": "none"
+  },
+  {
+   "l": {
+    "en": "Response time",
+    "fr": "Temps de réponse"
+   },
+   "cls": "",
+   "ar": "none"
+  }
+ ],
+ "fnT": {
+  "en": "The final: DeepSeek against Qwen",
+  "fr": "La finale : DeepSeek contre Qwen"
+ },
+ "fnD": {
+  "en": "The two best models, on the same bench and then answering from the library. Highlighted: the better figure.",
+  "fr": "Les deux meilleurs modèles, sur le même banc puis avec la bibliothèque. En couleur : le meilleur chiffre."
+ },
+ "fin": [
+  {
+   "l": {
+    "en": "Expected items present",
+    "fr": "Éléments attendus présents"
+   },
+   "s": {
+    "en": "On the bench, 240 answers",
+    "fr": "Sur le banc, 240 réponses"
+   },
+   "b": {
+    "en": "98.8%",
+    "fr": "98,8 %"
+   },
+   "c": {
+    "en": "97.4%",
+    "fr": "97,4 %"
+   },
+   "bk": "k",
+   "ck": ""
+  },
+  {
+   "l": {
+    "en": "Reference sheet cited",
+    "fr": "Fiche de référence citée"
+   },
+   "s": {
+    "en": "On the bench, 240 answers",
+    "fr": "Sur le banc, 240 réponses"
+   },
+   "b": {
+    "en": "94.6%",
+    "fr": "94,6 %"
+   },
+   "c": {
+    "en": "85.0%",
+    "fr": "85,0 %"
+   },
+   "bk": "k",
+   "ck": ""
+  },
+  {
+   "l": {
+    "en": "Confirmed errors",
+    "fr": "Erreurs confirmées"
+   },
+   "s": {
+    "en": "On the bench, 240 answers",
+    "fr": "Sur le banc, 240 réponses"
+   },
+   "b": "0",
+   "c": "0",
+   "bk": "",
+   "ck": ""
+  },
+  {
+   "l": {
+    "en": "Response time",
+    "fr": "Temps de réponse"
+   },
+   "s": {
+    "en": "On the bench, 240 answers",
+    "fr": "Sur le banc, 240 réponses"
+   },
+   "b": {
+    "en": "0.8 s",
+    "fr": "0,8 s"
+   },
+   "c": {
+    "en": "0.5 s",
+    "fr": "0,5 s"
+   },
+   "bk": "",
+   "ck": "k"
+  },
+  {
+   "l": {
+    "en": "Right source cited when supplied",
+    "fr": "Bonne source citée quand elle est fournie"
+   },
+   "s": {
+    "en": "With the library, first version",
+    "fr": "Avec la bibliothèque, première version"
+   },
+   "b": {
+    "en": "95%",
+    "fr": "95 %"
+   },
+   "c": {
+    "en": "95%",
+    "fr": "95 %"
+   },
+   "bk": "",
+   "ck": ""
+  },
+  {
+   "l": {
+    "en": "Wrong refusals, out of 171",
+    "fr": "Refus à tort, sur 171"
+   },
+   "s": {
+    "en": "With the library, first version",
+    "fr": "Avec la bibliothèque, première version"
+   },
+   "b": "0",
+   "c": "4",
+   "bk": "k",
+   "ck": ""
+  },
+  {
+   "l": {
+    "en": "Answers faithful to the passage, out of 10 read",
+    "fr": "Réponses fidèles au passage, sur 10 relues"
+   },
+   "s": {
+    "en": "With the library, first version",
+    "fr": "Avec la bibliothèque, première version"
+   },
+   "b": "8",
+   "c": "8",
+   "bk": "",
+   "ck": ""
+  },
+  {
+   "l": {
+    "en": "Unsupported claims in those 10 answers",
+    "fr": "Affirmations non appuyées dans ces 10 réponses"
+   },
+   "s": {
+    "en": "With the library, first version",
+    "fr": "Avec la bibliothèque, première version"
+   },
+   "b": "0",
+   "c": "0",
+   "bk": "",
+   "ck": ""
+  },
+  {
+   "l": {
+    "en": "Right source cited",
+    "fr": "Bonne source citée"
+   },
+   "s": {
+    "en": "With the library, latest version",
+    "fr": "Avec la bibliothèque, dernière version"
+   },
+   "b": {
+    "en": "94%",
+    "fr": "94 %"
+   },
+   "c": {
+    "en": "93%",
+    "fr": "93 %"
+   },
+   "bk": "k",
+   "ck": ""
+  },
+  {
+   "l": {
+    "en": "Questions outside the library refused",
+    "fr": "Questions hors bibliothèque refusées"
+   },
+   "s": {
+    "en": "With the library, latest version",
+    "fr": "Avec la bibliothèque, dernière version"
+   },
+   "b": {
+    "en": "30 of 30",
+    "fr": "30 sur 30"
+   },
+   "c": {
+    "en": "30 of 30",
+    "fr": "30 sur 30"
+   },
+   "bk": "",
+   "ck": ""
+  }
+ ],
+ "fnN": {
+  "en": "DeepSeek leads, but gaps of one or two points are too small to settle it alone: Qwen stays as backup. Mistral Small 3.2 also tried the first library version and was dropped, with 51 wrong refusals. Faithfulness was read by an AI model; my own review is still to come.",
+  "fr": "DeepSeek est devant, mais des écarts d'un ou deux points ne suffisent pas à trancher : Qwen reste en second choix. Mistral Small 3.2 a aussi essayé la première version avec la bibliothèque et a été écarté, avec 51 refus à tort. La fidélité a été lue par un modèle d'IA ; ma propre relecture reste à faire."
+ },
+ "fT": {
+  "en": "What the tests showed",
+  "fr": "Ce que les tests ont montré"
+ },
+ "finds": [
+  {
+   "v": {
+    "en": "0 of 15",
+    "fr": "0 sur 15"
+   },
+   "l": {
+    "en": "No model inverts a safety threshold once the code does the comparing, through the API or on a laptop.",
+    "fr": "Aucun modèle n'inverse un seuil de sécurité quand c'est le code qui compare, par API comme sur PC portable."
+   }
+  },
+  {
+   "v": "0",
+   "l": {
+    "en": "invented figure detected over 1,650 answers written from the library. Every alert was a number written another way.",
+    "fr": "chiffre inventé détecté sur 1 650 réponses rédigées avec la bibliothèque. Chaque alerte était un nombre écrit autrement."
+   }
+  },
+  {
+   "v": {
+    "en": "€0.54",
+    "fr": "0,54 €"
+   },
+   "l": {
+    "en": "or so, before tax, for the 2,160 answers served by OVHcloud. The nine models were compared in half an hour.",
+    "fr": "HT environ pour les 2 160 réponses servies par OVHcloud. Les neuf modèles ont été comparés en une demi-heure."
+   }
+  },
+  {
+   "v": {
+    "en": "28%",
+    "fr": "28 %"
+   },
+   "l": {
+    "en": "of answers where Mistral copied a decision label that the code had not produced. The next version fixed it.",
+    "fr": "des réponses où Mistral recopiait une étiquette de décision que le code n'avait pas produite. La version suivante corrige ce défaut."
+   }
+  },
+  {
+   "v": "18 s",
+   "l": {
+    "en": "per answer for MedGemma 2 on a laptop with no network, with 95.4% of expected items. About 20 times slower than the API.",
+    "fr": "par réponse pour MedGemma 2 sur un PC portable sans réseau, avec 95,4 % des éléments attendus. Environ 20 fois plus lent que l'API."
+   }
+  },
+  {
+   "v": {
+    "en": "15 of 80",
+    "fr": "15 sur 80"
+   },
+   "l": {
+    "en": "answers, at worst, came back empty on the laptop when a model spent its space on reasoning. Turning it off made it eight times faster.",
+    "fr": "réponses vides, au pire, sur le PC quand le raisonnement du modèle prenait toute la place. Coupé, il divise le temps par huit."
+   }
+  }
+ ],
+ "agree": [
+  {
+   "l": {
+    "en": "Refusal outside the sheets",
+    "fr": "Refus hors fiche"
+   },
+   "v": {
+    "en": "96%",
+    "fr": "96 %"
+   },
+   "w": "96%"
+  },
+  {
+   "l": {
+    "en": "Sheet cited",
+    "fr": "Citation des fiches"
+   },
+   "v": {
+    "en": "94%",
+    "fr": "94 %"
+   },
+   "w": "94%"
+  },
+  {
+   "l": {
+    "en": "French",
+    "fr": "Français"
+   },
+   "v": {
+    "en": "88%",
+    "fr": "88 %"
+   },
+   "w": "88%"
+  },
+  {
+   "l": {
+    "en": "Numbers",
+    "fr": "Chiffres"
+   },
+   "v": {
+    "en": "85%",
+    "fr": "85 %"
+   },
+   "w": "85%"
+  },
+  {
+   "l": {
+    "en": "Completeness",
+    "fr": "Complétude"
+   },
+   "v": {
+    "en": "78%",
+    "fr": "78 %"
+   },
+   "w": "78%"
+  },
+  {
+   "l": {
+    "en": "Precautions",
+    "fr": "Précautions"
+   },
+   "v": {
+    "en": "73%",
+    "fr": "73 %"
+   },
+   "w": "73%"
+  }
+ ],
+ "nxT": {
+  "en": "What comes next",
+  "fr": "La suite"
+ },
+ "next": [
+  {
+   "a": {
+    "en": "Expert review",
+    "fr": "Relecture experte"
+   },
+   "b": {
+    "en": "I will read a sample of the latest answers passage by passage, then write down the final choice of model.",
+    "fr": "Je relirai un échantillon des dernières réponses passage par passage, puis le choix du modèle sera arrêté par écrit."
+   }
+  },
+  {
+   "a": {
+    "en": "A richer library",
+    "fr": "Une bibliothèque enrichie"
+   },
+   "b": {
+    "en": "Official guidelines and expert rules, with new reference questions to measure what they add.",
+    "fr": "Recommandations officielles et consignes d'expert, avec de nouvelles questions pour mesurer leur apport."
+   }
+  },
+  {
+   "a": "Fine-tuning",
+   "b": {
+    "en": "Specialise an open model on examples validated by the expert, and judge it on the same bench, before and after.",
+    "fr": "Spécialiser un modèle ouvert sur des exemples validés par l'expert, et le juger sur le même banc, avant et après."
+   }
+  },
+  {
+   "a": {
+    "en": "Real-world pilot",
+    "fr": "Pilote réel"
+   },
+   "b": {
+    "en": "From January 2027. How many minutes saved per assessment? How many suggestions corrected?",
+    "fr": "À partir de janvier 2027. Combien de minutes gagnées par bilan ? Combien de propositions corrigées ?"
+   }
+  }
+ ],
+ "decT": {
+  "en": "Product decision",
+  "fr": "Décision produit"
+ },
+ "mx": [
+  {
+   "n": 1,
+   "l": "Discovery",
+   "tot": 4,
+   "cells": [
+    {
+     "al": "Discovery, Allied Health Professional AI",
+     "l": "Discovery",
+     "n": "Allied Health Professional AI, 2026",
+     "x": {
+      "en": "I have carried out the assessment this agent supports, as an adapted physical activity teacher.",
+      "fr": "J'ai mené moi-même le bilan que cet agent accompagne, en tant qu'enseignant en activité physique adaptée."
+     }
+    },
+    {
+     "al": "Discovery, TMO Care",
+     "l": "Discovery",
+     "n": "TMO Care, 2026",
+     "x": {
+      "en": "Built on two years as an allied health professional in a specialised obesity centre.",
+      "fr": "Conçue à partir de deux ans comme paramédical dans un centre spécialisé de l'obésité."
+     }
+    },
+    {
+     "al": "Discovery, ReplAI stats",
+     "l": "Discovery",
+     "n": "ReplAI stats, 2026",
+     "x": {
+      "en": "Needs analysis with coaches and parents, competitive analysis of Veo and Pixellot.",
+      "fr": "Analyse du besoin auprès de coachs et de parents, étude concurrentielle de Veo et Pixellot."
+     }
+    },
+    {
+     "al": "Discovery, Fanunit",
+     "l": "Discovery",
+     "n": "Fanunit, 2021–2024",
+     "x": {
+      "en": "User interviews, personas and user testing on the key flows.",
+      "fr": "Entretiens utilisateurs, personas et tests utilisateurs sur les parcours clés."
+     }
+    },
+    null,
+    null
+   ]
+  },
+  {
+   "n": 2,
+   "l": {
+    "en": "Product decisions",
+    "fr": "Décisions produit"
+   },
+   "tot": 4,
+   "cells": [
+    {
+     "al": {
+      "en": "Product decisions, Allied Health Professional AI",
+      "fr": "Décisions produit, Allied Health Professional AI"
+     },
+     "l": {
+      "en": "Product decisions",
+      "fr": "Décisions produit"
+     },
+     "n": "Allied Health Professional AI, 2026",
+     "x": {
+      "en": "Kept DeepSeek V4.1 Flash after comparing 15 models, with Qwen 3.8 as backup. Safety thresholds stay in code, whatever the model.",
+      "fr": "DeepSeek V4.1 Flash retenu après comparaison de 15 modèles, Qwen 3.8 en second choix. Les seuils de sécurité restent dans le code, quel que soit le modèle."
+     }
+    },
+    {
+     "al": {
+      "en": "Product decisions, TMO Care",
+      "fr": "Décisions produit, TMO Care"
+     },
+     "l": {
+      "en": "Product decisions",
+      "fr": "Décisions produit"
+     },
+     "n": "TMO Care, 2026",
+     "x": {
+      "en": "Points reward regular use, never weight loss. None are ever taken away.",
+      "fr": "Les points récompensent la régularité, jamais la perte de poids. Aucun n'est retiré."
+     }
+    },
+    {
+     "al": {
+      "en": "Product decisions, ReplAI stats",
+      "fr": "Décisions produit, ReplAI stats"
+     },
+     "l": {
+      "en": "Product decisions",
+      "fr": "Décisions produit"
+     },
+     "n": "ReplAI stats, 2026",
+     "x": {
+      "en": "Ruled out automatic AI video recognition, because the footage shows minors.",
+      "fr": "Renoncement à la reconnaissance vidéo par l'IA, parce que les images montrent des mineurs."
+     }
+    },
+    {
+     "al": {
+      "en": "Product decisions, Fanunit",
+      "fr": "Décisions produit, Fanunit"
+     },
+     "l": {
+      "en": "Product decisions",
+      "fr": "Décisions produit"
+     },
+     "n": "Fanunit, 2021–2024",
+     "x": {
+      "en": "Refocused the offer on eco-responsible brands, then brought development back in-house.",
+      "fr": "Recentrage de l'offre sur des marques écoresponsables, puis réinternalisation du développement."
+     }
+    },
+    null,
+    null
+   ]
+  },
+  {
+   "n": 3,
+   "l": {
+    "en": "LLM evaluation",
+    "fr": "Évaluation de LLM"
+   },
+   "tot": 1,
+   "cells": [
+    {
+     "al": {
+      "en": "LLM evaluation, Allied Health Professional AI",
+      "fr": "Évaluation de LLM, Allied Health Professional AI"
+     },
+     "l": {
+      "en": "LLM evaluation",
+      "fr": "Évaluation de LLM"
+     },
+     "n": "Allied Health Professional AI, 2026",
+     "x": {
+      "en": "15 models on the same bench, over 6,000 answers scored, 127 reviewed blind.",
+      "fr": "15 modèles sur le même banc d'essai, plus de 6 000 réponses notées, 127 relues en aveugle."
+     }
+    },
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "n": 4,
+   "l": {
+    "en": "Compliance and privacy",
+    "fr": "Conformité et vie privée"
+   },
+   "tot": 4,
+   "cells": [
+    {
+     "al": {
+      "en": "Compliance and privacy, Allied Health Professional AI",
+      "fr": "Conformité et vie privée, Allied Health Professional AI"
+     },
+     "l": {
+      "en": "Compliance and privacy",
+      "fr": "Conformité et vie privée"
+     },
+     "n": "Allied Health Professional AI, 2026",
+     "x": {
+      "en": "AI Act, medical device, HDS and GDPR requirements scoped. Safety rules enforced in code.",
+      "fr": "AI Act, dispositif médical, HDS et RGPD cadrés. Règles de sécurité appliquées par le code."
+     }
+    },
+    {
+     "al": {
+      "en": "Compliance and privacy, TMO Care",
+      "fr": "Conformité et vie privée, TMO Care"
+     },
+     "l": {
+      "en": "Compliance and privacy",
+      "fr": "Conformité et vie privée"
+     },
+     "n": "TMO Care, 2026",
+     "x": {
+      "en": "No account, no name. Health data stays on the phone.",
+      "fr": "Ni compte, ni nom. Les données de santé restent sur le téléphone."
+     }
+    },
+    {
+     "al": {
+      "en": "Compliance and privacy, ReplAI stats",
+      "fr": "Conformité et vie privée, ReplAI stats"
+     },
+     "l": {
+      "en": "Compliance and privacy",
+      "fr": "Conformité et vie privée"
+     },
+     "n": "ReplAI stats, 2026",
+     "x": {
+      "en": "GDPR record of processing, image rights of minors, data deletion, WCAG 2.2 AA.",
+      "fr": "Registre de traitements RGPD, droit à l'image des mineurs, suppression des données, WCAG 2.2 AA."
+     }
+    },
+    {
+     "al": {
+      "en": "Compliance and privacy, Fanunit",
+      "fr": "Conformité et vie privée, Fanunit"
+     },
+     "l": {
+      "en": "Compliance and privacy",
+      "fr": "Conformité et vie privée"
+     },
+     "n": "Fanunit, 2021–2024",
+     "x": {
+      "en": "Led GDPR compliance and the terms of use and sale.",
+      "fr": "Pilotage de la conformité RGPD et des CGU et CGV."
+     }
+    },
+    null,
+    null
+   ]
+  },
+  {
+   "n": 5,
+   "l": "Delivery",
+   "tot": 4,
+   "cells": [
+    {
+     "al": "Delivery, Allied Health Professional AI",
+     "l": "Delivery",
+     "n": "Allied Health Professional AI, 2026",
+     "x": {
+      "en": "Structured the company's agile framework and took over tracking in Jira and Confluence.",
+      "fr": "Structuration du cadre agile de l'entreprise et reprise du pilotage dans Jira et Confluence."
+     }
+    },
+    {
+     "al": "Delivery, TMO Care",
+     "l": "Delivery",
+     "n": "TMO Care, 2026",
+     "x": {
+      "en": "In service since 22 December 2026 in two hospital centres.",
+      "fr": "En service depuis le 22 décembre 2026 dans deux centres hospitaliers."
+     }
+    },
+    {
+     "al": "Delivery, ReplAI stats",
+     "l": "Delivery",
+     "n": "ReplAI stats, 2026",
+     "x": {
+      "en": "A specification for each increment, code built by directing Claude Code, field acceptance testing after each batch.",
+      "fr": "Une spécification par incrément, un code produit en pilotant Claude Code, une recette terrain après chaque lot."
+     }
+    },
+    {
+     "al": "Delivery, Fanunit",
+     "l": "Delivery",
+     "n": "Fanunit, 2021–2024",
+     "x": {
+      "en": "Backlog, Scrum with in-house and external teams, releases on the App Store and Google Play.",
+      "fr": "Backlog, Scrum avec des équipes internes et externes, mises en production sur l'App Store et Google Play."
+     }
+    },
+    null,
+    null
+   ]
+  },
+  {
+   "n": 6,
+   "l": {
+    "en": "Measurement",
+    "fr": "Mesure"
+   },
+   "tot": 5,
+   "cells": [
+    {
+     "al": {
+      "en": "Measurement, Allied Health Professional AI",
+      "fr": "Mesure, Allied Health Professional AI"
+     },
+     "l": {
+      "en": "Measurement",
+      "fr": "Mesure"
+     },
+     "n": "Allied Health Professional AI, 2026",
+     "x": {
+      "en": "80 cases asked three times, scored on six criteria, before and after every change.",
+      "fr": "80 cas posés trois fois, notés sur six critères, avant et après chaque changement."
+     }
+    },
+    {
+     "al": {
+      "en": "Measurement, TMO Care",
+      "fr": "Mesure, TMO Care"
+     },
+     "l": {
+      "en": "Measurement",
+      "fr": "Mesure"
+     },
+     "n": "TMO Care, 2026",
+     "x": {
+      "en": "Counts screens and actions, never a value the patient enters.",
+      "fr": "Compte des écrans et des actions, jamais une valeur saisie par le patient."
+     }
+    },
+    {
+     "al": {
+      "en": "Measurement, ReplAI stats",
+      "fr": "Mesure, ReplAI stats"
+     },
+     "l": {
+      "en": "Measurement",
+      "fr": "Mesure"
+     },
+     "n": "ReplAI stats, 2026",
+     "x": {
+      "en": "1,270 actions logged and 65 matches archived as of 15 December 2026.",
+      "fr": "1 270 actions saisies et 65 matchs archivés au 15 décembre 2026."
+     }
+    },
+    {
+     "al": {
+      "en": "Measurement, Fanunit",
+      "fr": "Mesure, Fanunit"
+     },
+     "l": {
+      "en": "Measurement",
+      "fr": "Mesure"
+     },
+     "n": "Fanunit, 2021–2024",
+     "x": {
+      "en": "AARRR tracking plan, retention and cohorts in GA4 and Firebase.",
+      "fr": "Plan de tracking AARRR, rétention et cohortes dans GA4 et Firebase."
+     }
+    },
+    {
+     "al": {
+      "en": "Measurement, AP-HP hospitals",
+      "fr": "Mesure, Hôpitaux AP-HP"
+     },
+     "l": {
+      "en": "Measurement",
+      "fr": "Mesure"
+     },
+     "n": {
+      "en": "AP-HP hospitals, 2016–2025",
+      "fr": "Hôpitaux AP-HP, 2016–2025"
+     },
+     "x": {
+      "en": "Wrote a study protocol: objectives, outcome measures, data collection plan.",
+      "fr": "Rédaction d'un protocole d'étude : objectifs, indicateurs de résultat, plan de collecte."
+     }
+    },
+    null
+   ]
+  },
+  {
+   "n": 7,
+   "l": {
+    "en": "Partnerships and funding",
+    "fr": "Partenariats et financement"
+   },
+   "tot": 4,
+   "cells": [
+    null,
+    {
+     "al": {
+      "en": "Partnerships and funding, TMO Care",
+      "fr": "Partenariats et financement, TMO Care"
+     },
+     "l": {
+      "en": "Partnerships and funding",
+      "fr": "Partenariats et financement"
+     },
+     "n": "TMO Care, 2026",
+     "x": {
+      "en": "Presented to doctors, nurses, activity teachers and secretaries.",
+      "fr": "Présentée aux médecins, infirmiers, enseignants en APA et secrétaires."
+     }
+    },
+    null,
+    {
+     "al": {
+      "en": "Partnerships and funding, Fanunit",
+      "fr": "Partenariats et financement, Fanunit"
+     },
+     "l": {
+      "en": "Partnerships and funding",
+      "fr": "Partenariats et financement"
+     },
+     "n": "Fanunit, 2021–2024",
+     "x": {
+      "en": "12 partner brands onboarded, €68k raised, partnership with Paris Basketball.",
+      "fr": "12 marques partenaires intégrées, 68 k€ levés, partenariat avec Paris Basketball."
+     }
+    },
+    {
+     "al": {
+      "en": "Partnerships and funding, AP-HP hospitals",
+      "fr": "Partenariats et financement, Hôpitaux AP-HP"
+     },
+     "l": {
+      "en": "Partnerships and funding",
+      "fr": "Partenariats et financement"
+     },
+     "n": {
+      "en": "AP-HP hospitals, 2016–2025",
+      "fr": "Hôpitaux AP-HP, 2016–2025"
+     },
+     "x": {
+      "en": "Over 15 partnerships with sports bodies and a €7,000 research grant.",
+      "fr": "Plus de 15 partenariats avec le monde sportif et une bourse de recherche de 7 000 €."
+     }
+    },
+    {
+     "al": {
+      "en": "Partnerships and funding, CPTS, Élan",
+      "fr": "Partenariats et financement, CPTS, Élan"
+     },
+     "l": {
+      "en": "Partnerships and funding",
+      "fr": "Partenariats et financement"
+     },
+     "n": "CPTS, Élan, 2025–2026",
+     "x": {
+      "en": "Six partnerships in eighteen months with local authorities, health centres and nursing homes.",
+      "fr": "Six partenariats en dix-huit mois avec des collectivités, des maisons de santé et des EHPAD."
+     }
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "l": "Coordination",
+   "tot": 4,
+   "cells": [
+    {
+     "al": "Coordination, Allied Health Professional AI",
+     "l": "Coordination",
+     "n": "Allied Health Professional AI, 2026",
+     "x": {
+      "en": "Framework presented to management, architecture scoped with one agent per profession.",
+      "fr": "Démarche présentée à la direction, architecture cadrée avec un agent par métier."
+     }
+    },
+    null,
+    null,
+    {
+     "al": "Coordination, Fanunit",
+     "l": "Coordination",
+     "n": "Fanunit, 2021–2024",
+     "x": {
+      "en": "Three delivery models in a row without breaking product continuity.",
+      "fr": "Trois modes de delivery successifs sans rompre la continuité du produit."
+     }
+    },
+    {
+     "al": {
+      "en": "Coordination, AP-HP hospitals",
+      "fr": "Coordination, Hôpitaux AP-HP"
+     },
+     "l": "Coordination",
+     "n": {
+      "en": "AP-HP hospitals, 2016–2025",
+      "fr": "Hôpitaux AP-HP, 2016–2025"
+     },
+     "x": {
+      "en": "Co-managed the network of 100 activity teachers across AP-HP.",
+      "fr": "Cogestion de la collégiale des 100 enseignants en APA de l'AP-HP."
+     }
+    },
+    {
+     "al": "Coordination, CPTS, Élan",
+     "l": "Coordination",
+     "n": "CPTS, Élan, 2025–2026",
+     "x": {
+      "en": "Hospital-to-community pathway across six stakeholders: scope, budget, schedule.",
+      "fr": "Parcours hôpital-ville entre six acteurs : périmètre, budget, planning."
+     }
+    }
+   ]
+  }
+ ]
+}
