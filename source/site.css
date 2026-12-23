@@ -39,3 +39,13 @@ html[data-lang="fr"] x-e,html:not([data-lang="fr"]) x-f{display:none}
 .R .cs-sum,.R .nb,.R .c4{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media (max-width:1080px){.R .cs-sum,.R .nb,.R .c4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.R .cs-sum,.R .c4{grid-template-columns:minmax(0,1fr)}}
+
+.R .jb{padding-top:40px}.R .qt{background:var(--card);border:3px solid var(--ink);padding:18px 20px;font-size:19px;line-height:1.5;margin-bottom:12px}.R .qt mark{background:var(--key);color:#fff;font-weight:700;padding:1px 6px}
+.R .fk{border:3px solid var(--ink);background:var(--card);margin:0 0 12px}.R .fk>div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:4px 14px;padding:10px 16px}.R .fk>div+div{border-top:1px solid var(--line)}.R .fk dt{font-weight:700}.R .fk dd{margin:0}
+.R .an{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 40px;align-items:start}.R .an .qt{margin:0}.R .rv{grid-template-columns:repeat(2,minmax(0,1fr))}
+.R .okl{list-style:none;margin:0 0 18px;padding:0}.R .okl li{margin:0 0 6px;padding-left:28px;position:relative;font-weight:600}.R .okl li::before{content:"";position:absolute;left:4px;top:4px;width:7px;height:13px;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(45deg)}
+.R .qs{display:grid;gap:24px}.R .qs h4{font:700 24px/1.1 'Barlow Condensed','Arial Narrow',sans-serif;margin:0 0 6px}.R .qs .cap{margin:6px 0 0}
+.R .ev4{list-style:none;margin:0;padding:0;border:3px solid var(--ink);background:var(--card)}.R .ev4 li{display:grid;grid-template-columns:200px minmax(0,1fr) 150px;gap:8px 24px;padding:16px 18px;margin:0}.R .ev4 li+li{border-top:1px solid var(--line)}.R .ev4 b{display:block;font:700 24px/1.1 'Barlow Condensed','Arial Narrow',sans-serif}.R .ev4 small{font-size:15px;color:var(--mute)}.R .rs span{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.R .rs strong{font:700 28px/1.2 'Barlow Condensed','Arial Narrow',sans-serif}
+@media (max-width:800px){.R .an,.R .rv{grid-template-columns:minmax(0,1fr)}.R .ev4 li{grid-template-columns:minmax(0,1fr)}.R .rs{display:flex;flex-wrap:wrap;gap:0 28px}}
+@media (max-width:600px){.R .fk>div{grid-template-columns:minmax(0,1fr)}}
+.R .rv .vt td.k{color:var(--acc);font-weight:700}
