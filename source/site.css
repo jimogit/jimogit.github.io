@@ -68,3 +68,6 @@ html[data-lang="fr"] x-e,html:not([data-lang="fr"]) x-f{display:none}
 .R .mt{gap:16px}.R .mt .more{display:none}.R .bd{min-height:0;padding:12px 16px}.R .bd h3{font-size:30px}.R .bd .sc{font-size:46px}.R .in{padding:12px 16px 16px}.R .in .btn.go{align-self:stretch;text-align:center;margin-top:6px}
 .R .hero{padding:26px 0 0;gap:28px}.R footer{margin-top:28px;padding:18px 16px}.R .pn{margin-top:28px}
 }
+
+.R .rule{border-left:8px solid var(--led);padding:4px 0 4px 16px;font-weight:700;margin-bottom:20px}.R .vt td.ko{color:var(--acc)}
+@media (min-width:1110px){.R .cs-steps li:last-child:nth-child(3n+1){grid-column:1/-1}}

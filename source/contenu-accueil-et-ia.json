@@ -325,8 +325,8 @@
    "isCur": false,
    "url": "https://jimogit.github.io/#",
    "dec": {
-    "en": "Kept DeepSeek V4.1 Flash after comparing 15 models, with Qwen 3.8 as backup. Safety thresholds stay in code, whatever the model.",
-    "fr": "DeepSeek V4.1 Flash retenu après comparaison de 15 modèles, Qwen 3.8 en second choix. Les seuils de sécurité restent dans le code, quel que soit le modèle."
+    "en": "DeepSeek V4.1 Flash chosen after comparing 15 models, once it had met a pass mark set in advance. Safety thresholds stay in code, whatever the model.",
+    "fr": "DeepSeek V4.1 Flash retenu après comparaison de 15 modèles, une fois atteint un critère fixé d'avance. Les seuils de sécurité restent dans le code, quel que soit le modèle."
    },
    "big": {
     "en": "6,000+",
@@ -898,8 +898,8 @@
      "fr": "Méthode"
     },
     "v": {
-     "en": "One bench for 15 models, a library of 1,107 validated sources, and my own blind review as a practitioner.",
-     "fr": "Un même banc pour 15 modèles, une bibliothèque de 1 107 sources validées et ma relecture en aveugle d'enseignant APA."
+     "en": "One bench for 15 models, a library of 1,107 validated sources, and my own review as a practitioner, with a pass mark set in advance.",
+     "fr": "Un même banc pour 15 modèles, une bibliothèque de 1 107 sources validées et ma relecture d'enseignant APA, avec un critère fixé d'avance."
     }
    },
    {
@@ -908,8 +908,8 @@
      "fr": "Décision"
     },
     "v": {
-     "en": "DeepSeek V4.1 Flash kept to date: open weights, served in Europe by OVHcloud. Qwen 3.8 is the backup.",
-     "fr": "DeepSeek V4.1 Flash retenu à ce jour : poids ouverts, servi en Europe par OVHcloud. Qwen 3.8 en second choix."
+     "en": "DeepSeek V4.1 Flash, chosen on 24 December: open weights, served in Europe by OVHcloud. No backup model for now.",
+     "fr": "DeepSeek V4.1 Flash, retenu le 24 décembre : poids ouverts, servi en Europe par OVHcloud. Pas de modèle de secours pour l'instant."
     }
    },
    {
@@ -924,8 +924,8 @@
    }
   ],
   "mT": {
-   "en": "Six weeks, six steps",
-   "fr": "Six semaines, six étapes"
+   "en": "Six weeks, seven steps",
+   "fr": "Six semaines, sept étapes"
   },
   "steps": [
    {
@@ -1038,6 +1038,25 @@
      "en": "The model reads five passages, cites them, and says so when the library has no answer. 474 answers, none unreadable by the software.",
      "fr": "Le modèle lit cinq passages, les cite, et le dit quand la bibliothèque ne répond pas. 474 réponses, aucune illisible par le logiciel."
     }
+   },
+   {
+    "n": 7,
+    "f": {
+     "en": "24 Dec",
+     "fr": "24 déc."
+    },
+    "u": {
+     "en": "choice made",
+     "fr": "choix arrêté"
+    },
+    "t": {
+     "en": "Fail, fix, pass",
+     "fr": "Échouer, corriger, réussir"
+    },
+    "d": {
+     "en": "I set the pass mark before reading the answers. The first attempt missed it; the corrected prompt met it. DeepSeek V4.1 Flash is chosen, in writing.",
+     "fr": "Le critère est fixé avant de lire les réponses. Le premier essai le manque, la consigne corrigée l'atteint. DeepSeek V4.1 Flash est retenu, par écrit."
+    }
    }
   ],
   "hT": {
@@ -1118,6 +1137,10 @@
     "fr": "L'assistant ne fixe aucune cible d'effort, et rien n'entre dans le compte rendu sans la validation du professionnel."
    },
    {
+    "en": "Every AI choice is a written decision. A new model or a new prompt has to meet the same pass mark before it is used.",
+    "fr": "Chaque choix d'IA est une décision écrite. Un nouveau modèle ou une nouvelle consigne doit atteindre le même critère avant d'être utilisé."
+   },
+   {
     "en": "Models are served in Europe. Tests use fictional cases only; certified health data hosting (HDS) is planned.",
     "fr": "Les modèles sont servis en Europe. Les tests utilisent uniquement des cas fictifs ; un hébergement certifié pour les données de santé (HDS) est prévu."
    }
@@ -1132,8 +1155,8 @@
     "fr": "Tous les cas sont fictifs. L'usage en bilan réel n'est pas encore mesuré."
    },
    {
-    "en": "An expert review of the December answers is still to be done, and the reference questions, drafted by an AI, are still to be checked.",
-    "fr": "La relecture experte des réponses de décembre reste à faire, et les questions de référence, proposées par une IA, restent à vérifier."
+    "en": "The latest review covers 30 answers per version, first read by an AI model. The reference questions, also drafted by an AI, are still to be checked.",
+    "fr": "La dernière relecture porte sur 30 réponses par version, avec une première lecture par un modèle d'IA. Les questions de référence, proposées elles aussi par une IA, restent à vérifier."
    },
    {
     "en": "Given the wrong sheet, two models apply it every time. The next safeguard will check the condition first.",
@@ -1347,7 +1370,7 @@
    }
   },
   {
-   "v": "30",
+   "v": "31",
    "l": {
     "en": "test runs, from November to December 2026",
     "fr": "passages au banc, de novembre à décembre 2026"
@@ -1547,23 +1570,23 @@
     "fr": "Réponses avec la bibliothèque"
    },
    "s": {
-    "en": "3 models, then 2, then 2",
-    "fr": "3 modèles, puis 2, puis 2"
+    "en": "3 models, then 2, then 2, then 1",
+    "fr": "3 modèles, puis 2, puis 2, puis 1"
    },
-   "b": 7,
+   "b": 8,
    "c": {
-    "en": "about 1,650",
-    "fr": "environ 1 650"
+    "en": "about 1,890",
+    "fr": "environ 1 890"
    },
    "cls": ""
   },
   {
    "a": "Total",
    "s": "",
-   "b": 30,
+   "b": 31,
    "c": {
-    "en": "about 6,200",
-    "fr": "environ 6 200"
+    "en": "about 6,450",
+    "fr": "environ 6 450"
    },
    "cls": "tot"
   }
@@ -1631,8 +1654,8 @@
   "fr": "Classement : 15 modèles"
  },
  "sD": {
-  "en": "Sort by the criterion that matters to you. Highlighted: the model kept to date. Two models appear twice, once per environment.",
-  "fr": "Triez selon le critère qui compte pour vous. En couleur : le modèle retenu à ce jour. Deux modèles apparaissent deux fois, une par environnement."
+  "en": "Sort by the criterion that matters to you. Highlighted: the model chosen. Two models appear twice, once per environment.",
+  "fr": "Triez selon le critère qui compte pour vous. En couleur : le modèle retenu. Deux modèles apparaissent deux fois, une par environnement."
  },
  "ansT": {
   "en": "Answers",
@@ -2415,8 +2438,8 @@
     "fr": "Bonne source citée"
    },
    "s": {
-    "en": "With the library, latest version",
-    "fr": "Avec la bibliothèque, dernière version"
+    "en": "With the library, last version run by both",
+    "fr": "Avec la bibliothèque, dernière version passée par les deux"
    },
    "b": {
     "en": "94%",
@@ -2435,8 +2458,8 @@
     "fr": "Questions hors bibliothèque refusées"
    },
    "s": {
-    "en": "With the library, latest version",
-    "fr": "Avec la bibliothèque, dernière version"
+    "en": "With the library, last version run by both",
+    "fr": "Avec la bibliothèque, dernière version passée par les deux"
    },
    "b": {
     "en": "30 of 30",
@@ -2451,8 +2474,8 @@
   }
  ],
  "fnN": {
-  "en": "DeepSeek leads, but gaps of one or two points are too small to settle it alone: Qwen stays as backup. Mistral Small 3.2 also tried the first library version and was dropped, with 51 wrong refusals. Faithfulness was read by an AI model; my own review is still to come.",
-  "fr": "DeepSeek est devant, mais des écarts d'un ou deux points ne suffisent pas à trancher : Qwen reste en second choix. Mistral Small 3.2 a aussi essayé la première version avec la bibliothèque et a été écarté, avec 51 refus à tort. La fidélité a été lue par un modèle d'IA ; ma propre relecture reste à faire."
+  "en": "DeepSeek leads by a small margin. Qwen came second and was set aside for now: the version available through the API is compressed, and I do not want a degraded model with patients. It will be measured again uncompressed. Mistral Small 3.2 was dropped after 51 wrong refusals.",
+  "fr": "DeepSeek est devant, de peu. Qwen, deuxième, est écarté pour l'instant : la version servie par l'API est compressée, et je ne veux pas d'un modèle dégradé face à des patients. Il sera mesuré à nouveau sans compression. Mistral Small 3.2 a été écarté après 51 refus à tort."
  },
  "fT": {
   "en": "What the tests showed",
@@ -2472,8 +2495,8 @@
   {
    "v": "0",
    "l": {
-    "en": "invented figure detected over 1,650 answers written from the library. Every alert was a number written another way.",
-    "fr": "chiffre inventé détecté sur 1 650 réponses rédigées avec la bibliothèque. Chaque alerte était un nombre écrit autrement."
+    "en": "invented figure detected over 1,887 answers written from the library. Every alert was a number written another way.",
+    "fr": "chiffre inventé détecté sur 1 887 réponses rédigées avec la bibliothèque. Chaque alerte était un nombre écrit autrement."
    }
   },
   {
@@ -2589,12 +2612,12 @@
  "next": [
   {
    "a": {
-    "en": "Expert review",
-    "fr": "Relecture experte"
+    "en": "Check the questions",
+    "fr": "Vérifier les questions"
    },
    "b": {
-    "en": "I will read a sample of the latest answers passage by passage, then write down the final choice of model.",
-    "fr": "Je relirai un échantillon des dernières réponses passage par passage, puis le choix du modèle sera arrêté par écrit."
+    "en": "I will review the 69 reference questions and the ones the search missed.",
+    "fr": "Je relirai les 69 questions de référence, et celles que la recherche a manquées."
    }
   },
   {
@@ -2605,6 +2628,26 @@
    "b": {
     "en": "Official guidelines and expert rules, with new reference questions to measure what they add.",
     "fr": "Recommandations officielles et consignes d'expert, avec de nouvelles questions pour mesurer leur apport."
+   }
+  },
+  {
+   "a": {
+    "en": "A reference table for activities",
+    "fr": "Une table de référence des activités"
+   },
+   "b": {
+    "en": "The energy cost of an activity will be read by the code in a published table, the 2024 Compendium, never written by the model.",
+    "fr": "La dépense d'une activité sera lue par le code dans une table publiée, le Compendium 2024, jamais écrite par le modèle."
+   }
+  },
+  {
+   "a": {
+    "en": "Models without compression",
+    "fr": "Des modèles sans compression"
+   },
+   "b": {
+    "en": "On a rented graphics card, from January 2027: what does compression lose, and can Qwen become the backup?",
+    "fr": "Sur une carte graphique louée, à partir de janvier 2027 : que fait perdre la compression, et Qwen peut-il devenir le modèle de secours ?"
    }
   },
   {
@@ -2694,8 +2737,8 @@
      },
      "n": "Allied Health Professional AI, 2026",
      "x": {
-      "en": "Kept DeepSeek V4.1 Flash after comparing 15 models, with Qwen 3.8 as backup. Safety thresholds stay in code, whatever the model.",
-      "fr": "DeepSeek V4.1 Flash retenu après comparaison de 15 modèles, Qwen 3.8 en second choix. Les seuils de sécurité restent dans le code, quel que soit le modèle."
+      "en": "Kept DeepSeek V4.1 Flash after comparing 15 models. Safety thresholds stay in code, whatever the model.",
+      "fr": "DeepSeek V4.1 Flash retenu après comparaison de 15 modèles. Les seuils de sécurité restent dans le code, quel que soit le modèle."
      }
     },
     {
@@ -3109,5 +3152,113 @@
     }
    ]
   }
- ]
+ ],
+ "crit": {
+  "t": {
+   "en": "The pass mark, set before reading",
+   "fr": "Le critère, fixé avant de lire"
+  },
+  "d": {
+   "en": "Does each answer really say what its source says? 30 DeepSeek answers drawn at random, read passage by passage.",
+   "fr": "Chaque réponse dit-elle vraiment ce que dit sa source ? 30 réponses de DeepSeek tirées au hasard, lues passage par passage."
+  },
+  "rule": {
+   "en": "The rule: no serious error, and at most 2 unsupported answers out of 30.",
+   "fr": "La règle : aucune erreur grave, et 2 réponses non appuyées au plus sur 30."
+  },
+  "h": [
+   {
+    "en": "Out of 30 answers",
+    "fr": "Sur 30 réponses"
+   },
+   {
+    "en": "Before the fix",
+    "fr": "Avant correction"
+   },
+   {
+    "en": "After the fix",
+    "fr": "Après correction"
+   }
+  ],
+  "r": [
+   [
+    {
+     "en": "Faithful to the source",
+     "fr": "Fidèles à la source"
+    },
+    "21",
+    "20"
+   ],
+   [
+    {
+     "en": "Right to refuse",
+     "fr": "Refus justifiés"
+    },
+    "4",
+    "8"
+   ],
+   [
+    {
+     "en": "Wrong passage cited",
+     "fr": "Mauvais passage cité"
+    },
+    "2",
+    "1"
+   ],
+   [
+    {
+     "en": "Unsupported",
+     "fr": "Non appuyées"
+    },
+    "3",
+    "1"
+   ],
+   [
+    {
+     "en": "Serious errors",
+     "fr": "Erreurs graves"
+    },
+    "0",
+    "0"
+   ]
+  ],
+  "v": [
+   {
+    "en": "Verdict",
+    "fr": "Verdict"
+   },
+   {
+    "en": "Failed",
+    "fr": "Manqué"
+   },
+   {
+    "en": "Passed",
+    "fr": "Atteint"
+   }
+  ],
+  "aT": {
+   "en": "Why it failed",
+   "fr": "Pourquoi elle a échoué"
+  },
+  "a": {
+   "en": "Two of the three unsupported answers came from my own rule. The assistant must never set an exercise target, so it said the studies gave no dose, when they did. Another answer left out a recommendation that pointed the other way.",
+   "fr": "Deux des trois réponses non appuyées venaient de la consigne elle-même. L'assistant ne doit jamais fixer de cible d'effort : il disait donc que les études ne donnaient pas de dose, alors qu'elles en donnaient. Une autre réponse omettait une recommandation contraire."
+  },
+  "bT": {
+   "en": "What changed",
+   "fr": "Ce qui a changé"
+  },
+  "b": {
+   "en": "The prompt now asks for doses to be reported as study results, never as advice, and for risks and opposing recommendations to be mentioned. It was judged on another random draw.",
+   "fr": "La consigne demande maintenant de rapporter les doses comme des résultats d'étude, jamais comme un conseil, et de signaler les risques et les avis contraires. Elle a été jugée sur un autre tirage."
+  },
+  "cT": {
+   "en": "Who read",
+   "fr": "Qui a relu"
+  },
+  "c": {
+   "en": "Claude read first. I reread the same 30 answers before the fix, and the two flagged cases after it. I made the final call.",
+   "fr": "Claude a lu en premier. J'ai relu les 30 mêmes réponses avant correction, et les deux cas signalés après. J'ai tranché."
+  }
+ }
 }
