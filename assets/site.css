@@ -109,3 +109,22 @@ html[data-lang="fr"] x-e,html:not([data-lang="fr"]) x-f{display:none}
 @media (max-width:800px){.R .an,.R .rv{grid-template-columns:minmax(0,1fr)}.R .ev4 li{grid-template-columns:minmax(0,1fr)}.R .rs{display:flex;flex-wrap:wrap;gap:0 28px}}
 @media (max-width:600px){.R .fk>div{grid-template-columns:minmax(0,1fr)}}
 .R .rv .vt td.k{color:var(--acc);font-weight:700}
+
+/* Chapitres : sans effet sur grand écran */
+.ch,.R .cs .su:not(.jb):not(.n2>*){display:contents}.R .sb,.R .mnu,.R .nxw,.R .ctx b{display:none}
+.R .mt article{position:relative}.R .in .btn.go::after{content:"";position:absolute;inset:0}.R .mt article:hover .btn.go{background:var(--acc);border-color:var(--acc);color:var(--bg)}.R .in .btn.go{margin-top:auto;font-size:24px;padding:12px 24px}
+@media screen and (max-width:760px){
+.js .ch:not(.on),.js .R .ch .su:not(.on),.js .R header nav,.js body:not(.last) .pn{display:none!important}
+.js body{padding-bottom:62px}
+.js .R .mnu{display:flex;position:fixed;z-index:20;left:0;right:0;bottom:0;background:var(--bd);border-top:3px solid var(--led)}
+.R .mnu a{flex:1 1 auto;min-width:0;min-height:58px;display:grid;place-items:center;padding:4px 3px;color:#F3F4EC;font:700 18px/1 'Barlow Condensed','Arial Narrow',sans-serif;text-decoration:none;text-align:center}
+.R .mnu a.on{background:var(--led);color:#0F1F18}.R .mnu a:focus-visible{outline:3px solid #fff;outline-offset:-5px}
+.js .R .sb{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;position:sticky;top:0;z-index:10;background:var(--bg);padding:10px 14px;margin:0 -14px}
+.R .sb button{flex:none;min-height:44px;padding:0 14px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font:700 18px/1 'Barlow Condensed','Arial Narrow',sans-serif}.R .sb button.on{background:var(--ink);color:var(--bg)}
+.js .R .nxw:not([hidden]){display:block;margin-top:28px}.R .nxt{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;text-align:left}.R .nxt>span::after{content:" :"}.R .nxt b::after{content:" →"}
+.R .ctx{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line)}.R .ctx b{display:block;font:700 18px/1.1 'Barlow Condensed','Arial Narrow',sans-serif;color:var(--mute);text-align:right}
+.R .cs-sec,.R .top,.R #sheet{padding-top:22px}.R .su .cs-sec{padding-top:12px}.R .cs-sum+.cs-sec{padding-top:36px}.R .jb{padding-top:0}.R .n2{padding-top:0}
+.R .cs-steps,.R .fg,.R .fd{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -14px;padding:0 14px 12px;scroll-padding:14px;align-items:stretch}.R .cs-steps>*,.R .fg>*,.R .fd>*{flex:0 0 84%;scroll-snap-align:start}.R .fg{align-items:flex-start}
+.R .mt{gap:16px}.R .mt .more{display:none}.R .bd{min-height:0;padding:12px 16px}.R .bd h3{font-size:30px}.R .bd .sc{font-size:46px}.R .in{padding:12px 16px 16px}.R .in .btn.go{align-self:stretch;text-align:center;margin-top:6px}
+.R .hero{padding:26px 0 0;gap:28px}.R footer{margin-top:28px;padding:18px 16px}.R .pn{margin-top:28px}
+}

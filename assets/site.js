@@ -18,6 +18,41 @@
   var q = /[?&]lang=(en|fr)/.exec(location.search); if (q) save('jma-lang', q[1]);
   paint();
 
+  // Chapitres sur téléphone : le menu du bas et les sous-onglets
+  var mob = matchMedia('(max-width:760px)'), tabs = all('[data-tab]'), nx = $('.nxt');
+  function mark(l, e) { l.forEach(function (x) { var on = x === e; x.classList.toggle('on', on); on ? x.setAttribute('aria-current', 'true') : x.removeAttribute('aria-current'); }); }
+  function cur() { return $('.ch.on'); }
+  function follow() {
+    var c = cur(), b = c.querySelector('.sb .on'), t = b && b.nextElementSibling, i = tabs.indexOf($('[data-tab].on'));
+    if (!t) t = tabs[i + 1];
+    nx.parentNode.hidden = !t; d.body.classList.toggle('last', !t);
+    if (t) { nx.lastChild.innerHTML = t.innerHTML; nx.onclick = function () { t.click(); }; }
+  }
+  function sub(b) {
+    var c = b.closest('.ch'), s = b.parentNode, n = b.getAttribute('data-go');
+    mark([].slice.call(s.children), b);
+    [].forEach.call(c.querySelectorAll('[data-su]'), function (e) { e.classList.toggle('on', e.getAttribute('data-su') === n); });
+    s.scrollLeft = b.offsetLeft - s.offsetLeft - (s.clientWidth - b.offsetWidth) / 2;
+  }
+  function open(id, push) {
+    var c = $('[data-ch="' + id + '"]') || $('.ch'); if (!c) return;
+    all('.ch').forEach(function (e) { e.classList.toggle('on', e === c); });
+    mark(tabs, $('[data-tab="' + c.getAttribute('data-ch') + '"]'));
+    var f = c.querySelector('[data-go]'); if (f) sub(f);
+    if (push && location.hash !== '#' + id) history.pushState(null, '', '#' + id);
+    follow(); scrollTo({ top: 0, behavior: 'instant' });
+  }
+  if (nx) {
+    all('[data-go]').forEach(function (b) { b.onclick = function () { sub(b); follow(); var s = b.parentNode, y; s.style.position = 'static'; y = s.getBoundingClientRect().top + scrollY; s.style.position = ''; if (scrollY > y) scrollTo({ top: y, behavior: 'instant' }); }; });
+    d.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="#"]'), id = a && a.getAttribute('href').slice(1);
+      if (a && mob.matches && $('[data-ch="' + id + '"]')) { e.preventDefault(); open(id, true); }
+    });
+    var sync = function () { var id = location.hash.slice(1); if (mob.matches && (!id || $('[data-ch="' + id + '"]'))) open(id || $('.ch').getAttribute('data-ch')); };
+    addEventListener('popstate', sync); mob.addEventListener('change', sync);
+    follow(); if (location.hash) sync();
+  }
+
   // Feuille de marque
   var col = 0;
   function pick(i, j) {
@@ -32,6 +67,7 @@
     e.onclick = function () {
       var i = +e.getAttribute('data-sk'), c = $('[data-c="' + i + '-' + col + '"]') || $('[data-c^="' + i + '-"]');
       pick(i, +c.getAttribute('data-c').split('-')[1]);
+      if (mob.matches) return open('sheet', true);
       $('#sheet').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'start' });
     };
   });
