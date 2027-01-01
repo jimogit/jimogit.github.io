@@ -280,8 +280,8 @@
     "fr": "Choisir, tester et spécialiser une IA pour les paramédicaux."
    },
    "text": {
-    "en": "An AI assistant supports the professional during a patient assessment: it finds the science and drafts, the professional decides. I designed the test bench, reviewed answers blind as an adapted physical activity teacher, and built a library of 1,107 validated sources. Since January 2027, its first feature runs in the product, on fictional patients.",
-    "fr": "Un assistant IA accompagne le professionnel pendant le bilan : il trouve les sources et rédige un brouillon, le professionnel décide. J'ai conçu le banc d'essai, relu des réponses en aveugle comme enseignant APA et construit une bibliothèque de 1 107 sources validées. Depuis janvier 2027, sa première fonction tourne dans le produit, sur des patients fictifs."
+    "en": "An AI assistant supports the professional during a patient assessment: it finds the science and drafts, the professional decides. I designed the test bench, reviewed answers blind as an adapted physical activity teacher, and built a library of 1,107 validated sources. Since January 2027, two of its features run in the product, on fictional patients.",
+    "fr": "Un assistant IA accompagne le professionnel pendant le bilan : il trouve les sources et rédige un brouillon, le professionnel décide. J'ai conçu le banc d'essai, relu des réponses en aveugle comme enseignant APA et construit une bibliothèque de 1 107 sources validées. Depuis janvier 2027, deux de ses fonctions tournent dans le produit, sur des patients fictifs."
    },
    "figs": [
     {
@@ -918,8 +918,8 @@
      "fr": "Résultat"
     },
     "v": {
-     "en": "The right source is cited in 95% of cases when supplied, and no safety threshold is inverted since the code computes them. First feature in the product, on fictional patients, since 1 January.",
-     "fr": "La bonne source est citée dans 95 % des cas quand elle est fournie. Aucun seuil inversé depuis que le code les calcule. Première fonction dans le produit, sur patients fictifs, depuis le 1er janvier."
+     "en": "The right source is cited in 95% of cases when supplied, and no safety threshold is inverted since the code computes them. Two features in the product, on fictional patients, since 1 January.",
+     "fr": "La bonne source est citée dans 95 % des cas quand elle est fournie. Aucun seuil inversé depuis que le code les calcule. Deux fonctions dans le produit, sur patients fictifs, depuis le 1er janvier."
     }
    }
   ],
@@ -1169,6 +1169,10 @@
    {
     "en": "In the product, a number passes the check if it appears anywhere in the results, even as another test's value.",
     "fr": "Dans le produit, un nombre passe le contrôle s'il figure n'importe où dans les résultats, même comme valeur d'un autre test."
+   },
+   {
+    "en": "The library lives on one laptop for now, because of the licences of its texts: the sources feature works only there until a library server is hosted.",
+    "fr": "La bibliothèque ne vit pour l'instant que sur un PC, à cause des licences de ses textes : la fonction des sources ne marche que là, jusqu'à l'hébergement d'un serveur de bibliothèque."
    }
   ],
   "phases": [
@@ -3541,6 +3545,70 @@
   "st": {
    "en": "Real patients wait for certified health data hosting (HDS) and a legal opinion. Until then, the product refuses to call the model for them.",
    "fr": "Les vrais patients attendront l'hébergement certifié des données de santé (HDS) et un avis juridique. D'ici là, le produit refuse d'appeler le modèle pour eux."
+  },
+  "sT": {
+   "en": "Second feature: what the sources say",
+   "fr": "Deuxième fonction : ce que disent les sources"
+  },
+  "sD": {
+   "en": "Since 1 January 2027, on fictional patients. The search and the prompt measured outside the product, now inside it, for the professional only.",
+   "fr": "Depuis le 1er janvier 2027, sur des patients fictifs. La recherche et la consigne mesurées hors du produit y entrent, pour le professionnel seulement."
+  },
+  "sWhat": {
+   "en": "While composing the weekly plan, the professional asks what studies report for the patient's condition: activities studied, doses studied, precautions, or a question of their own. The assistant answers from five passages of the validated library and cites each one.",
+   "fr": "Pendant qu'il compose la semaine type, le professionnel demande ce que les études rapportent pour la pathologie du patient : activités étudiées, doses étudiées, précautions, ou sa propre question. L'assistant répond d'après cinq passages de la bibliothèque validée, et cite chacun."
+  },
+  "sWhy": {
+   "en": "It receives the question and the passages, nothing about the patient. It sets no exercise target and writes nothing in the report: study doses are reported as study results, and the professional keeps or discards each answer.",
+   "fr": "Il reçoit la question et les passages, rien du patient. Il ne fixe aucune cible d'effort et n'écrit rien dans le compte rendu : les doses étudiées sont rapportées comme des résultats d'étude, et le professionnel garde ou écarte chaque réponse."
+  },
+  "s": [
+   {
+    "v": {
+     "en": "82.6%",
+     "fr": "82,6 %"
+    },
+    "l": {
+     "en": "Recall@5 with the question embedded in Europe (bge-m3, OVHcloud), against 83% on the laptop. The right source is found as often inside the product as outside.",
+     "fr": "Recall@5 avec la question vectorisée en Europe (bge-m3, OVHcloud), contre 83 % sur le PC. La bonne source est trouvée aussi souvent dans le produit qu'en dehors."
+    }
+   },
+   {
+    "v": {
+     "en": "0 of 30",
+     "fr": "0 sur 30"
+    },
+    "l": {
+     "en": "answers judged serious, read passage by passage. Only 1 not supported by the passage it cites, for a pass mark of 2 at most, set before reading.",
+     "fr": "réponses jugées graves, à la lecture passage par passage. Une seule non appuyée par le passage cité, pour un critère de 2 au plus, fixé avant de lire."
+    }
+   },
+   {
+    "v": {
+     "en": "2 s",
+     "fr": "2 s"
+    },
+    "l": {
+     "en": "per answer on average. 28 of 30 passed every check at the first try, the other 2 after one retry, none refused.",
+     "fr": "par réponse en moyenne. 28 sur 30 ont passé tous les contrôles du premier coup, les 2 autres après une relance, aucune refusée."
+    }
+   }
+  ],
+  "sAT": {
+   "en": "What the checks hold",
+   "fr": "Ce que tiennent les contrôles"
+  },
+  "sA": {
+   "en": "Every number must be in the passages, every cited number must point to a passage read, and every sentence must cite one, except a sentence saying what the passages do not give. The passage text is never shown or stored (licences): only the reference and its DOI.",
+   "fr": "Chaque nombre doit figurer dans les passages, chaque numéro cité renvoyer à un passage lu, et chaque phrase en citer un, sauf celle qui dit ce que les passages ne donnent pas. Le texte des passages n'est jamais affiché ni rangé (licences) : seulement la référence et son DOI."
+  },
+  "sBT": {
+   "en": "What the reading showed",
+   "fr": "Ce que la lecture a montré"
+  },
+  "sB": {
+   "en": "Some answers were correct but thin: reference lists cut into passages came up in the search. Next step: filter them when the library is indexed, search condition by condition, then measure again.",
+   "fr": "Certaines réponses étaient justes mais minces : des listes de bibliographie découpées en passages remontaient dans la recherche. Prochaine étape : les filtrer à l'indexation, chercher pathologie par pathologie, puis remesurer."
   }
  }
 }
