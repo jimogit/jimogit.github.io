@@ -280,8 +280,8 @@
     "fr": "Choisir, tester et spécialiser une IA pour les paramédicaux."
    },
    "text": {
-    "en": "An AI assistant supports the professional during a patient assessment: it finds the science and drafts, the professional decides. I designed the test bench, reviewed answers blind as an adapted physical activity teacher, and built a library of 1,107 validated sources.",
-    "fr": "Un assistant IA accompagne le professionnel pendant le bilan : il trouve les sources et rédige un brouillon, le professionnel décide. J'ai conçu le banc d'essai, relu des réponses en aveugle comme enseignant APA et construit une bibliothèque de 1 107 sources validées."
+    "en": "An AI assistant supports the professional during a patient assessment: it finds the science and drafts, the professional decides. I designed the test bench, reviewed answers blind as an adapted physical activity teacher, and built a library of 1,107 validated sources. Since January 2027, its first feature runs in the product, on fictional patients.",
+    "fr": "Un assistant IA accompagne le professionnel pendant le bilan : il trouve les sources et rédige un brouillon, le professionnel décide. J'ai conçu le banc d'essai, relu des réponses en aveugle comme enseignant APA et construit une bibliothèque de 1 107 sources validées. Depuis janvier 2027, sa première fonction tourne dans le produit, sur des patients fictifs."
    },
    "figs": [
     {
@@ -918,8 +918,8 @@
      "fr": "Résultat"
     },
     "v": {
-     "en": "The right source is cited in 95% of cases when supplied, and no safety threshold is inverted since the code computes them.",
-     "fr": "La bonne source est citée dans 95 % des cas quand elle est fournie. Aucun seuil inversé depuis que le code les calcule."
+     "en": "The right source is cited in 95% of cases when supplied, and no safety threshold is inverted since the code computes them. First feature in the product, on fictional patients, since 1 January.",
+     "fr": "La bonne source est citée dans 95 % des cas quand elle est fournie. Aucun seuil inversé depuis que le code les calcule. Première fonction dans le produit, sur patients fictifs, depuis le 1er janvier."
     }
    }
   ],
@@ -1137,6 +1137,10 @@
     "fr": "L'assistant ne fixe aucune cible d'effort, et rien n'entre dans le compte rendu sans la validation du professionnel."
    },
    {
+    "en": "The report states when an AI agent helped write it, and who validated it.",
+    "fr": "Le compte rendu dit quand un agent IA a aidé à le rédiger, et qui l'a validé."
+   },
+   {
     "en": "Every AI choice is a written decision. A new model or a new prompt has to meet the same pass mark before it is used.",
     "fr": "Chaque choix d'IA est une décision écrite. Un nouveau modèle ou une nouvelle consigne doit atteindre le même critère avant d'être utilisé."
    },
@@ -1161,6 +1165,10 @@
    {
     "en": "Given the wrong sheet, two models apply it every time. The next safeguard will check the condition first.",
     "fr": "Avec une mauvaise fiche, deux modèles l'appliquent à chaque essai. Le prochain garde-fou vérifiera d'abord la pathologie."
+   },
+   {
+    "en": "In the product, a number passes the check if it appears anywhere in the results, even as another test's value.",
+    "fr": "Dans le produit, un nombre passe le contrôle s'il figure n'importe où dans les résultats, même comme valeur d'un autre test."
    }
   ],
   "phases": [
@@ -2663,8 +2671,8 @@
     "fr": "Pilote réel"
    },
    "b": {
-    "en": "From January 2027. How many minutes saved per assessment? How many suggestions corrected?",
-    "fr": "À partir de janvier 2027. Combien de minutes gagnées par bilan ? Combien de propositions corrigées ?"
+    "en": "From January 2027, with the logs already in the product: how many minutes saved per assessment, how many suggestions kept or corrected?",
+    "fr": "À partir de janvier 2027, avec les relevés déjà dans le produit : combien de minutes gagnées par bilan, combien de propositions gardées ou corrigées ?"
    }
   }
  ],
@@ -3259,6 +3267,280 @@
   "c": {
    "en": "Claude read first. I reread the same 30 answers before the fix, and the two flagged cases after it. I made the final call.",
    "fr": "Claude a lu en premier. J'ai relu les 30 mêmes réponses avant correction, et les deux cas signalés après. J'ai tranché."
+  }
+ },
+ "prod": {
+  "t": {
+   "en": "First feature in the product",
+   "fr": "Première fonction dans le produit"
+  },
+  "d": {
+   "en": "Since 1 January 2027, on fictional patients only. The model chosen on the bench writes one part of the report.",
+   "fr": "Depuis le 1er janvier 2027, sur des patients fictifs seulement. Le modèle retenu au banc rédige une partie du compte rendu."
+  },
+  "what": {
+   "en": "Under the results table of the report, the assistant explains in three to five sentences what the results mean for the patient: what has improved, what has declined, what is a starting point.",
+   "fr": "Sous le tableau des résultats du compte rendu, l'assistant explique en trois à cinq phrases ce que les résultats veulent dire pour le patient : ce qui progresse, ce qui recule, ce qui sert de point de départ."
+  },
+  "why": {
+   "en": "The professional rereads, edits, then validates or discards it. Nothing reaches the report without that step.",
+   "fr": "Le professionnel relit, modifie, puis valide ou écarte. Rien n'entre dans le compte rendu sans cette étape."
+  },
+  "flowT": {
+   "en": "Who does what",
+   "fr": "Qui fait quoi"
+  },
+  "flow": [
+   {
+    "a": {
+     "en": "The code computes",
+     "fr": "Le code calcule"
+    },
+    "b": {
+     "en": "Each value, each gap between two assessments and whether it is progress. The model never does this arithmetic.",
+     "fr": "Chaque valeur, chaque écart entre deux bilans et le sens du progrès. Le modèle ne fait jamais ce calcul."
+    }
+   },
+   {
+    "a": {
+     "en": "The model writes",
+     "fr": "Le modèle rédige"
+    },
+    "b": {
+     "en": "From these facts only: no name, no free text from the patient file.",
+     "fr": "À partir de ces faits seulement : ni nom, ni texte libre du dossier."
+    }
+   },
+   {
+    "a": {
+     "en": "The code checks",
+     "fr": "Le code contrôle"
+    },
+    "b": {
+     "en": "Every number must be in the results. No diagnosis, norm, training advice or assumed cause, and no progress read the wrong way. A failed text goes back once; refused twice, it is never shown.",
+     "fr": "Chaque nombre doit figurer dans les résultats. Ni diagnostic, ni norme, ni conseil d'entraînement, ni cause supposée, ni progrès lu à l'envers. Un texte refusé repart une fois ; refusé deux fois, il n'est jamais montré."
+    }
+   },
+   {
+    "a": {
+     "en": "The professional decides",
+     "fr": "Le professionnel décide"
+    },
+    "b": {
+     "en": "They edit and validate. The report states that an AI agent helped, and who validated. If a result changes afterwards, the text is no longer printed.",
+     "fr": "Il modifie et valide. Le compte rendu dit qu'un agent IA a aidé, et qui a validé. Si un résultat change ensuite, le texte n'est plus imprimé."
+    }
+   }
+  ],
+  "bT": {
+   "en": "Three prompts, one pass mark",
+   "fr": "Trois consignes, un même critère"
+  },
+  "bD": {
+   "en": "24 fictional assessments, from a first assessment to a follow-up, with progress, declines, negative values and questionnaires. For each prompt, 30 texts drawn at random and read one by one (all 24 for the first).",
+   "fr": "24 bilans fictifs, du premier bilan au suivi, avec des progrès, des reculs, des valeurs négatives et des questionnaires. Pour chaque consigne, 30 textes tirés au hasard et lus un par un (les 24 pour la première)."
+  },
+  "bRule": {
+   "en": "The rule, set before reading: no serious error, at most 2 awkward texts out of 30, at most 10% refused by the code.",
+   "fr": "La règle, fixée avant de lire : aucune erreur grave, 2 textes maladroits au plus sur 30, 10 % de refus par le code au plus."
+  },
+  "bH": [
+   {
+    "en": "",
+    "fr": ""
+   },
+   {
+    "en": "Prompt 1",
+    "fr": "Consigne 1"
+   },
+   {
+    "en": "Prompt 2",
+    "fr": "Consigne 2"
+   },
+   {
+    "en": "Prompt 3",
+    "fr": "Consigne 3"
+   }
+  ],
+  "bR": [
+   [
+    {
+     "en": "Texts read",
+     "fr": "Textes lus"
+    },
+    "24",
+    "29",
+    "30"
+   ],
+   [
+    {
+     "en": "Serious errors",
+     "fr": "Erreurs graves"
+    },
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    {
+     "en": "Awkward texts",
+     "fr": "Textes maladroits"
+    },
+    "8",
+    "3",
+    "0"
+   ],
+   [
+    {
+     "en": "Refused by the code",
+     "fr": "Refusés par le code"
+    },
+    {
+     "en": "0%",
+     "fr": "0 %"
+    },
+    {
+     "en": "4%",
+     "fr": "4 %"
+    },
+    {
+     "en": "0%",
+     "fr": "0 %"
+    }
+   ],
+   [
+    {
+     "en": "Average time",
+     "fr": "Temps moyen"
+    },
+    {
+     "en": "3.2 s",
+     "fr": "3,2 s"
+    },
+    {
+     "en": "2.5 s",
+     "fr": "2,5 s"
+    },
+    {
+     "en": "1.6 s",
+     "fr": "1,6 s"
+    }
+   ]
+  ],
+  "bV": [
+   {
+    "en": "Verdict",
+    "fr": "Verdict"
+   },
+   {
+    "en": "Failed",
+    "fr": "Manqué"
+   },
+   {
+    "en": "Failed",
+    "fr": "Manqué"
+   },
+   {
+    "en": "Passed",
+    "fr": "Atteint"
+   }
+  ],
+  "bK": [
+   1,
+   1,
+   0
+  ],
+  "bN": {
+   "en": "An awkward text is correct but badly worded for a patient. With prompt 2, one of the 30 texts drawn was refused by the code, so never shown. Claude read the texts; I made the decision.",
+   "fr": "Un texte maladroit est juste, mais mal dit pour un patient. Avec la consigne 2, un des 30 textes tirés a été refusé par le code, donc jamais montré. Claude a lu les textes ; j'ai pris la décision."
+  },
+  "bQ": [
+   [
+    {
+     "en": "Prompt 1",
+     "fr": "Consigne 1"
+    },
+    {
+     "en": "Figures and directions were right. But the texts guessed causes (“reflects the work done”), ended on vague encouragement and copied the table's shorthand.",
+     "fr": "Chiffres et sens justes. Mais les textes supposaient des causes (« reflète le travail accompli »), finissaient sur des encouragements vagues et recopiaient les abréviations du tableau."
+    }
+   ],
+   [
+    {
+     "en": "Prompt 2",
+     "fr": "Consigne 2"
+    },
+    {
+     "en": "Those faults were gone. Two remained, one of them caused by an example in my own prompt: “you walked 15 cm” for a flexibility test. Numbers written in words also slipped past the number check.",
+     "fr": "Ces défauts disparaissent. Deux restent, dont un venu d'un exemple de ma propre consigne : « vous avez parcouru 15 cm » pour un test de souplesse. Des nombres écrits en lettres échappaient aussi au contrôle des nombres."
+    }
+   ],
+   [
+    {
+     "en": "Prompt 3",
+     "fr": "Consigne 3"
+    },
+    {
+     "en": "Both faults fixed, in the prompt and in the code. The texts are more neutral than with prompt 1: a warmer version will go through the same bench.",
+     "fr": "Les deux défauts corrigés, dans la consigne et dans le code. Les textes sont plus neutres qu'avec la consigne 1 : une version plus chaleureuse passera par le même banc."
+    }
+   ]
+  ],
+  "uT": {
+   "en": "What the product already measures",
+   "fr": "Ce que le produit mesure déjà"
+  },
+  "uD": {
+   "en": "Bench of prompt 3, then the first text written in the product.",
+   "fr": "Banc de la consigne 3, puis premier texte rédigé dans le produit."
+  },
+  "u": [
+   {
+    "v": {
+     "en": "48 of 48",
+     "fr": "48 sur 48"
+    },
+    "l": {
+     "en": "texts passed every check at the first try with prompt 3. None was refused.",
+     "fr": "textes ont passé tous les contrôles du premier coup avec la consigne 3. Aucun refusé."
+    }
+   },
+   {
+    "v": {
+     "en": "1.6 s",
+     "fr": "1,6 s"
+    },
+    "l": {
+     "en": "on average per text, 0.9 s median, served in Europe by OVHcloud.",
+     "fr": "en moyenne par texte, 0,9 s en médiane, servi en Europe par OVHcloud."
+    }
+   },
+   {
+    "v": {
+     "en": "1.4 s",
+     "fr": "1,4 s"
+    },
+    "l": {
+     "en": "for the first text written in the product, on a fictional patient, then validated by me and printed with the AI mention.",
+     "fr": "pour le premier texte rédigé dans le produit, sur un patient fictif, puis validé par moi et imprimé avec la mention de l'IA."
+    }
+   }
+  ],
+  "logT": {
+   "en": "What each suggestion leaves behind",
+   "fr": "Ce que garde chaque proposition"
+  },
+  "log": {
+   "en": "Accepted as is, edited or discarded, with its time and the checks it failed. These will be the pilot's figures: how many suggestions kept, how many corrected.",
+   "fr": "Acceptée telle quelle, modifiée ou écartée, avec sa durée et les contrôles manqués. Ce seront les chiffres du pilote : combien de propositions gardées, combien corrigées."
+  },
+  "stT": {
+   "en": "Why fictional patients only",
+   "fr": "Pourquoi des patients fictifs seulement"
+  },
+  "st": {
+   "en": "Real patients wait for certified health data hosting (HDS) and a legal opinion. Until then, the product refuses to call the model for them.",
+   "fr": "Les vrais patients attendront l'hébergement certifié des données de santé (HDS) et un avis juridique. D'ici là, le produit refuse d'appeler le modèle pour eux."
   }
  }
 }
